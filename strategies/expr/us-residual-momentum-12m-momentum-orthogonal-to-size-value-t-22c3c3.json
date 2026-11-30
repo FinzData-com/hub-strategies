@@ -1,0 +1,24 @@
+{
+  "description": "Momentum residuals after controlling for size and book-to-market capture pure trend effect; falsified if long-short forward Sharpe is not significantly positive.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-residual-momentum-12m-momentum-orthogonal-to-size-value-t-22c3c3",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "ret(252) - ret(21) - 0.5 * rank(log_mcap) - 0.5 * rank(book_to_market)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "US Residual Momentum \u00b7 12m Momentum Orthogonal to Size/Value \u00b7 Top 1000 \u00b7 Long/Short",
+  "universe": "top1000"
+}

@@ -2,9 +2,9 @@
   "description": "High sales yield (price-to-sales) with momentum identifies improving fundamentals before earnings revisions; sales less manipulated than earnings. Falsified if forward Sharpe < 0.25 or underperforms earnings yield version.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.059938605683783175,
-  "forward_sharpe": -1.353258729824095,
+  "forward_days": 26,
+  "forward_return": -0.03952359293003571,
+  "forward_sharpe": -0.7677453020492652,
   "slug": "sales-yield-momentum-top-500-long-only-a4deb5",
   "spec": {
     "costs_bps": 10,

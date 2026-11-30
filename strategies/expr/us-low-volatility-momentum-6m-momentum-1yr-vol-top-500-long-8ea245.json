@@ -1,0 +1,24 @@
+{
+  "description": "Risk-adjusted momentum (momentum scaled by trailing volatility) isolates compensated trend risk from lottery-like stocks; falsified if forward Sharpe is lower than raw 6-month momentum on the same universe.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-low-volatility-momentum-6m-momentum-1yr-vol-top-500-long-8ea245",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "(ret(126) - ret(21)) / vol(252)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "US Low-Volatility Momentum \u00b7 6m Momentum / 1yr Vol \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

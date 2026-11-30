@@ -2,9 +2,9 @@
   "description": "The low-volatility anomaly: less volatile stocks have historically earned similar or better returns than volatile ones because leverage-constrained investors overpay for risky names. Falsified if the strategy fails to match the benchmark's Sharpe ratio out of sample.",
   "dsr": 0.0434,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": 0.12312764340239402,
-  "forward_sharpe": 1.556998903406686,
+  "forward_days": 34,
+  "forward_return": 0.10842857742400303,
+  "forward_sharpe": 1.380303345689437,
   "slug": "low-volatility-top-50-top-500-long-short-3d5b9c",
   "spec": {
     "costs_bps": 10,

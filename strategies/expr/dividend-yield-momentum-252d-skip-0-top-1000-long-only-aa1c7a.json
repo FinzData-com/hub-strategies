@@ -1,0 +1,24 @@
+{
+  "description": "High dividend yield + momentum identifies sustainable shareholder yield compounders; falsified if strategy underperforms high-dividend or momentum alone on total return basis.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "dividend-yield-momentum-252d-skip-0-top-1000-long-only-aa1c7a",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "rank(dividend_yield) * 0.4 + rank(ret(252)) * 0.6",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 25,
+    "universe": "top1000"
+  },
+  "title": "Dividend Yield Momentum \u00b7 252d skip 0 \u00b7 Top 1000 \u00b7 long only",
+  "universe": "top1000"
+}

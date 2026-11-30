@@ -2,9 +2,9 @@
   "description": "Using a short fast period (10) and a long slow period (50) should capture early trend reversals more quickly than standard settings; if the strategy yields negative returns, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 23,
-  "forward_return": -0.008632737890103326,
-  "forward_sharpe": -0.27977834170659155,
+  "forward_days": 25,
+  "forward_return": -0.0003988823256949603,
+  "forward_sharpe": 0.0959037933992667,
   "slug": "ma-cross-with-adaptive-fast-period-a924fa",
   "spec": {
     "costs_bps": 5,

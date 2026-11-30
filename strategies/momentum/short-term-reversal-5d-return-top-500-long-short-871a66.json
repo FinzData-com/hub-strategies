@@ -1,0 +1,25 @@
+{
+  "description": "Liquidity provision earns a premium by accommodating short-term selling pressure; falsified if 5-day reversal forward Sharpe is not positive after 25 bps costs.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5d-return-top-500-long-short-871a66",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "D",
+    "side": "long_short",
+    "signal": {
+      "lookback": 5,
+      "skip": 0,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 50,
+    "universe": "top500"
+  },
+  "title": "Short-term Reversal \u00b7 5d return \u00b7 Top 500 \u00b7 long_short",
+  "universe": "top500"
+}

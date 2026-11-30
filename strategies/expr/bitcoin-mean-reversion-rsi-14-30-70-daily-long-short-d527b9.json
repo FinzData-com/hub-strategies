@@ -2,7 +2,7 @@
   "description": "Bitcoin's 24/7 retail-driven market exhibits short-term mean reversion at extreme RSI levels; falsified if RSI extremes produce no positive expectancy after 20 bps round-trip costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 3,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9",

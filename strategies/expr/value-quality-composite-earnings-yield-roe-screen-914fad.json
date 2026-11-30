@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with high ROE should earn premium due to mispricing of quality value and limited arbitrage; falsified if forward Sharpe is not positive after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": -0.03499969454884877,
-  "forward_sharpe": -3.550948311472602,
+  "forward_days": 10,
+  "forward_return": -0.015824372598327807,
+  "forward_sharpe": -1.230844659726446,
   "slug": "value-quality-composite-earnings-yield-roe-screen-914fad",
   "spec": {
     "costs_bps": 20,

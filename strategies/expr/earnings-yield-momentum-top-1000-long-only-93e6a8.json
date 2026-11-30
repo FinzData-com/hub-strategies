@@ -2,9 +2,9 @@
   "description": "High earnings yield (cheap) stocks with strong momentum represent undervalued improvers; earnings yield provides fundamental anchor to momentum's price signal. Falsified if forward Sharpe < 0.25 or correlation with value factor > 0.8.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 28,
-  "forward_return": -0.1114421764918827,
-  "forward_sharpe": -1.6036569128079052,
+  "forward_days": 30,
+  "forward_return": -0.08252544982237842,
+  "forward_sharpe": -1.0386911046689242,
   "slug": "earnings-yield-momentum-top-1000-long-only-93e6a8",
   "spec": {
     "costs_bps": 10,

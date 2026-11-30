@@ -2,9 +2,9 @@
   "description": "Cheap earnings can identify neglected cash flow and 6-1 momentum can capture delayed information diffusion; falsified if the forward spread is non-positive or either leg contributes no joint signal.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": 0.053450408160139684,
-  "forward_sharpe": 2.172789611701195,
+  "forward_days": 26,
+  "forward_return": 0.04494643376778518,
+  "forward_sharpe": 1.7722758356815123,
   "slug": "factor-earnings-yield-6-1-momentum-monthly-top-500-l-s-28f2ab",
   "spec": {
     "costs_bps": 10,

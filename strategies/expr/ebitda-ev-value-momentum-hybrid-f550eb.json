@@ -2,9 +2,9 @@
   "description": "Stocks cheap on EBITDA/EV with positive recent returns should outperform due to value plus trend continuation; falsified if forward Sharpe does not exceed zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": -0.01816934166499662,
-  "forward_sharpe": -2.1298516131080283,
+  "forward_days": 10,
+  "forward_return": 0.00251913387946634,
+  "forward_sharpe": 0.3799992477098563,
   "slug": "ebitda-ev-value-momentum-hybrid-f550eb",
   "spec": {
     "costs_bps": 20,

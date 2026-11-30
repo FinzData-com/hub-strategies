@@ -2,9 +2,9 @@
   "description": "EBITDA/EV reflects operating cash flow relative to enterprise value, and momentum indicates trend; together they should outperform; failure falsifies.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 23,
-  "forward_return": -0.09600086563084853,
-  "forward_sharpe": -1.5362072204427162,
+  "forward_days": 25,
+  "forward_return": -0.07361669385121572,
+  "forward_sharpe": -1.0324114760918883,
   "slug": "ebitda-ev-momentum-factor-baaabb",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "Extreme RSI readings (>70 overbought, <30 oversold) predict short-term reversals due to mean-reverting behavior; falsified if RSI extremes do not generate profitable mean-reversion signals after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": 0.014948297234148145,
-  "forward_sharpe": 2.3490391695983512,
+  "forward_days": 23,
+  "forward_return": 0.0183917998830736,
+  "forward_sharpe": 2.742855603360953,
   "slug": "rsi-mean-reversion-14d-top-500-long-short-fb4350",
   "spec": {
     "costs_bps": 10,

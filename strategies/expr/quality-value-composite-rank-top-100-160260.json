@@ -2,9 +2,9 @@
   "description": "High earnings yield combined with low leverage should earn a risk-adjusted premium because profitable firms with conservative balance sheets are less likely to distress; the effect is falsified if forward Sharpe is not greater than zero after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.06333839962432031,
-  "forward_sharpe": -1.5675298717052317,
+  "forward_days": 23,
+  "forward_return": -0.03897778742785585,
+  "forward_sharpe": -0.8129679879403172,
   "slug": "quality-value-composite-rank-top-100-160260",
   "spec": {
     "costs_bps": 10,

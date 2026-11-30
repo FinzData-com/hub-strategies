@@ -1,0 +1,24 @@
+{
+  "description": "EBITDA/EV captures operating cash flow yield better than P/E; combined with momentum identifies quality compounders; falsified if long-short spread shows zero alpha vs Fama-French 5-factor.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "ebitda-ev-momentum-252d-skip-21-top-1000-long-short-f82fb1",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long_short",
+    "signal": {
+      "expr": "rank(ebitda_ev) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "EBITDA/EV Momentum \u00b7 252d skip 21 \u00b7 Top 1000 \u00b7 long_short",
+  "universe": "top1000"
+}

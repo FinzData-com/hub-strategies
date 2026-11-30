@@ -2,9 +2,9 @@
   "description": "Combining value and quality fundamentals with recent price momentum should capture firms with durable cash generation that are temporarily mispriced, and the effect is falsified if the composite rank shows no persistence after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": -0.08860770720314548,
-  "forward_sharpe": -2.2427152173492244,
+  "forward_days": 17,
+  "forward_return": -0.06586746685193112,
+  "forward_sharpe": -1.448331508609412,
   "slug": "expr-value-momentum-quality-composite-long-only-d3c427",
   "spec": {
     "costs_bps": 10,

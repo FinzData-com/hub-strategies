@@ -1,0 +1,24 @@
+{
+  "description": "Low volatility stocks with momentum exhibit lottery-demand avoidance; falsified if vol-filtered momentum fails to improve Sharpe vs unfiltered momentum after transaction costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-vol-momentum-63d-skip-0-vol-filter-top-500-long-only-93d4d8",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(vol(63)) < 0.3, rank(ret(63)), -1)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 25,
+    "universe": "top500"
+  },
+  "title": "Low Vol Momentum \u00b7 63d skip 0 \u00b7 Vol filter \u00b7 Top 500 \u00b7 long only",
+  "universe": "top500"
+}

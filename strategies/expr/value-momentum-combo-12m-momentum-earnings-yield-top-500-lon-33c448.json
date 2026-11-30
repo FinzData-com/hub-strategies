@@ -2,8 +2,8 @@
   "description": "Combining 12-month price momentum with high earnings yield captures both trend-following and fundamental undervaluation effects; the strategy would be falsified if the combined signal underperforms either standalone signal on a risk-adjusted basis over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": 0.02644431714509987,
   "forward_sharpe": 0.0,
   "slug": "value-momentum-combo-12m-momentum-earnings-yield-top-500-lon-33c448",
   "spec": {

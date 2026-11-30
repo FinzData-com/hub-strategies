@@ -1,0 +1,25 @@
+{
+  "description": "Post-earnings announcement drift reflects gradual information diffusion; buying recent winners after earnings should capture this; falsified if forward Sharpe is not positive after 20 bps costs.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-momentum-63d-return-post-earnings-top-1000-long-onl-b3bbf6",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "lookback": 63,
+      "skip": 0,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Earnings Momentum \u00b7 63d return post-earnings \u00b7 Top 1000 \u00b7 long only",
+  "universe": "top1000"
+}

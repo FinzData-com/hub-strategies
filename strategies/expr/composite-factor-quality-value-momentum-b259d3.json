@@ -2,9 +2,9 @@
   "description": "Combining quality, value and short-term momentum should diversify factor exposures and improve robustness, falsified if forward Sharpe is lower than single factor components.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": -0.047526436730882415,
-  "forward_sharpe": -1.9269625718674925,
+  "forward_days": 15,
+  "forward_return": -0.028797305524657313,
+  "forward_sharpe": -0.9768500628649138,
   "slug": "composite-factor-quality-value-momentum-b259d3",
   "spec": {
     "costs_bps": 10,

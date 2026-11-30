@@ -1,0 +1,24 @@
+{
+  "description": "High ROE firms with strong momentum benefit from persistent profitability and investor underreaction; falsified if the combined signal does not produce a higher forward Sharpe than momentum alone in the top 1000 universe.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-quality-momentum-12m-momentum-roe-top-1000-long-only-ff9660",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(252) - ret(21)) + rank(roe)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "US Quality-Momentum \u00b7 12m Momentum + ROE \u00b7 Top 1000 \u00b7 Long Only",
+  "universe": "top1000"
+}

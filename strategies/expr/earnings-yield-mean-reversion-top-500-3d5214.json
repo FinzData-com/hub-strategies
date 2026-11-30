@@ -2,9 +2,9 @@
   "description": "Extreme deviations in earnings yield relative to the universe lead to mean reversion in the long run; falsified if high earnings yield stocks underperform.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.02544767410865023,
-  "forward_sharpe": -1.1815096174567299,
+  "forward_days": 26,
+  "forward_return": 0.0012281543525434202,
+  "forward_sharpe": 0.16102590499242214,
   "slug": "earnings-yield-mean-reversion-top-500-3d5214",
   "spec": {
     "costs_bps": 5,

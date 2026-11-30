@@ -2,9 +2,9 @@
   "description": "Combining value with recent price momentum should capture mispricing correction while avoiding value traps, so ranking on earnings_yield plus 126 day momentum should outperform value alone; falsified if forward Sharpe is below zero over the test period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.012238825960508182,
-  "forward_sharpe": 2.1195714353534427,
+  "forward_days": 11,
+  "forward_return": 0.001810998010102427,
+  "forward_sharpe": 0.3361700781181514,
   "slug": "value-momentum-hybrid-using-earnings-yield-and-126d-return-6dd3ee",
   "spec": {
     "costs_bps": 20,

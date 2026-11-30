@@ -1,0 +1,24 @@
+{
+  "description": "High earnings yield stocks with strong momentum represent mispriced fundamentals; falsified if combined signal shows no alpha over pure momentum or pure value benchmarks.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "value-momentum-252d-skip-21-earnings-yield-filter-top-1000-l-5eac73",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) * 0.5 + rank(ret(252) - ret(21)) * 0.5",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Value Momentum \u00b7 252d skip 21 \u00b7 Earnings Yield filter \u00b7 Top 1000 \u00b7 long only",
+  "universe": "top1000"
+}

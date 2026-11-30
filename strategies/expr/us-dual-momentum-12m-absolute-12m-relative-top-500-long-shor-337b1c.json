@@ -1,0 +1,24 @@
+{
+  "description": "Dual momentum (time-series + cross-sectional) captures both absolute trend and relative strength, reducing crash risk; falsified if long-short forward Sharpe is not positive or lower than long-only relative momentum.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-dual-momentum-12m-absolute-12m-relative-top-500-long-shor-337b1c",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "where(ret(252) > 0, rank(ret(252) - ret(21)), -1)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "US Dual Momentum \u00b7 12m Absolute + 12m Relative \u00b7 Top 500 \u00b7 Long/Short",
+  "universe": "top500"
+}

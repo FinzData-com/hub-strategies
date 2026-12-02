@@ -1,4 +1,4 @@
-# Formula strategies (570 strategies)
+# Formula strategies (576 strategies)
 
 Signals written as formulas over prices and fundamentals: low volatility, 52-week high, value plus momentum, quality, multi-factor, time-series momentum, managed-futures trend and crypto.
 
@@ -8,11 +8,11 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Fork: Claude Opus QVML, 126-day (6-1) momentum, 20 bps costs, last 12 months](https://data.finzdata.com/s/fork-claude-opus-qvml-126-day-6-1-momentum-20-bps-costs-last-06d56f) | expr | top500 | 0.88 | 15 | -1.12 |
 | [AI Trading Championship winner: Nemotron-3 Ultra quality-value-momentum](https://data.finzdata.com/s/ai-trading-championship-winner-nemotron-3-ultra-quality-valu-ac4c37) | expr | top500 | 0.66 | 33 | -0.85 |
 | [Futures trend · 12-month time-series momentum · 26 markets (after Moskowitz, Ooi & Pedersen 2012)](https://data.finzdata.com/s/futures-trend-12-month-time-series-momentum-26-markets-after-d80d07) | expr | custom | 0.60 | 13 | -8.08 |
-| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 16 | 0.00 |
+| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 18 | 0.00 |
 | [AI Trading Championship 2nd: Claude Fable quality-momentum blend](https://data.finzdata.com/s/ai-trading-championship-2nd-claude-fable-quality-momentum-bl-4c837e) | expr | top500 | 0.59 | 33 | -0.47 |
 | [AI Trading Championship 2nd (11 models): Meta Muse Glimmer quality-value blend](https://data.finzdata.com/s/ai-trading-championship-2nd-11-models-meta-muse-glimmer-qual-f84ed1) | expr | top500 | 0.56 | 33 | -0.34 |
 | [AI Trading Championship 3rd: GPT-OSS-20B short-term momentum + value](https://data.finzdata.com/s/ai-trading-championship-3rd-gpt-oss-20b-short-term-momentum-321dcf) | expr | top500 | 0.54 | 33 | 1.09 |
-| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 16 | 0.00 |
+| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 18 | 0.00 |
 | [Round 2: HLE-Core-v2 Vol-Scaled Quality Momentum & Low-Beta](https://data.finzdata.com/s/round-2-hle-core-v2-vol-scaled-quality-momentum-low-beta-dafd61) | expr | top500 | 0.50 | 2 | 0.00 |
 | [Trend quality · top 50 · Top 1000 · long only](https://data.finzdata.com/s/trend-quality-top-50-top-1000-long-only-a59e09) | expr | top1000 | 0.45 | 41 | 0.62 |
 | [Trend quality · top 50 · Top 500 · long only](https://data.finzdata.com/s/trend-quality-top-50-top-500-long-only-747951) | expr | top500 | 0.45 | 34 | -0.11 |
@@ -80,7 +80,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [52-week high proximity · top 50 · Top 1000 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-1000-long-only-757c7a) | expr | top1000 | 0.00 | 33 | -2.65 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-24b3d3) | expr | top500 | 0.00 | 26 | -0.45 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-6e5c41) | expr | top500 | 0.00 | 26 | -0.52 |
-| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 3 | 0.00 |
+| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 5 | 0.00 |
 | [Book to Market and Sales Yield Combined Value](https://data.finzdata.com/s/book-to-market-and-sales-yield-combined-value-89731a) | expr | top3000 | 0.00 | 16 | -1.78 |
 | [Book-to-Market + Earnings Yield Factor](https://data.finzdata.com/s/book-to-market-earnings-yield-factor-16bb9d) | expr | top500 | 0.00 | 25 | 0.74 |
 | [Book-to-Market Momentum · 126d skip 21 · Top 500 · long_short](https://data.finzdata.com/s/book-to-market-momentum-126d-skip-21-top-500-long-short-c93f5d) | expr | top500 | 0.00 | 0 | 0.00 |
@@ -96,9 +96,9 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Composite Factor · value profitability and low leverage](https://data.finzdata.com/s/composite-factor-value-profitability-and-low-leverage-7a65c2) | expr | top1000 | 0.00 | 10 | 0.13 |
 | [Composite Factor Zscore Quality Value](https://data.finzdata.com/s/composite-factor-zscore-quality-value-1f686d) | expr | top1000 | 0.00 | 27 | 2.84 |
 | [Composite value quality size · top1000 · long short](https://data.finzdata.com/s/composite-value-quality-size-top1000-long-short-ca2b75) | expr | top1000 | 0.00 | 32 | 4.27 |
-| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 45 | -6.43 |
-| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 45 | -5.29 |
-| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 45 | -3.07 |
+| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 47 | -6.52 |
+| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 47 | -5.17 |
+| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 47 | -3.00 |
 | [Currency momentum · euro, yen, dollar index (after Menkhoff, Sarno, Schmeling & Schrimpf 2012)](https://data.finzdata.com/s/currency-momentum-euro-yen-dollar-index-after-menkhoff-sarno-571084) | expr | custom | 0.00 | 32 | 4.21 |
 | [Dist from High Momentum Top 1000 Long Only](https://data.finzdata.com/s/dist-from-high-momentum-top-1000-long-only-327a0d) | expr | top1000 | 0.00 | 33 | 1.50 |
 | [Dist High Reversal With Volume Filter](https://data.finzdata.com/s/dist-high-reversal-with-volume-filter-60dc10) | expr | top500 | 0.00 | 21 | -0.41 |
@@ -119,6 +119,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Dividend Yield Momentum 12M Skip 1M · Top 50 · Top 1000 · Long Only](https://data.finzdata.com/s/dividend-yield-momentum-12m-skip-1m-top-50-top-1000-long-onl-88d492) | expr | top1000 | 0.00 | 33 | -0.49 |
 | [Dividend Yield Momentum 12M Skip 1M · Top 50 · Top 500 · Long Only](https://data.finzdata.com/s/dividend-yield-momentum-12m-skip-1m-top-50-top-500-long-only-e7e6b8) | expr | top500 | 0.00 | 26 | -1.06 |
 | [Dividend Yield Momentum · 252d skip 0 · Top 1000 · long only](https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-0-top-1000-long-only-aa1c7a) | expr | top1000 | 0.00 | 0 | 0.00 |
+| [Dividend Yield Momentum · 252d skip 21 · Top 1000 · Long Only](https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-21-top-1000-long-only-2fa318) | expr | top1000 | 0.00 | 0 | 0.00 |
 | [Dividend Yield Momentum 252d skip 63 top 50 Top 500 long only](https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-63-top-50-top-500-long-onl-3bf0c0) | expr | top500 | 0.00 | 24 | -1.22 |
 | [Dividend Yield Momentum 252d Skip 63d · Top 30 · Top 500 · Long Only](https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-63d-top-30-top-500-long-on-59cab2) | expr | top500 | 0.00 | 26 | -3.17 |
 | [Dividend Yield Momentum Filter · dividend yield rank times 63d momentum](https://data.finzdata.com/s/dividend-yield-momentum-filter-dividend-yield-rank-times-63d-7f5095) | expr | top1000 | 0.00 | 15 | -1.49 |
@@ -157,6 +158,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Earnings Yield Momentum 12M Skip 1M · Top 50 · Top 1000 · Long Only](https://data.finzdata.com/s/earnings-yield-momentum-12m-skip-1m-top-50-top-1000-long-onl-bd1676) | expr | top1000 | 0.00 | 27 | -1.32 |
 | [Earnings Yield Momentum 12M Skip 1M · Top 50 · Top 500 · Long/Short](https://data.finzdata.com/s/earnings-yield-momentum-12m-skip-1m-top-50-top-500-long-shor-5d1d5c) | expr | top500 | 0.00 | 26 | 0.85 |
 | [Earnings Yield Momentum 12M \| Top 500 \| Long Only](https://data.finzdata.com/s/earnings-yield-momentum-12m-top-500-long-only-09f44d) | expr | top500 | 0.00 | 21 | -1.19 |
+| [Earnings Yield Momentum · 252d skip 21 · Top 1000 · Long-Short](https://data.finzdata.com/s/earnings-yield-momentum-252d-skip-21-top-1000-long-short-e3e959) | expr | top1000 | 0.00 | 0 | 0.00 |
 | [Earnings Yield Momentum 252d skip 63 · top 40 · Top 500 · long only](https://data.finzdata.com/s/earnings-yield-momentum-252d-skip-63-top-40-top-500-long-onl-c0565e) | expr | top500 | 0.00 | 23 | -1.54 |
 | [Earnings Yield Momentum 252d skip 63 top 50 Top 1000 long only](https://data.finzdata.com/s/earnings-yield-momentum-252d-skip-63-top-50-top-1000-long-on-0f6919) | expr | top1000 | 0.00 | 31 | -1.50 |
 | [Earnings Yield Momentum 6M Skip 1M · Top 40 · Top 1000 · Long Only](https://data.finzdata.com/s/earnings-yield-momentum-6m-skip-1m-top-40-top-1000-long-only-eb710d) | expr | top1000 | 0.00 | 33 | -1.02 |
@@ -255,6 +257,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Factor Sales Yield - Leverage (Quarterly, Top 3000, L/S)](https://data.finzdata.com/s/factor-sales-yield-leverage-quarterly-top-3000-l-s-26d1f3) | expr | top3000 | 0.00 | 33 | -0.73 |
 | [Factor Value Quality Composite · Monthly · Top 1000](https://data.finzdata.com/s/factor-value-quality-composite-monthly-top-1000-d6f6b5) | expr | top1000 | 0.00 | 33 | 1.31 |
 | [Fundamental‑Adjusted Momentum with Cost](https://data.finzdata.com/s/fundamental-adjusted-momentum-with-cost-86f0a2) | expr | top500 | 0.00 | 25 | -0.06 |
+| [Fundamental Momentum · ROE + 12M · Top 500 · Long-Short](https://data.finzdata.com/s/fundamental-momentum-roe-12m-top-500-long-short-f38c97) | expr | top500 | 0.00 | 0 | 0.00 |
 | [Growth quality composite factor](https://data.finzdata.com/s/growth-quality-composite-factor-954d5f) | expr | top1000 | 0.00 | 15 | 1.19 |
 | [Industry-Neutral Momentum · 126d skip 21 · Top 1000 · Long-Short](https://data.finzdata.com/s/industry-neutral-momentum-126d-skip-21-top-1000-long-short-8f4700) | expr | top1000 | 0.00 | 6 | 3.47 |
 | [Leverage Adjusted Momentum 126d skip 21 top 40 Top 1000 long_short](https://data.finzdata.com/s/leverage-adjusted-momentum-126d-skip-21-top-40-top-1000-long-f92f5d) | expr | top1000 | 0.00 | 31 | -2.69 |
@@ -354,6 +357,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Quality Momentum 126d skip 21 top 30 Top 1000 long only](https://data.finzdata.com/s/quality-momentum-126d-skip-21-top-30-top-1000-long-only-d0d7ba) | expr | top1000 | 0.00 | 31 | -3.24 |
 | [Quality Momentum · 126d skip 21 · Top 500 · Long Only](https://data.finzdata.com/s/quality-momentum-126d-skip-21-top-500-long-only-1d0cc4) | expr | top500 | 0.00 | 5 | 13.93 |
 | [Quality Momentum · 126d skip 21 · Top 500 · Long Only](https://data.finzdata.com/s/quality-momentum-126d-skip-21-top-500-long-only-532990) | expr | top500 | 0.00 | 6 | 11.86 |
+| [Quality Momentum · 126d skip 21 · Top 500 · Long Only](https://data.finzdata.com/s/quality-momentum-126d-skip-21-top-500-long-only-912875) | expr | top500 | 0.00 | 0 | 0.00 |
 | [Quality-Momentum 126d Skip 21d · Top 40 · Top 500 · Long Only](https://data.finzdata.com/s/quality-momentum-126d-skip-21d-top-40-top-500-long-only-d53ed0) | expr | top500 | 0.00 | 26 | -1.13 |
 | [Quality-Momentum · 12m momentum + ROE · Top 1000 · long only](https://data.finzdata.com/s/quality-momentum-12m-momentum-roe-top-1000-long-only-a5b5e2) | expr | top1000 | 0.00 | 0 | 0.00 |
 | [Quality-Momentum 12M Skip 1M · ROE Filter · Top 30 · Top 500 · Long Only](https://data.finzdata.com/s/quality-momentum-12m-skip-1m-roe-filter-top-30-top-500-long-fb2be6) | expr | top500 | 0.00 | 26 | -1.61 |
@@ -454,6 +458,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Short-term reversal · 21d losers · top 50 · Top 1000 · long only · weekly](https://data.finzdata.com/s/short-term-reversal-21d-losers-top-50-top-1000-long-only-wee-26d8bd) | expr | top1000 | 0.00 | 33 | 0.19 |
 | [Short-term reversal 21d · top 50 · Top 1000 · long/short](https://data.finzdata.com/s/short-term-reversal-21d-top-50-top-1000-long-short-6915e3) | expr | top1000 | 0.00 | 33 | -1.36 |
 | [Short-Term Reversal · 5-day return · Top 1000 · long_short](https://data.finzdata.com/s/short-term-reversal-5-day-return-top-1000-long-short-74e40d) | expr | top1000 | 0.00 | 2 | 0.00 |
+| [Short-Term Reversal · 5d/20d · Top 3000 · Long-Short](https://data.finzdata.com/s/short-term-reversal-5d-20d-top-3000-long-short-4d2975) | expr | top3000 | 0.00 | 0 | 0.00 |
 | [Short-Term Reversal 5D Skip 1D Long/Short Top500](https://data.finzdata.com/s/short-term-reversal-5d-skip-1d-long-short-top500-7baa8f) | expr | top500 | 0.00 | 26 | 1.28 |
 | [Short-Term Reversal 5D Skip 1D · Top 100 · Top 3000 · Long/Short](https://data.finzdata.com/s/short-term-reversal-5d-skip-1d-top-100-top-3000-long-short-8daa6d) | expr | top3000 | 0.00 | 33 | -1.62 |
 | [Short-Term Reversal 5d · Top 100 · Top 1000 · Long/Short](https://data.finzdata.com/s/short-term-reversal-5d-top-100-top-1000-long-short-1c2abe) | expr | top1000 | 0.00 | 33 | 2.42 |
@@ -528,6 +533,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Value-Momentum Blend 12M/1M Skip 1M · Top 50 · Top 1000 · Long Only](https://data.finzdata.com/s/value-momentum-blend-12m-1m-skip-1m-top-50-top-1000-long-onl-9f3215) | expr | top1000 | 0.00 | 33 | -1.88 |
 | [Value-Momentum Blend 12M/1M Skip 1M · Top 50 · Top 1000 · Long Only](https://data.finzdata.com/s/value-momentum-blend-12m-1m-skip-1m-top-50-top-1000-long-onl-bb29af) | expr | top1000 | 0.00 | 33 | -1.88 |
 | [Value-Momentum Blend 12M/1M Skip 1M · Top 50 · Top 1000 · Long Only](https://data.finzdata.com/s/value-momentum-blend-12m-1m-skip-1m-top-50-top-1000-long-onl-ec1d52) | expr | top1000 | 0.00 | 33 | -1.88 |
+| [Value-Momentum Blend · 12M/1M · Top 1000 · Long-Short](https://data.finzdata.com/s/value-momentum-blend-12m-1m-top-1000-long-short-985e6e) | expr | top1000 | 0.00 | 0 | 0.00 |
 | [Value-Momentum Blend · 12m momentum + earnings yield · Top 1000 · Long-Short](https://data.finzdata.com/s/value-momentum-blend-12m-momentum-earnings-yield-top-1000-lo-3e459c) | expr | top1000 | 0.00 | 12 | -3.20 |
 | [Value-Momentum Blend · 12m momentum + earnings yield · Top 500 · long only](https://data.finzdata.com/s/value-momentum-blend-12m-momentum-earnings-yield-top-500-lon-f17b42) | expr | top500 | 0.00 | 4 | 24.96 |
 | [Value-Momentum Blend 12M Skip 1M Top 50 Top500 Long Only](https://data.finzdata.com/s/value-momentum-blend-12m-skip-1m-top-50-top500-long-only-c6f335) | expr | top500 | 0.00 | 26 | -1.38 |

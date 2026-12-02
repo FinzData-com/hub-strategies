@@ -1,0 +1,24 @@
+{
+  "description": "High-ROE firms with strong price momentum benefit from compounding of high returns on capital, creating a 'quality growth' effect that is not fully arbitraged due to institutional constraints; falsified if the long-short portfolio sorted on ROE-momentum interaction does not generate a positive forward alpha relative to the Fama-French 5-factor model after 30 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "fundamental-momentum-roe-12m-top-500-long-short-f38c97",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "rank(roe) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 40,
+    "universe": "top500"
+  },
+  "title": "Fundamental Momentum \u00b7 ROE + 12M \u00b7 Top 500 \u00b7 Long-Short",
+  "universe": "top500"
+}

@@ -92,8 +92,8 @@
   {
     "dsr": 0.8173,
     "family": "ma_cross",
-    "forward_days": 16,
-    "forward_sharpe": 0.0,
+    "forward_days": 18,
+    "forward_sharpe": 3.8501336875184875,
     "slug": "bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71",
     "title": "Bitcoin trend \u00b7 20/100 moving average (after Liu & Tsyvinski 2021)",
     "universe": "custom",
@@ -182,8 +182,8 @@
   {
     "dsr": 0.7622,
     "family": "ma_cross",
-    "forward_days": 16,
-    "forward_sharpe": -6.937905086348821,
+    "forward_days": 18,
+    "forward_sharpe": -6.327186690308814,
     "slug": "bitcoin-trend-50-200-moving-average-2f29cd",
     "title": "Bitcoin trend \u00b7 50/200 moving average",
     "universe": "custom",
@@ -402,7 +402,7 @@
   {
     "dsr": 0.6192,
     "family": "ma_cross",
-    "forward_days": 16,
+    "forward_days": 18,
     "forward_sharpe": 0.0,
     "slug": "ether-trend-20-100-moving-average-c7c9b2",
     "title": "Ether trend \u00b7 20/100 moving average",
@@ -442,7 +442,7 @@
   {
     "dsr": 0.5966,
     "family": "expr",
-    "forward_days": 16,
+    "forward_days": 18,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7",
     "title": "Bitcoin vs Ether dual momentum \u00b7 4-week \u00b7 cash when both fall",
@@ -522,7 +522,7 @@
   {
     "dsr": 0.5371,
     "family": "expr",
-    "forward_days": 16,
+    "forward_days": 18,
     "forward_sharpe": 0.0,
     "slug": "crypto-time-series-momentum-4-week-10-large-coins-4aa4d7",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 10 large coins",
@@ -582,8 +582,8 @@
   {
     "dsr": 0.4627,
     "family": "momentum",
-    "forward_days": 16,
-    "forward_sharpe": -4.807314592707848,
+    "forward_days": 18,
+    "forward_sharpe": -5.056264211210475,
     "slug": "crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a",
     "title": "Crypto large-cap momentum \u00b7 3-week \u00b7 top 3 of 10 (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1582,8 +1582,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 45,
-    "forward_sharpe": -5.586039428800549,
+    "forward_days": 47,
+    "forward_sharpe": -5.391357962474953,
     "slug": "bitcoin-50-200-moving-average-trend-2a424b",
     "title": "Bitcoin 50/200 moving-average trend",
     "universe": "custom",
@@ -1592,7 +1592,7 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 3,
+    "forward_days": 5,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9",
     "title": "Bitcoin Mean Reversion \u00b7 RSI(14) < 30 / > 70 \u00b7 daily \u00b7 long_short",
@@ -1752,8 +1752,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 45,
-    "forward_sharpe": -6.43211444329096,
+    "forward_days": 47,
+    "forward_sharpe": -6.51715476890138,
     "slug": "crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2",
     "title": "Crypto cross-sectional momentum \u00b7 4-week \u00b7 top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1762,8 +1762,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 45,
-    "forward_sharpe": -5.291548595762849,
+    "forward_days": 47,
+    "forward_sharpe": -5.174955201412088,
     "slug": "crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da",
     "title": "Crypto low volatility \u00b7 3 lowest-volatility of 15 coins",
     "universe": "custom",
@@ -1772,8 +1772,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 45,
-    "forward_sharpe": -3.066345333224202,
+    "forward_days": 47,
+    "forward_sharpe": -2.9979734362788957,
     "slug": "crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 15 coins, cash otherwise",
     "universe": "custom",
@@ -1978,6 +1978,16 @@
     "title": "Dividend Yield Momentum \u00b7 252d skip 0 \u00b7 Top 1000 \u00b7 long only",
     "universe": "top1000",
     "url": "https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-0-top-1000-long-only-aa1c7a"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "dividend-yield-momentum-252d-skip-21-top-1000-long-only-2fa318",
+    "title": "Dividend Yield Momentum \u00b7 252d skip 21 \u00b7 Top 1000 \u00b7 Long Only",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/dividend-yield-momentum-252d-skip-21-top-1000-long-only-2fa318"
   },
   {
     "dsr": 0.0,
@@ -2408,6 +2418,16 @@
     "title": "Earnings Yield Momentum 12M | Top 500 | Long Only",
     "universe": "top500",
     "url": "https://data.finzdata.com/s/earnings-yield-momentum-12m-top-500-long-only-09f44d"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "earnings-yield-momentum-252d-skip-21-top-1000-long-short-e3e959",
+    "title": "Earnings Yield Momentum \u00b7 252d skip 21 \u00b7 Top 1000 \u00b7 Long-Short",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/earnings-yield-momentum-252d-skip-21-top-1000-long-short-e3e959"
   },
   {
     "dsr": 0.0,
@@ -2992,8 +3012,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 45,
-    "forward_sharpe": -4.744812201486717,
+    "forward_days": 47,
+    "forward_sharpe": -4.674298874139646,
     "slug": "ethereum-50-200-moving-average-trend-86a176",
     "title": "Ethereum 50/200 moving-average trend",
     "universe": "custom",
@@ -3498,6 +3518,16 @@
     "title": "Fundamental\u2011Adjusted Momentum with Cost",
     "universe": "top500",
     "url": "https://data.finzdata.com/s/fundamental-adjusted-momentum-with-cost-86f0a2"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "fundamental-momentum-roe-12m-top-500-long-short-f38c97",
+    "title": "Fundamental Momentum \u00b7 ROE + 12M \u00b7 Top 500 \u00b7 Long-Short",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/fundamental-momentum-roe-12m-top-500-long-short-f38c97"
   },
   {
     "dsr": 0.0,
@@ -5362,6 +5392,16 @@
   {
     "dsr": 0.0,
     "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "quality-momentum-126d-skip-21-top-500-long-only-912875",
+    "title": "Quality Momentum \u00b7 126d skip 21 \u00b7 Top 500 \u00b7 Long Only",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/quality-momentum-126d-skip-21-top-500-long-only-912875"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
     "forward_days": 26,
     "forward_sharpe": -1.1312734552918222,
     "slug": "quality-momentum-126d-skip-21d-top-40-top-500-long-only-d53ed0",
@@ -6391,6 +6431,16 @@
   },
   {
     "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "short-term-reversal-5d-20d-top-3000-long-short-4d2975",
+    "title": "Short-Term Reversal \u00b7 5d/20d \u00b7 Top 3000 \u00b7 Long-Short",
+    "universe": "top3000",
+    "url": "https://data.finzdata.com/s/short-term-reversal-5d-20d-top-3000-long-short-4d2975"
+  },
+  {
+    "dsr": 0.0,
     "family": "momentum",
     "forward_days": 0,
     "forward_sharpe": 0.0,
@@ -7358,6 +7408,16 @@
     "title": "Value-Momentum Blend 12M/1M Skip 1M \u00b7 Top 50 \u00b7 Top 1000 \u00b7 Long Only",
     "universe": "top1000",
     "url": "https://data.finzdata.com/s/value-momentum-blend-12m-1m-skip-1m-top-50-top-1000-long-onl-ec1d52"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "value-momentum-blend-12m-1m-top-1000-long-short-985e6e",
+    "title": "Value-Momentum Blend \u00b7 12M/1M \u00b7 Top 1000 \u00b7 Long-Short",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/value-momentum-blend-12m-1m-top-1000-long-short-985e6e"
   },
   {
     "dsr": 0.0,

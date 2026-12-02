@@ -43,7 +43,7 @@ Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titm
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-short-c7ab0a) | momentum | top1000 | 0.51 | 41 | 1.04 |
 | [Momentum 252d skip 0 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-0-top-20-top-1000-long-short-88a9ae) | momentum | top1000 | 0.51 | 41 | 1.34 |
 | [Momentum 252d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-21-top-20-top-1000-long-short-73eeb3) | momentum | top1000 | 0.48 | 41 | 1.16 |
-| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 16 | -4.81 |
+| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 18 | -5.06 |
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-only-bf15d4) | momentum | top1000 | 0.46 | 41 | 1.39 |
 | [Momentum 63d skip 21 · top 20 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-21-top-20-top-500-long-short-619b48) | momentum | top500 | 0.45 | 34 | -2.45 |
 | [Momentum 126d skip 0 · top 50 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-0-top-50-top-1000-long-short-d1ef18) | momentum | top1000 | 0.45 | 41 | 1.03 |

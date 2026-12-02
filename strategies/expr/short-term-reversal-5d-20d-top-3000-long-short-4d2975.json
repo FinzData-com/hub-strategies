@@ -1,0 +1,24 @@
+{
+  "description": "Short-term reversal arises from liquidity provision and microstructure noise, so a strategy buying recent losers and selling recent winners over a 5-day horizon with a 20-day skip should earn a positive premium that decays with holding period; falsified if the strategy's forward Sharpe is not significantly positive after 40 bps costs reflecting higher turnover.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5d-20d-top-3000-long-short-4d2975",
+  "spec": {
+    "costs_bps": 40,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long_short",
+    "signal": {
+      "expr": "-rank(ret(5))",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 100,
+    "universe": "top3000"
+  },
+  "title": "Short-Term Reversal \u00b7 5d/20d \u00b7 Top 3000 \u00b7 Long-Short",
+  "universe": "top3000"
+}

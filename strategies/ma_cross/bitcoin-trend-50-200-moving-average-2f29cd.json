@@ -2,9 +2,9 @@
   "description": "Holds Bitcoin while its 50-day average is above its 200-day average (the golden cross), cash otherwise. Falsified if the slower filter gives back more than it saves. Backtested on FinzData crypto daily closes (7-day weeks, weekends included), costs as stated, re-run free on full history.",
   "dsr": 0.7622,
   "family": "ma_cross",
-  "forward_days": 16,
-  "forward_return": -0.16130129471143295,
-  "forward_sharpe": -6.937905086348821,
+  "forward_days": 18,
+  "forward_return": -0.1599648891814791,
+  "forward_sharpe": -6.327186690308814,
   "slug": "bitcoin-trend-50-200-moving-average-2f29cd",
   "spec": {
     "costs_bps": 10,

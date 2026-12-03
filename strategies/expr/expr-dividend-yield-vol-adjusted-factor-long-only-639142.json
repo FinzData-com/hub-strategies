@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with low realized volatility offer income with reduced drawdown risk, an effect that should persist after transaction costs; falsified if forward Sharpe <=0 or turnover erodes returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 33,
+  "forward_days": 35,
   "forward_return": -0.040562153822832014,
-  "forward_sharpe": -2.172183027796221,
+  "forward_sharpe": -2.108127436824566,
   "slug": "expr-dividend-yield-vol-adjusted-factor-long-only-639142",
   "spec": {
     "costs_bps": 10,

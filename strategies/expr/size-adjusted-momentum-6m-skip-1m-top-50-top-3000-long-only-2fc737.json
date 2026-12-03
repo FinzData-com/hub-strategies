@@ -2,9 +2,9 @@
   "description": "Momentum in smaller caps (adjusted for log market cap) with 6-month lookback (skipping 1 month) captures the size-momentum interaction; falsified if size adjustment does not yield higher forward Sharpe than large-cap momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 33,
-  "forward_return": -0.001866304378184469,
-  "forward_sharpe": -0.024163780055269066,
+  "forward_days": 35,
+  "forward_return": -0.00036707643568778536,
+  "forward_sharpe": 0.052788070981683255,
   "slug": "size-adjusted-momentum-6m-skip-1m-top-50-top-3000-long-only-2fc737",
   "spec": {
     "costs_bps": 15,

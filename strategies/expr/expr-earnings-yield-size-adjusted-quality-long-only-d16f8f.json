@@ -2,9 +2,9 @@
   "description": "Earnings yield adjusted for size and leverage should identify undervalued high quality firms with lower distress risk, persisting due to limited arbitrage; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 33,
-  "forward_return": -0.05546578838900951,
-  "forward_sharpe": -2.3618678129514503,
+  "forward_days": 35,
+  "forward_return": -0.055686389856976826,
+  "forward_sharpe": -2.301459802039647,
   "slug": "expr-earnings-yield-size-adjusted-quality-long-only-d16f8f",
   "spec": {
     "costs_bps": 10,

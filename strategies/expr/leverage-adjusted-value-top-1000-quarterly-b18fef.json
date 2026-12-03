@@ -2,9 +2,9 @@
   "description": "High book-to-market among low-leverage firms avoids distress risk and isolates the pure value premium; falsified if low-leverage value does not outperform high-leverage value after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 33,
-  "forward_return": -0.06924050013628658,
-  "forward_sharpe": -2.839678133438197,
+  "forward_days": 35,
+  "forward_return": -0.06956798696442679,
+  "forward_sharpe": -2.768778973410554,
   "slug": "leverage-adjusted-value-top-1000-quarterly-b18fef",
   "spec": {
     "costs_bps": 10,

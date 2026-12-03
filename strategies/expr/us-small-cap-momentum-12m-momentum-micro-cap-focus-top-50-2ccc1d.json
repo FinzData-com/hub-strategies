@@ -1,0 +1,24 @@
+{
+  "description": "Momentum is stronger in smaller, less-analyzed stocks due to slower information diffusion; if the strategy fails to beat large-cap momentum after costs, the size-dependent anomaly is falsified.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-small-cap-momentum-12m-momentum-micro-cap-focus-top-50-2ccc1d",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(252) - ret(21)) * rank(-log_mcap)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 50,
+    "universe": "top3000"
+  },
+  "title": "US Small-Cap Momentum \u00b7 12m Momentum \u00b7 Micro-Cap Focus \u00b7 Top 50",
+  "universe": "top3000"
+}

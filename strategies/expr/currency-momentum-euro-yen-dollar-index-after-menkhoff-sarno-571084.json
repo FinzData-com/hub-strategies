@@ -2,9 +2,9 @@
   "description": "'Currency Momentum Strategies' found past winners among currencies keep winning for up to a year. Approximation with three currency ETFs: hold the one with the best 3-month return. Falsified if it does not beat holding all three equally.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": 0.030316832160997897,
-  "forward_sharpe": 4.2130255616963215,
+  "forward_days": 33,
+  "forward_return": 0.03413044090263795,
+  "forward_sharpe": 4.617924640324635,
   "slug": "currency-momentum-euro-yen-dollar-index-after-menkhoff-sarno-571084",
   "spec": {
     "costs_bps": 10,

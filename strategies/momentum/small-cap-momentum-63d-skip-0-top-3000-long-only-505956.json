@@ -2,9 +2,9 @@
   "description": "Momentum effects are stronger in smaller, less-analyzed stocks due to slower information diffusion and higher limits to arbitrage; restricting to top3000 (ex-top1000) should capture this small-cap momentum premium; falsified if forward Sharpe is not higher than the comparable top500 63d skip 0 strategy (currently -4.14).",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 5,
-  "forward_return": 0.03366153942382377,
-  "forward_sharpe": 8.420012640797333,
+  "forward_days": 7,
+  "forward_return": 0.030364188875742215,
+  "forward_sharpe": 5.921194065064026,
   "slug": "small-cap-momentum-63d-skip-0-top-3000-long-only-505956",
   "spec": {
     "costs_bps": 30,

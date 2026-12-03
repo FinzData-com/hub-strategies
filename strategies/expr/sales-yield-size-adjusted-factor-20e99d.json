@@ -2,9 +2,9 @@
   "description": "High sales yield in small caps reflects pricing power and should persist due to limited analyst coverage; falsified if the size-adjusted sales yield portfolio fails to generate positive forward excess return.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.014715045153710582,
-  "forward_sharpe": 8.60576079318793,
+  "forward_days": 6,
+  "forward_return": 0.012817757831844467,
+  "forward_sharpe": 5.6359648929138215,
   "slug": "sales-yield-size-adjusted-factor-20e99d",
   "spec": {
     "costs_bps": 25,

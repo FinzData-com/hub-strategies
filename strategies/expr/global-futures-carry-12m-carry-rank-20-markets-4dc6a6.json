@@ -1,0 +1,45 @@
+{
+  "description": "Carry predicts returns across asset classes due to risk premia and limits to arbitrage; if a diversified futures carry strategy yields a non-positive forward Sharpe, the cross-asset carry premium is falsified.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "global-futures-carry-12m-carry-rank-20-markets-4dc6a6",
+  "spec": {
+    "costs_bps": 5,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "rank(ret(252) / vol(252))",
+      "type": "expr"
+    },
+    "start": "2010-01-01",
+    "top_n": 10,
+    "universe": [
+      "ES",
+      "NQ",
+      "YM",
+      "RTY",
+      "ZB",
+      "ZN",
+      "ZF",
+      "ZT",
+      "GC",
+      "SI",
+      "CL",
+      "HO",
+      "RB",
+      "NG",
+      "ZC",
+      "ZS",
+      "ZW",
+      "KE",
+      "CC",
+      "KC"
+    ]
+  },
+  "title": "Global Futures Carry \u00b7 12m Carry Rank \u00b7 20 Markets",
+  "universe": "custom"
+}

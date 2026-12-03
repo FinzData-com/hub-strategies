@@ -2,7 +2,7 @@
   "description": "Momentum effects are stronger in less liquid, less analyzed microcaps due to slower information diffusion; falsified if forward Sharpe is not positive or is lower than large-cap momentum after 20 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "us-small-cap-momentum-9m-momentum-microcap-universe-long-onl-0916d3",

@@ -2,9 +2,9 @@
   "description": "Longer-horizon crossovers filter noise and capture secular trends in small and mid caps where information travels slowly; falsified if the signal does not outperform a random long portfolio of the same universe after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 33,
-  "forward_return": 0.01350437933239279,
-  "forward_sharpe": 0.6777804693615969,
+  "forward_days": 35,
+  "forward_return": 0.013513513513513375,
+  "forward_sharpe": 0.6585161983651029,
   "slug": "slow-trend-100-300-top-3000-weekly-0b703e",
   "spec": {
     "costs_bps": 10,

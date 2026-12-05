@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong 12-month momentum skipping 1 month capture quality and momentum premia; falsified if forward Sharpe <= 0 or underperforms momentum-only baseline.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.033256059658012704,
-  "forward_sharpe": -2.0086337760662847,
+  "forward_days": 39,
+  "forward_return": -0.024444809157956326,
+  "forward_sharpe": -1.3423715998107226,
   "slug": "quality-momentum-12m-skip-1m-top-30-top-1000-long-only-ebc238",
   "spec": {
     "costs_bps": 10,

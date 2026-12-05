@@ -2,9 +2,9 @@
   "description": "Oversold RSI signals temporary pessimism and subsequent reversion, so buying low RSI stocks should earn mean reversion premium; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.0438731846951701,
-  "forward_sharpe": -0.29765932736749895,
+  "forward_days": 25,
+  "forward_return": 0.007562341857931365,
+  "forward_sharpe": 0.459293472406913,
   "slug": "rsi-mean-reversion-expr-top-500-e6df4f",
   "spec": {
     "costs_bps": 10,

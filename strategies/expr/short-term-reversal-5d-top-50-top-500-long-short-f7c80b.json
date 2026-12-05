@@ -2,9 +2,9 @@
   "description": "Liquidity-driven selling and bid-ask bounce push prices temporarily below fair value, so recent losers bounce as liquidity providers are compensated; falsified if five-day losers continue to underperform winners over the following week after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": 0.1371819590620278,
-  "forward_sharpe": 4.637362947689042,
+  "forward_days": 30,
+  "forward_return": 0.18660385741222174,
+  "forward_sharpe": 5.500969623318934,
   "slug": "short-term-reversal-5d-top-50-top-500-long-short-f7c80b",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Oversold large caps (RSI < 30) rebound from panic selling; if buying bottom decile RSI(14) stocks monthly fails to beat momentum after costs, the mean reversion hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.07239906635491089,
-  "forward_sharpe": -0.4273015271205684,
+  "forward_days": 30,
+  "forward_return": -0.034140707858720254,
+  "forward_sharpe": 0.028583129534832837,
   "slug": "rsi-mean-reversion-top-500-long-only-ecbae7",
   "spec": {
     "costs_bps": 10,

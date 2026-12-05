@@ -2,9 +2,9 @@
   "description": "Information diffuses slowly and investors anchor to stale reference prices, so the 50/200 crossover captures persistent regime shifts in individual names; falsified if post-golden-cross returns are indistinguishable from post-death-cross returns.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 26,
-  "forward_return": -0.09033746387108521,
-  "forward_sharpe": -0.6496791321230532,
+  "forward_days": 30,
+  "forward_return": -0.07578094533511281,
+  "forward_sharpe": -0.43612300493361233,
   "slug": "ma-cross-50-200-top-50-top-500-long-only-830759",
   "spec": {
     "costs_bps": 20,

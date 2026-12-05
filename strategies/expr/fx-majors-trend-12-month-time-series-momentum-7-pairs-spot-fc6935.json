@@ -2,9 +2,9 @@
   "description": "Holds each of the seven major currency pairs (EURUSD, USDJPY, GBPUSD, AUDUSD, USDCAD, USDCHF, NZDUSD) whose 12-month change is positive, equally weighted, monthly. Falsified if spot FX trends do not persist past a year. Backtested on FinzData FX daily closes (spot: the price change only, no interest differential), costs as stated, re-run free on full history.",
   "dsr": 0.0028,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": -0.008832442139186658,
-  "forward_sharpe": -5.758272212423411,
+  "forward_days": 16,
+  "forward_return": -0.0026054401590521747,
+  "forward_sharpe": -1.108975208302792,
   "slug": "fx-majors-trend-12-month-time-series-momentum-7-pairs-spot-fc6935",
   "spec": {
     "costs_bps": 2,

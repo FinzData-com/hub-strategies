@@ -2,9 +2,9 @@
   "description": "Selecting low-volatility stocks within 252-day momentum leaders exploits the low-vol anomaly; if risk-adjusted returns do not exceed high-vol momentum, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": -0.019204408874024637,
-  "forward_sharpe": -0.47602703825278037,
+  "forward_days": 31,
+  "forward_return": -0.012621045057502722,
+  "forward_sharpe": -0.24401040348152409,
   "slug": "low-vol-momentum-252d-top-40-top-500-long-only-0f3038",
   "spec": {
     "costs_bps": 10,

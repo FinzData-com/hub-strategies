@@ -2,9 +2,9 @@
   "description": "High dividend yield with momentum reflects sustainable payouts + price appreciation; dividends provide downside cushion during momentum crashes. Falsified if forward Sharpe < 0.2 or dividend cut frequency > 10% annually.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.03598439197866243,
-  "forward_sharpe": -1.7853903440369103,
+  "forward_days": 30,
+  "forward_return": -0.02854193420922646,
+  "forward_sharpe": -1.2683966518458074,
   "slug": "dividend-yield-momentum-top-500-long-only-873b93",
   "spec": {
     "costs_bps": 10,

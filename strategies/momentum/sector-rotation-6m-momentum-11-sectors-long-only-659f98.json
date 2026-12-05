@@ -1,0 +1,37 @@
+{
+  "description": "Sector momentum captures business cycle rotation and institutional rebalancing flows; top sectors benefit from persistent fund flows. Falsified if strategy underperforms equal-weight sector portfolio during regime shifts.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "sector-rotation-6m-momentum-11-sectors-long-only-659f98",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 126,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2010-01-01",
+    "top_n": 3,
+    "universe": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLRE",
+      "XLU",
+      "XLV",
+      "XLY",
+      "XLC"
+    ]
+  },
+  "title": "Sector Rotation \u00b7 6m Momentum \u00b7 11 Sectors \u00b7 Long Only",
+  "universe": "custom"
+}

@@ -2,9 +2,9 @@
   "description": "Low-leverage firms with strong 12-month momentum (skipping 1 month) have more sustainable trends due to lower financial distress risk; falsified if leverage adjustment does not improve Sharpe or reduce tail risk vs. raw momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.07178804607298683,
-  "forward_sharpe": -2.34925530833122,
+  "forward_days": 39,
+  "forward_return": -0.03418891743361974,
+  "forward_sharpe": -0.9214633575409701,
   "slug": "leverage-adjusted-momentum-12m-skip-1m-top-50-top-1000-long-2a90a3",
   "spec": {
     "costs_bps": 10,

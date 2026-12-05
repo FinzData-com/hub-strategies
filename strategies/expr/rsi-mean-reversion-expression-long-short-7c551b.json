@@ -2,9 +2,9 @@
   "description": "Extreme overbought and oversold conditions measured by RSI should mean revert over weeks due to behavioral overreaction, falsified if forward Sharpe is negative after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": -0.018301413192593263,
-  "forward_sharpe": -1.0916298753386733,
+  "forward_days": 17,
+  "forward_return": 0.008402874709703356,
+  "forward_sharpe": 0.5972428660621241,
   "slug": "rsi-mean-reversion-expression-long-short-7c551b",
   "spec": {
     "costs_bps": 20,

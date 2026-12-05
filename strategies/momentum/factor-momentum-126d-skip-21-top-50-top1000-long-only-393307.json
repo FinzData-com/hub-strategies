@@ -2,9 +2,9 @@
   "description": "Factor exposures exhibit momentum because institutional rebalancing is slow; falsified if 126 day skip 21 factor momentum shows non-positive forward Sharpe.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 3,
-  "forward_return": 0.024437390459296493,
-  "forward_sharpe": 12.787099343949368,
+  "forward_days": 7,
+  "forward_return": 0.06508680503982722,
+  "forward_sharpe": 17.32430272839007,
   "slug": "factor-momentum-126d-skip-21-top-50-top1000-long-only-393307",
   "spec": {
     "costs_bps": 20,

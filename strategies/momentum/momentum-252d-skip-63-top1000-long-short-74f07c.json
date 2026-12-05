@@ -2,9 +2,9 @@
   "description": "Longer lookback with skip reduces whipsaw and should improve momentum profitability, falsified if forward Sharpe remains negative.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 15,
-  "forward_return": -0.03802167378261023,
-  "forward_sharpe": -2.301660407799088,
+  "forward_days": 19,
+  "forward_return": 0.005205168549273109,
+  "forward_sharpe": 0.3962336672808494,
   "slug": "momentum-252d-skip-63-top1000-long-short-74f07c",
   "spec": {
     "costs_bps": 20,

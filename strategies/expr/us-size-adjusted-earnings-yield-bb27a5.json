@@ -2,9 +2,9 @@
   "description": "Earnings yield contains information about mispricing beyond size, and controlling for log market cap isolates fundamental value; falsified if the signal has no incremental predictive power after size adjustment.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": 0.004147049351665322,
-  "forward_sharpe": 2.364324178585085,
+  "forward_days": 14,
+  "forward_return": -0.0039060107519021114,
+  "forward_sharpe": -1.5271328432686249,
   "slug": "us-size-adjusted-earnings-yield-bb27a5",
   "spec": {
     "costs_bps": 25,

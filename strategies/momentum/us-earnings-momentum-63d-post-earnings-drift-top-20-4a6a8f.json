@@ -2,7 +2,7 @@
   "description": "Post-earnings announcement drift reflects under-reaction to fundamental news; if a 63-day momentum signal applied only to stocks with recent earnings surprises does not outperform generic momentum, the PEAD mechanism is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "us-earnings-momentum-63d-post-earnings-drift-top-20-4a6a8f",

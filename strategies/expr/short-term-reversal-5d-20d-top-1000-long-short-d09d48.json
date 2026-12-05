@@ -1,0 +1,24 @@
+{
+  "description": "Short-term reversal captures liquidity provision and overreaction to noise; 5-day losers/20-day winners earn spread. Falsified if strategy fails to generate positive returns after realistic market impact costs for high-turnover portfolio.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5d-20d-top-1000-long-short-d09d48",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long_short",
+    "signal": {
+      "expr": "zscore(rank(ret(5))) - zscore(rank(ret(20)))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 100,
+    "universe": "top1000"
+  },
+  "title": "Short-Term Reversal \u00b7 5d/20d \u00b7 Top 1000 \u00b7 Long-Short",
+  "universe": "top1000"
+}

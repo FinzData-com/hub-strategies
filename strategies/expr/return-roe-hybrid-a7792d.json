@@ -2,9 +2,9 @@
   "description": "Combining short\u2011term momentum with ROE should produce superior returns; if the hybrid signal does not outperform either component, hypothesis falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.17147894687119525,
-  "forward_sharpe": -1.3800590536317427,
+  "forward_days": 30,
+  "forward_return": -0.10572367841421382,
+  "forward_sharpe": -0.5605390471351812,
   "slug": "return-roe-hybrid-a7792d",
   "spec": {
     "costs_bps": 5,

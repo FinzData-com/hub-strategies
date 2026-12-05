@@ -2,9 +2,9 @@
   "description": "High-dividend-yield stocks with positive momentum represent 'quality income' compounds where payouts signal confidence; falsified if forward Sharpe < 0.25 or dividend cut frequency > 15% per year.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": -0.004942347726712759,
-  "forward_sharpe": -0.3606348884598259,
+  "forward_days": 16,
+  "forward_return": -0.011099494915182029,
+  "forward_sharpe": -0.7888716039348984,
   "slug": "dividend-yield-momentum-126d-momentum-dividend-yield-top-500-b74b61",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Firms offering high dividend and sales yields are expected to deliver higher risk\u2011adjusted performance; failure to outperform would falsify the hypothesis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": 0.030985044906358228,
-  "forward_sharpe": 1.2624813937806283,
+  "forward_days": 30,
+  "forward_return": 0.010591113010667286,
+  "forward_sharpe": 0.47558787321922963,
   "slug": "dividend-sales-yield-factor-9098ce",
   "spec": {
     "costs_bps": 5,

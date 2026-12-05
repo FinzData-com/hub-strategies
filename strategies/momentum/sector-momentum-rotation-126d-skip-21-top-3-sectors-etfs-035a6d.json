@@ -1,0 +1,36 @@
+{
+  "description": "Sector-level momentum exploits slower information diffusion across industries and institutional rebalancing flows; falsified if forward Sharpe is below 0.6 or if turnover exceeds 300% annually after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "sector-momentum-rotation-126d-skip-21-top-3-sectors-etfs-035a6d",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 126,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 3,
+    "universe": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLRE",
+      "XLU",
+      "XLV",
+      "XLY"
+    ]
+  },
+  "title": "Sector momentum rotation \u00b7 126d skip 21 \u00b7 top 3 sectors \u00b7 ETFs",
+  "universe": "custom"
+}

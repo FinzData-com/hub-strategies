@@ -2,9 +2,9 @@
   "description": "High ROE firms sustain competitive advantages that persist in momentum portfolios; falsified if ROE-filtered momentum underperforms unfiltered momentum on risk-adjusted basis over full cycle.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.011903293327390818,
+  "forward_sharpe": 6.22033487003133,
   "slug": "quality-momentum-126d-skip-21-roe-filter-top-500-long-only-9feb11",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Limiting MA cross trades to the top 30% of value stocks (rank(book_to_market) < 0.3) should enhance returns because value stocks are less likely to be over\u2011traded; if the strategy underperforms, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 25,
-  "forward_return": -0.11027640108589598,
-  "forward_sharpe": -1.4134569115319076,
+  "forward_days": 29,
+  "forward_return": -0.12085325913688671,
+  "forward_sharpe": -1.4735681970855201,
   "slug": "fundamental-adjusted-ma-cross-3b6379",
   "spec": {
     "costs_bps": 5,

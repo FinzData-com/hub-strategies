@@ -1,0 +1,24 @@
+{
+  "description": "High earnings yield stocks with strong momentum capture value recovery and analyst underreaction to earnings improvement. Falsified if long-short spread shows no significant alpha after controlling for Fama-French 5-factor model.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-yield-momentum-12m-skip-1m-top-500-long-short-42cf08",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "zscore(rank(earnings_yield)) * zscore(rank(ret(252) - ret(21)))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 40,
+    "universe": "top500"
+  },
+  "title": "Earnings Yield Momentum \u00b7 12m Skip 1m \u00b7 Top 500 \u00b7 Long-Short",
+  "universe": "top500"
+}

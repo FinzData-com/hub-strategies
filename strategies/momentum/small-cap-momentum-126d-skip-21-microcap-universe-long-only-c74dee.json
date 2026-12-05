@@ -2,9 +2,9 @@
   "description": "Microcaps exhibit stronger momentum due to limited analyst coverage and slower information diffusion; falsified if forward Sharpe < 0 after 30 bps costs or capacity < $10M ADV.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 17,
-  "forward_return": -0.10998322626538504,
-  "forward_sharpe": -7.347716512583306,
+  "forward_days": 21,
+  "forward_return": -0.0979024049671331,
+  "forward_sharpe": -5.180409507107896,
   "slug": "small-cap-momentum-126d-skip-21-microcap-universe-long-only-c74dee",
   "spec": {
     "costs_bps": 30,

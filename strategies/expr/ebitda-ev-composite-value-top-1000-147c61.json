@@ -2,9 +2,9 @@
   "description": "EBITDA over enterprise value measures cash flow cheapness and should be rewarded for risk and mispricing, falsified if out of sample forward tracking shows no outperformance versus random.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 17,
-  "forward_return": 0.04786097139096546,
-  "forward_sharpe": 5.558745459417303,
+  "forward_days": 21,
+  "forward_return": 0.01622349873912121,
+  "forward_sharpe": 1.5229321934065347,
   "slug": "ebitda-ev-composite-value-top-1000-147c61",
   "spec": {
     "costs_bps": 10,

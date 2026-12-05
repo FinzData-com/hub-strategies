@@ -2,9 +2,9 @@
   "description": "Sustainable dividend payers signal cash flow stability and management discipline, leading to lower downside risk; falsified if high dividend yield stocks underperform after adjusting for size and value and transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.06936730406343217,
-  "forward_sharpe": 3.4169851110173073,
+  "forward_days": 11,
+  "forward_return": 0.09394417375689801,
+  "forward_sharpe": 3.5602992622659193,
   "slug": "us-dividend-yield-quality-filter-e46852",
   "spec": {
     "costs_bps": 15,

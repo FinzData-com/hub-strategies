@@ -2,9 +2,9 @@
   "description": "Low\u2011volatility stocks with high 21\u2011day momentum should deliver superior risk\u2011adjusted performance because volatility reduces drawdowns while momentum captures trend; a negative Sharpe would falsify this claim.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 25,
-  "forward_return": -0.0038351158379758,
-  "forward_sharpe": -0.7230923229046332,
+  "forward_days": 29,
+  "forward_return": -0.009575873129363144,
+  "forward_sharpe": -1.6205835965146314,
   "slug": "volatility-weighted-momentum-5080ec",
   "spec": {
     "costs_bps": 5,

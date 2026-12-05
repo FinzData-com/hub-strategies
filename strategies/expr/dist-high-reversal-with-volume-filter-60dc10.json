@@ -2,9 +2,9 @@
   "description": "Stocks far from recent highs with declining volume are likely to mean revert as overextension corrects; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.11812039260465812,
-  "forward_sharpe": -0.4098973873742779,
+  "forward_days": 25,
+  "forward_return": -0.11878473913116483,
+  "forward_sharpe": -0.3813037034765941,
   "slug": "dist-high-reversal-with-volume-filter-60dc10",
   "spec": {
     "costs_bps": 20,

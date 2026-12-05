@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12-month momentum (skipping 1 month) represent profitable companies with persistent trends; falsified if the ROE filter does not improve risk-adjusted returns versus momentum alone in forward testing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.16799815506183158,
-  "forward_sharpe": -1.612743089329228,
+  "forward_days": 30,
+  "forward_return": -0.09046723929370204,
+  "forward_sharpe": -0.54320832518003,
   "slug": "quality-momentum-12m-skip-1m-roe-filter-top-30-top-500-long-fb2be6",
   "spec": {
     "costs_bps": 10,

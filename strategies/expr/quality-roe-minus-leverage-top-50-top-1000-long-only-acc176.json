@@ -2,9 +2,9 @@
   "description": "Lottery-seeking and leverage-constrained investors overpay for junk, so high-ROE low-leverage firms should carry a durable quality premium; falsified if the quality long leg fails to separate from the universe after costs across the full window.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.026572088399098637,
-  "forward_sharpe": -1.9316745397977673,
+  "forward_days": 39,
+  "forward_return": 0.0014118175046671233,
+  "forward_sharpe": 0.1382346935505829,
   "slug": "quality-roe-minus-leverage-top-50-top-1000-long-only-acc176",
   "spec": {
     "costs_bps": 20,

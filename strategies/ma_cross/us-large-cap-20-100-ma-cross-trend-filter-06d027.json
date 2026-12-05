@@ -2,9 +2,9 @@
   "description": "Trend following in large caps should work because of positive serial correlation in returns and slow information diffusion, falsified by persistent negative forward Sharpe in live tracking.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 13,
-  "forward_return": 0.029324820754478065,
-  "forward_sharpe": 3.305219977157888,
+  "forward_days": 17,
+  "forward_return": 0.027701350358491084,
+  "forward_sharpe": 2.58761218705376,
   "slug": "us-large-cap-20-100-ma-cross-trend-filter-06d027",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Momentum effect is stronger in smaller, less efficient stocks; if top3000 momentum underperforms top500 after higher costs, the size-dependent anomaly hypothesis is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 34,
-  "forward_return": -0.24334644874899114,
-  "forward_sharpe": -4.325228066060776,
+  "forward_days": 38,
+  "forward_return": -0.23815879741727197,
+  "forward_sharpe": -3.912110548517211,
   "slug": "small-cap-momentum-top-3000-long-only-390f86",
   "spec": {
     "costs_bps": 20,

@@ -2,7 +2,7 @@
   "description": "Carry predicts returns across asset classes due to risk premia and limits to arbitrage; if a diversified futures carry strategy yields a non-positive forward Sharpe, the cross-asset carry premium is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "global-futures-carry-12m-carry-rank-20-markets-4dc6a6",

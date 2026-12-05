@@ -1,0 +1,24 @@
+{
+  "description": "A diversified factor combination exploits independent risk premia (value, quality, momentum) with low correlation, improving risk-adjusted returns; falsified if forward Sharpe does not exceed the best single-factor strategy by at least 0.15 after 20 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "composite-factor-value-quality-momentum-top-50-long-only-2d5d56",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(book_to_market) + rank(roe) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Composite factor \u00b7 value + quality + momentum \u00b7 top 50 \u00b7 long only",
+  "universe": "top1000"
+}

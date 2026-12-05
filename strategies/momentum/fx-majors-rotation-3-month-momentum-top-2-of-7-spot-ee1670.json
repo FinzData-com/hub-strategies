@@ -2,9 +2,9 @@
   "description": "Each month, holds the 2 major pairs with the strongest 3-month change. Short-horizon currency momentum (after Menkhoff et al. 2012). Falsified if 3-month leaders do not keep leading. Backtested on FinzData FX daily closes (spot: the price change only, no interest differential), costs as stated, re-run free on full history.",
   "dsr": 0.0001,
   "family": "momentum",
-  "forward_days": 12,
-  "forward_return": -0.0005945028174906275,
-  "forward_sharpe": -0.25038250720583405,
+  "forward_days": 16,
+  "forward_return": 0.008282684121164285,
+  "forward_sharpe": 2.989860578288017,
   "slug": "fx-majors-rotation-3-month-momentum-top-2-of-7-spot-ee1670",
   "spec": {
     "costs_bps": 2,

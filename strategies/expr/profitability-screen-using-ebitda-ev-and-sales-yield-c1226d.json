@@ -2,9 +2,9 @@
   "description": "Firms with high profitability relative to enterprise value should be undervalued and earn higher returns as markets gradually recognize cash flow quality; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": 0.007000520341498229,
-  "forward_sharpe": 1.3642229746073955,
+  "forward_days": 15,
+  "forward_return": -0.032191794021854236,
+  "forward_sharpe": -4.065970967956491,
   "slug": "profitability-screen-using-ebitda-ev-and-sales-yield-c1226d",
   "spec": {
     "costs_bps": 20,

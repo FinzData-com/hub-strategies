@@ -1,0 +1,41 @@
+{
+  "description": "Cross-country momentum reflects slow diffusion of global macro information and capital flow persistence. Falsified if strategy fails to generate positive returns during periods of synchronized global growth.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "global-equity-index-momentum-12m-skip-1m-15-indices-long-sho-2ea663",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "lookback": 252,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2010-01-01",
+    "top_n": 5,
+    "universe": [
+      "SPY",
+      "EFA",
+      "EEM",
+      "EWJ",
+      "EWG",
+      "EWU",
+      "EWC",
+      "EWA",
+      "EWH",
+      "EWZ",
+      "EWY",
+      "EWT",
+      "EWS",
+      "EWM",
+      "EWI"
+    ]
+  },
+  "title": "Global Equity Index Momentum \u00b7 12m Skip 1m \u00b7 15 Indices \u00b7 Long-Short",
+  "universe": "custom"
+}

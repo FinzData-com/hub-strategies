@@ -2,9 +2,9 @@
   "description": "Skipping 3 months (63 days) avoids short-term reversal contamination of 12-month momentum; if this longer skip degrades performance vs skip 21 or 0 after costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 26,
-  "forward_return": -0.21291804583758156,
-  "forward_sharpe": -1.2035079852350439,
+  "forward_days": 30,
+  "forward_return": -0.11023768252588129,
+  "forward_sharpe": -0.22441089094814154,
   "slug": "intermediate-momentum-skip-63-top-500-long-only-817bdb",
   "spec": {
     "costs_bps": 10,

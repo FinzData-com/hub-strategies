@@ -2,9 +2,9 @@
   "description": "Enterprise value multiples reflect growth expectations and overreaction to sentiment, creating mean reversion; falsified if high ebitda_ev and sales_yield stocks do not outperform low ones net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": -0.012767786540453407,
-  "forward_sharpe": -3.904610097998042,
+  "forward_days": 11,
+  "forward_return": -0.05367314389870781,
+  "forward_sharpe": -10.574597157331466,
   "slug": "us-ebitda-ev-value-with-sales-yield-9a22d5",
   "spec": {
     "costs_bps": 20,

@@ -1,0 +1,40 @@
+{
+  "description": "Cross-country momentum exploits global macro trends, valuation dispersion, and capital flows across developed markets; falsified if forward Sharpe is below 0.5 or if the strategy underperforms US-only momentum by >1.5% annualized after 15 bps costs.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "international-equity-momentum-126d-skip-21-country-etfs-top-1b8519",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 126,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 5,
+    "universe": [
+      "EWA",
+      "EWC",
+      "EWG",
+      "EWH",
+      "EWJ",
+      "EWL",
+      "EWP",
+      "EWS",
+      "EWT",
+      "EWU",
+      "EWY",
+      "EWZ",
+      "EFA",
+      "EPP"
+    ]
+  },
+  "title": "International equity momentum \u00b7 126d skip 21 \u00b7 country ETFs \u00b7 top 5",
+  "universe": "custom"
+}

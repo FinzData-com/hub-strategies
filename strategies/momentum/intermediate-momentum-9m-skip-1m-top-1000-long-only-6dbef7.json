@@ -2,9 +2,9 @@
   "description": "A 9-month lookback with 1-month skip targets the 'sweet spot' between short-term reversal and long-term mean reversion; falsified if forward Sharpe is not higher than 12m or 6m variants.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.055753655881132014,
+  "forward_sharpe": 33.5906286145779,
   "slug": "intermediate-momentum-9m-skip-1m-top-1000-long-only-6dbef7",
   "spec": {
     "costs_bps": 15,

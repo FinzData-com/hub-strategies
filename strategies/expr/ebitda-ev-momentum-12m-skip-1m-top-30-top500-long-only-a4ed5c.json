@@ -2,9 +2,9 @@
   "description": "EBITDA/EV captures cash earnings yield better than P/E for capital-intensive firms; combined with momentum identifies improving operations before earnings reflect it, falsified if alpha is subsumed by operating profitability factor.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.06611929124032934,
-  "forward_sharpe": -1.075795953786939,
+  "forward_days": 30,
+  "forward_return": -0.02088744696780631,
+  "forward_sharpe": -0.13905838226000147,
   "slug": "ebitda-ev-momentum-12m-skip-1m-top-30-top500-long-only-a4ed5c",
   "spec": {
     "costs_bps": 15,

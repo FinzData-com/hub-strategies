@@ -2,9 +2,9 @@
   "description": "Value and momentum are negatively correlated anomalies; blending them reduces drawdowns and improves risk-adjusted returns because when one factor crashes the other typically hedges it, so a 50/50 rank combination of 12-month momentum (skip 1 month) and book-to-market should yield higher forward Sharpe than either standalone; falsified if forward Sharpe is below the best existing 252d-skip-21 momentum strategy (currently 1.68).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.03407383709493694,
-  "forward_sharpe": 12.712638674571203,
+  "forward_days": 10,
+  "forward_return": 0.05348747225002315,
+  "forward_sharpe": 12.755674345445117,
   "slug": "value-momentum-blend-252d-skip-21-top-1000-long-only-40e366",
   "spec": {
     "costs_bps": 20,

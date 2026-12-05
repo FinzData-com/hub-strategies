@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum scaled by recent volatility) should capture persistent trends with lower crash risk; falsified if vol-scaling fails to improve forward Sharpe versus raw momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.029730022022966818,
+  "forward_sharpe": 12.298737348800326,
   "slug": "low-vol-momentum-12m-momentum-63d-vol-top-500-long-only-0ba783",
   "spec": {
     "costs_bps": 20,

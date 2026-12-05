@@ -2,9 +2,9 @@
   "description": "High dividend yield signals stable cash flows, and low volatility indicates less risk; together they should produce superior risk-adjusted returns; if the factor fails to beat, hypothesis falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 25,
-  "forward_return": 0.01938198765706578,
-  "forward_sharpe": 1.0683336327126214,
+  "forward_days": 29,
+  "forward_return": 0.01120779371521552,
+  "forward_sharpe": 0.6014423790326145,
   "slug": "dividend-yield-volatility-rank-factor-3a9157",
   "spec": {
     "costs_bps": 5,

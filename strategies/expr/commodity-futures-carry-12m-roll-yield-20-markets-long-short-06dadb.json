@@ -1,0 +1,45 @@
+{
+  "description": "Commodity carry reflects compensation for bearing inventory risk and hedging pressure; backwardation predicts positive returns. Falsified if carry-sorted portfolios show no significant spread after controlling for momentum and basis risk.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "commodity-futures-carry-12m-roll-yield-20-markets-long-short-06dadb",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "zscore(logret(252) - logret(21))",
+      "type": "expr"
+    },
+    "start": "2010-01-01",
+    "top_n": 10,
+    "universe": [
+      "CL",
+      "NG",
+      "GC",
+      "SI",
+      "HG",
+      "ZC",
+      "ZS",
+      "ZW",
+      "KC",
+      "CT",
+      "SB",
+      "CC",
+      "LB",
+      "LH",
+      "LC",
+      "FC",
+      "HO",
+      "RB",
+      "PA",
+      "PL"
+    ]
+  },
+  "title": "Commodity Futures Carry \u00b7 12m Roll Yield \u00b7 20 Markets \u00b7 Long-Short",
+  "universe": "custom"
+}

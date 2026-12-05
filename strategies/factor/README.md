@@ -4,17 +4,17 @@ Single point-in-time fundamental factors: value (earnings yield, book-to-market,
 
 | Strategy | Family | Universe | DSR | Forward days | Forward Sharpe |
 |---|---|---|---|---|---|
-| [Dividend yield · top 50 of the Top 500 · long only](https://data.finzdata.com/s/dividend-yield-top-50-of-the-top-500-long-only-8e4326) | factor | top500 | 0.00 | 34 | 1.58 |
-| [Dividend yield · top 50 of the Top 500 · long/short](https://data.finzdata.com/s/dividend-yield-top-50-of-the-top-500-long-short-4347a6) | factor | top500 | 0.00 | 34 | 1.23 |
-| [Size · smallest 100 of the Top 1000 by market value (after Banz 1981) · long/short](https://data.finzdata.com/s/size-smallest-100-of-the-top-1000-by-market-value-after-banz-435aa0) | factor | top1000 | 0.00 | 43 | 2.83 |
-| [Size · smallest 100 of the Top 1000 by market value (after Banz 1981) · long only](https://data.finzdata.com/s/size-smallest-100-of-the-top-1000-by-market-value-after-banz-884945) | factor | top1000 | 0.00 | 43 | 2.10 |
-| [Value · book-to-market · top 50 of the Top 500 (after Fama & French 1992, the HML factor) · long/short](https://data.finzdata.com/s/value-book-to-market-top-50-of-the-top-500-after-fama-french-5fa648) | factor | top500 | 0.00 | 34 | 0.94 |
-| [Value · book-to-market · top 50 of the Top 500 (after Fama & French 1992, the HML factor) · long only](https://data.finzdata.com/s/value-book-to-market-top-50-of-the-top-500-after-fama-french-b81beb) | factor | top500 | 0.00 | 34 | -0.19 |
-| [Value · earnings yield · top 50 of the Top 500 (after Basu 1977; Fama & French 1992) · long only](https://data.finzdata.com/s/value-earnings-yield-top-50-of-the-top-500-after-basu-1977-f-7d5a40) | factor | top500 | 0.00 | 34 | 0.40 |
-| [Value · earnings yield · top 50 of the Top 500 (after Basu 1977; Fama & French 1992) · long/short](https://data.finzdata.com/s/value-earnings-yield-top-50-of-the-top-500-after-basu-1977-f-e6ad2f) | factor | top500 | 0.00 | 34 | 1.20 |
-| [Value · EBITDA to enterprise value · top 50 of the Top 500 (after Loughran & Wellman 2011) · long only](https://data.finzdata.com/s/value-ebitda-to-enterprise-value-top-50-of-the-top-500-after-28b33a) | factor | top500 | 0.00 | 34 | 0.90 |
-| [Value · EBITDA to enterprise value · top 50 of the Top 500 (after Loughran & Wellman 2011) · long/short](https://data.finzdata.com/s/value-ebitda-to-enterprise-value-top-50-of-the-top-500-after-381df4) | factor | top500 | 0.00 | 34 | 1.35 |
-| [Value · sales yield · top 50 of the Top 500 (after Barbee, Mukherji & Raines 1996) · long only](https://data.finzdata.com/s/value-sales-yield-top-50-of-the-top-500-after-barbee-mukherj-427cc1) | factor | top500 | 0.00 | 34 | 1.27 |
-| [Value · sales yield · top 50 of the Top 500 (after Barbee, Mukherji & Raines 1996) · long/short](https://data.finzdata.com/s/value-sales-yield-top-50-of-the-top-500-after-barbee-mukherj-48be28) | factor | top500 | 0.00 | 34 | 1.53 |
+| [Dividend yield · top 50 of the Top 500 · long only](https://data.finzdata.com/s/dividend-yield-top-50-of-the-top-500-long-only-8e4326) | factor | top500 | 0.00 | 38 | 1.26 |
+| [Dividend yield · top 50 of the Top 500 · long/short](https://data.finzdata.com/s/dividend-yield-top-50-of-the-top-500-long-short-4347a6) | factor | top500 | 0.00 | 38 | 0.73 |
+| [Size · smallest 100 of the Top 1000 by market value (after Banz 1981) · long/short](https://data.finzdata.com/s/size-smallest-100-of-the-top-1000-by-market-value-after-banz-435aa0) | factor | top1000 | 0.00 | 47 | 3.59 |
+| [Size · smallest 100 of the Top 1000 by market value (after Banz 1981) · long only](https://data.finzdata.com/s/size-smallest-100-of-the-top-1000-by-market-value-after-banz-884945) | factor | top1000 | 0.00 | 47 | 2.91 |
+| [Value · book-to-market · top 50 of the Top 500 (after Fama & French 1992, the HML factor) · long/short](https://data.finzdata.com/s/value-book-to-market-top-50-of-the-top-500-after-fama-french-5fa648) | factor | top500 | 0.00 | 38 | -0.08 |
+| [Value · book-to-market · top 50 of the Top 500 (after Fama & French 1992, the HML factor) · long only](https://data.finzdata.com/s/value-book-to-market-top-50-of-the-top-500-after-fama-french-b81beb) | factor | top500 | 0.00 | 38 | -0.32 |
+| [Value · earnings yield · top 50 of the Top 500 (after Basu 1977; Fama & French 1992) · long only](https://data.finzdata.com/s/value-earnings-yield-top-50-of-the-top-500-after-basu-1977-f-7d5a40) | factor | top500 | 0.00 | 38 | 0.58 |
+| [Value · earnings yield · top 50 of the Top 500 (after Basu 1977; Fama & French 1992) · long/short](https://data.finzdata.com/s/value-earnings-yield-top-50-of-the-top-500-after-basu-1977-f-e6ad2f) | factor | top500 | 0.00 | 38 | 0.78 |
+| [Value · EBITDA to enterprise value · top 50 of the Top 500 (after Loughran & Wellman 2011) · long only](https://data.finzdata.com/s/value-ebitda-to-enterprise-value-top-50-of-the-top-500-after-28b33a) | factor | top500 | 0.00 | 38 | 1.31 |
+| [Value · EBITDA to enterprise value · top 50 of the Top 500 (after Loughran & Wellman 2011) · long/short](https://data.finzdata.com/s/value-ebitda-to-enterprise-value-top-50-of-the-top-500-after-381df4) | factor | top500 | 0.00 | 38 | 0.93 |
+| [Value · sales yield · top 50 of the Top 500 (after Barbee, Mukherji & Raines 1996) · long only](https://data.finzdata.com/s/value-sales-yield-top-50-of-the-top-500-after-barbee-mukherj-427cc1) | factor | top500 | 0.00 | 38 | 1.26 |
+| [Value · sales yield · top 50 of the Top 500 (after Barbee, Mukherji & Raines 1996) · long/short](https://data.finzdata.com/s/value-sales-yield-top-50-of-the-top-500-after-barbee-mukherj-48be28) | factor | top500 | 0.00 | 38 | 1.06 |
 
 [Back to all strategies](../../README.md)

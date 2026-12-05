@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield (cheap valuation) and strong 1-year momentum skipping 1 quarter capture undervalued firms with improving fundamentals; the skip period avoids earnings announcement noise. Falsified if strategy fails to outperform value-only or momentum-only benchmarks in out-of-sample period post-2020.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 23,
-  "forward_return": -0.07421912190659596,
-  "forward_sharpe": -1.5431006226010597,
+  "forward_days": 27,
+  "forward_return": -0.05697958718950624,
+  "forward_sharpe": -1.020369596481196,
   "slug": "earnings-yield-momentum-252d-skip-63-top-40-top-500-long-onl-c0565e",
   "spec": {
     "costs_bps": 10,

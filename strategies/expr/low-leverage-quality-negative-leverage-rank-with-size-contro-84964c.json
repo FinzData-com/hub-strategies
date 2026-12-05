@@ -2,9 +2,9 @@
   "description": "Low leverage reduces financial distress risk and should deliver higher risk-adjusted returns, falsified if long low leverage underperforms market after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": -0.06513521022504443,
-  "forward_sharpe": -1.2528057256911003,
+  "forward_days": 19,
+  "forward_return": -0.022534536004405248,
+  "forward_sharpe": -0.1661418735573445,
   "slug": "low-leverage-quality-negative-leverage-rank-with-size-contro-84964c",
   "spec": {
     "costs_bps": 10,

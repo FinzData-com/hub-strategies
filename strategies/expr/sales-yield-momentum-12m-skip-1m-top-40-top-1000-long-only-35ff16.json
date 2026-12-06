@@ -2,9 +2,9 @@
   "description": "Sales yield (revenue/price) combined with momentum identifies improving fundamentals at reasonable prices, exploiting analyst underreaction to revenue trends; falsified if sales yield adds no incremental alpha over book-to-market in a combined sort.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.033522503509073154,
-  "forward_sharpe": -1.8070384623295879,
+  "forward_days": 46,
+  "forward_return": -0.03440507326136788,
+  "forward_sharpe": -1.8365610230858391,
   "slug": "sales-yield-momentum-12m-skip-1m-top-40-top-1000-long-only-35ff16",
   "spec": {
     "costs_bps": 15,

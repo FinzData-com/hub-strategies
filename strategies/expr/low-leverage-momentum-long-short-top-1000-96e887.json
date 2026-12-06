@@ -2,9 +2,9 @@
   "description": "Low leverage firms with strong momentum have lower distress risk and sustainable trends; if long/short by leverage * momentum rank yields insignificant forward returns after 25bps costs, the financial stability premium is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.03696145738963286,
-  "forward_sharpe": -3.7365749063152927,
+  "forward_days": 40,
+  "forward_return": -0.016751593443030788,
+  "forward_sharpe": -1.2277714947247311,
   "slug": "low-leverage-momentum-long-short-top-1000-96e887",
   "spec": {
     "costs_bps": 25,

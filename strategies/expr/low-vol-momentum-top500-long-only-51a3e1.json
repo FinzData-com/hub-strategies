@@ -2,9 +2,9 @@
   "description": "Low volatility stocks exhibiting strong momentum may indicate sustainable trends with lower drawdown risk; if the risk-adjusted return does not improve versus unfiltered momentum, the low-vol filter is economically unjustified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": 0.0038093047443796824,
-  "forward_sharpe": 0.27038357591536366,
+  "forward_days": 32,
+  "forward_return": 0.0019231538523081237,
+  "forward_sharpe": 0.17372541997378804,
   "slug": "low-vol-momentum-top500-long-only-51a3e1",
   "spec": {
     "costs_bps": 10,

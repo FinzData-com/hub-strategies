@@ -2,9 +2,9 @@
   "description": "Improvements in return on equity are underreacted by markets due to accounting recognition lags and investor attention limits, leading to continuation; falsified if ranking on recent ROE change shows no persistence in subsequent returns after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": 0.0022942027069789983,
-  "forward_sharpe": 0.931192145562822,
+  "forward_days": 12,
+  "forward_return": 0.004915862544111693,
+  "forward_sharpe": 1.847047851441053,
   "slug": "us-profitability-change-12-month-roe-momentum-89afbf",
   "spec": {
     "costs_bps": 15,

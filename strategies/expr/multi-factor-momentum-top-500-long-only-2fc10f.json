@@ -2,9 +2,9 @@
   "description": "Equal-weight combination of value, quality, low vol, and size with 12m momentum captures diversified factor premia; falsified if any single factor contributes >60% of forward alpha.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.0267122336415222,
-  "forward_sharpe": -0.19182117671808613,
+  "forward_days": 30,
+  "forward_return": -0.041865402166580745,
+  "forward_sharpe": -0.4406585665673106,
   "slug": "multi-factor-momentum-top-500-long-only-2fc10f",
   "spec": {
     "costs_bps": 15,

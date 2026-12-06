@@ -2,9 +2,9 @@
   "description": "Low leverage firms with strong 12-month momentum (skip 1 month) have more sustainable trends due to financial flexibility; falsified if forward Sharpe < 0.3.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.07743232282603174,
-  "forward_sharpe": -0.45008808143274653,
+  "forward_days": 31,
+  "forward_return": -0.10100689755767678,
+  "forward_sharpe": -0.7034059638468879,
   "slug": "leverage-adjusted-momentum-12m-skip-1m-top-50-top-500-long-o-71455d",
   "spec": {
     "costs_bps": 10,

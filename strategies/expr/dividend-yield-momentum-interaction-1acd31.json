@@ -2,9 +2,9 @@
   "description": "Dividend paying stocks with recent positive momentum benefit from both income and trend continuation, generating persistence; falsified if the combined signal does not produce positive forward Sharpe relative to dividend yield alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 25,
-  "forward_return": -0.012060426099635646,
-  "forward_sharpe": -0.33039369792596845,
+  "forward_days": 26,
+  "forward_return": -0.008009783723048947,
+  "forward_sharpe": -0.17098405136731526,
   "slug": "dividend-yield-momentum-interaction-1acd31",
   "spec": {
     "costs_bps": 10,

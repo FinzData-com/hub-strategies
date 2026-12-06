@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with positive momentum represent undervalued improvers; falsified if forward Sharpe not positive versus momentum-only benchmark.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.05282173995451089,
-  "forward_sharpe": -0.793995078971437,
+  "forward_days": 30,
+  "forward_return": -0.04771508560778359,
+  "forward_sharpe": -0.6804616734410509,
   "slug": "earnings-yield-momentum-top-500-long-only-fd0676",
   "spec": {
     "costs_bps": 10,

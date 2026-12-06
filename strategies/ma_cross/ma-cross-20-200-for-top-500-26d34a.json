@@ -2,9 +2,9 @@
   "description": "A 20\u2011day SMA crossing above a 200\u2011day SMA signals a bullish trend that should generate excess returns; falsified if the crossing produces negative cumulative returns.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 30,
-  "forward_return": -0.04095331548222925,
-  "forward_sharpe": -0.11043291190495744,
+  "forward_days": 31,
+  "forward_return": -0.04313979853753991,
+  "forward_sharpe": -0.13385054342912583,
   "slug": "ma-cross-20-200-for-top-500-26d34a",
   "spec": {
     "costs_bps": 10,

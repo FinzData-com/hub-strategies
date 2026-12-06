@@ -2,9 +2,9 @@
   "description": "Dividend payers with recent positive price momentum benefit from cash flow stability and trend continuation, falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.03222365429764529,
-  "forward_sharpe": -0.6140356936187901,
+  "forward_days": 31,
+  "forward_return": -0.025124605241396147,
+  "forward_sharpe": -0.4300583223355317,
   "slug": "dividend-yield-momentum-hybrid-c2e1d4",
   "spec": {
     "costs_bps": 10,

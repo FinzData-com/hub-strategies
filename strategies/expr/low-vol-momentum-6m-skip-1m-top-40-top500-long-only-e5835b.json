@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with 6-month momentum (skipping 1 month) capture the low-vol anomaly combined with trend following, reducing crash risk; falsified if forward volatility > 15% annualized or Sharpe < 0.3.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.0067610460888187784,
-  "forward_sharpe": -0.16073758656268602,
+  "forward_days": 32,
+  "forward_return": -0.0030214272225771444,
+  "forward_sharpe": -0.014041999984670208,
   "slug": "low-vol-momentum-6m-skip-1m-top-40-top500-long-only-e5835b",
   "spec": {
     "costs_bps": 10,

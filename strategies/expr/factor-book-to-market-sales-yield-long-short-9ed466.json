@@ -2,9 +2,9 @@
   "description": "Classic value defined by book to market and sales yield should persist due to behavioral underreaction and risk compensation, falsified if the long-short portfolio has a negative information ratio after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.011689785936449537,
-  "forward_sharpe": -0.9270814039492719,
+  "forward_days": 22,
+  "forward_return": 0.00015713357877911172,
+  "forward_sharpe": 0.08424980060945131,
   "slug": "factor-book-to-market-sales-yield-long-short-9ed466",
   "spec": {
     "costs_bps": 8,

@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong momentum may reflect compounding competitive advantages rather than speculative froth; falsified if adding ROE reduces forward Sharpe versus momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.030944670079602554,
-  "forward_sharpe": 12.071819080941568,
+  "forward_days": 5,
+  "forward_return": 0.025954573863024244,
+  "forward_sharpe": 7.7104747269451535,
   "slug": "quality-momentum-12m-momentum-roe-top-1000-long-only-a5b5e2",
   "spec": {
     "costs_bps": 15,

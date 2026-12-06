@@ -2,9 +2,9 @@
   "description": "Value and momentum are negatively correlated anomalies driven by distinct behavioral biases (overreaction vs. underreaction), so a 50/50 combination should produce a smoother equity curve with higher Sharpe than either standalone factor; falsified if the blended portfolio's forward Sharpe does not exceed the maximum of the two individual factor Sharpe ratios net of 30 bps turnover costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 3,
-  "forward_return": 0.002553925188822692,
-  "forward_sharpe": 116.08164342863847,
+  "forward_days": 4,
+  "forward_return": -0.0041761188379443315,
+  "forward_sharpe": -4.771374716279699,
   "slug": "value-momentum-blend-12m-1m-top-1000-long-short-985e6e",
   "spec": {
     "costs_bps": 30,

@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with positive momentum benefit from both income and trend following; falsified if forward total return < risk-free rate + 3% after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.04535119805025156,
-  "forward_sharpe": -2.193685551016919,
+  "forward_days": 30,
+  "forward_return": -0.041043243092313886,
+  "forward_sharpe": -1.9289106434563679,
   "slug": "dividend-yield-momentum-top-500-long-only-6b13a3",
   "spec": {
     "costs_bps": 10,

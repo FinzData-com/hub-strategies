@@ -2,9 +2,9 @@
   "description": "A multi-factor composite of value, profitability, and size diversifies idiosyncratic risk while capturing distinct behavioral biases; falsified if the combined signal does not achieve a positive information ratio.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": 0.04075461166853245,
-  "forward_sharpe": 2.8588604209533504,
+  "forward_days": 39,
+  "forward_return": 0.04348937617831705,
+  "forward_sharpe": 3.001985847005805,
   "slug": "composite-value-quality-size-top1000-long-short-ca2b75",
   "spec": {
     "costs_bps": 15,

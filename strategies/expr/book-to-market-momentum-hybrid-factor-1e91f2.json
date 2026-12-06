@@ -2,9 +2,9 @@
   "description": "Value stocks that have recently improved in relative price momentum should outperform pure value because price confirmation reduces value traps; falsified if the combined signal does not produce positive forward Sharpe versus value alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": -0.03118237624572373,
-  "forward_sharpe": -0.7545751925166327,
+  "forward_days": 28,
+  "forward_return": -0.029924306290649128,
+  "forward_sharpe": -0.7041160913023918,
   "slug": "book-to-market-momentum-hybrid-factor-1e91f2",
   "spec": {
     "costs_bps": 10,

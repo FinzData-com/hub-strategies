@@ -2,9 +2,9 @@
   "description": "Momentum is stronger in smaller, less efficiently priced stocks; excluding microcaps controls liquidity risk while capturing size-momentum interaction; falsified if forward alpha versus large cap momentum is not positive after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.22566298763418058,
-  "forward_sharpe": -3.5461234969409605,
+  "forward_days": 40,
+  "forward_return": -0.22383988176241165,
+  "forward_sharpe": -3.4628762835603797,
   "slug": "small-cap-momentum-12m-skip-1m-microcap-excluded-top-100-top-afaa34",
   "spec": {
     "costs_bps": 20,

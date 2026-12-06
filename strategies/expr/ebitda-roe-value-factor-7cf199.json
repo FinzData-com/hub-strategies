@@ -2,9 +2,9 @@
   "description": "Stocks with low EV/EBITDA and high ROE should outperform due to efficient capital use; if they do not, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": 0.039619233189226666,
-  "forward_sharpe": 1.0604491692922007,
+  "forward_days": 31,
+  "forward_return": 0.03222735439748159,
+  "forward_sharpe": 0.8830212963198891,
   "slug": "ebitda-roe-value-factor-7cf199",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with positive momentum provide better risk-adjusted returns; hypothesis fails if annualized volatility exceeds 18% or forward Sharpe < 0.25.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.020400929502189635,
-  "forward_sharpe": -0.3517832283850905,
+  "forward_days": 30,
+  "forward_return": -0.021739539387506723,
+  "forward_sharpe": -0.3796909896084592,
   "slug": "low-volatility-momentum-top-500-long-only-5add8a",
   "spec": {
     "costs_bps": 10,

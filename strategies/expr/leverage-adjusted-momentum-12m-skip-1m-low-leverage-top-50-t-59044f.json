@@ -2,9 +2,9 @@
   "description": "Low leverage firms with momentum have more sustainable trends (less distress risk); financial flexibility allows reinvestment, falsified if high-leverage momentum outperforms during credit expansion cycles.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.07347660245504883,
-  "forward_sharpe": -0.43441988522017877,
+  "forward_days": 31,
+  "forward_return": -0.09720544101025064,
+  "forward_sharpe": -0.695048559539628,
   "slug": "leverage-adjusted-momentum-12m-skip-1m-low-leverage-top-50-t-59044f",
   "spec": {
     "costs_bps": 15,

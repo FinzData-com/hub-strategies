@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with 12-month momentum (skipping 1 month) should provide income and capital appreciation; falsified if forward Sharpe < 0.25 after 12 months.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": 0.005115255816977804,
-  "forward_sharpe": 0.8418367183330417,
+  "forward_days": 40,
+  "forward_return": 0.007279781439069488,
+  "forward_sharpe": 1.1644890220564807,
   "slug": "dividend-yield-momentum-12m-skip-1m-top-50-top-1000-long-onl-1308f1",
   "spec": {
     "costs_bps": 10,

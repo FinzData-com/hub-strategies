@@ -2,9 +2,9 @@
   "description": "Combining value and recent momentum should capture stocks with improving fundamentals and price trend, generating persistence beyond single factor exposure. Falsified if forward Sharpe is not positive and statistically indistinguishable from zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": 0.013141873576124397,
-  "forward_sharpe": 1.6052392763872299,
+  "forward_days": 39,
+  "forward_return": 0.0073807005641686185,
+  "forward_sharpe": 0.8727955336072819,
   "slug": "expr-value-momentum-hybrid-rank-d4a2a4",
   "spec": {
     "costs_bps": 10,

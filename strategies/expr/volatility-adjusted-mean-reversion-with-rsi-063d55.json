@@ -2,9 +2,9 @@
   "description": "Low volatility recent losers revert as overreaction fades and risk premium normalizes, falsified if long short returns are negative after costs over the forward period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.013087908159211903,
-  "forward_sharpe": -0.5444699450569226,
+  "forward_days": 32,
+  "forward_return": -0.01416441566695803,
+  "forward_sharpe": -0.5872138924949717,
   "slug": "volatility-adjusted-mean-reversion-with-rsi-063d55",
   "spec": {
     "costs_bps": 15,

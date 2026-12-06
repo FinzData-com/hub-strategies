@@ -2,9 +2,9 @@
   "description": "Cheap enterprise value relative to cash flow should outperform as markets misprice operating efficiency, and tilting toward larger caps reduces idiosyncratic risk, falsified by no out-of-sample risk-adjusted excess return.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 17,
-  "forward_return": -0.020831856507183,
-  "forward_sharpe": -0.3985793469722845,
+  "forward_days": 18,
+  "forward_return": -0.022698227201011,
+  "forward_sharpe": -0.443470010235825,
   "slug": "ebitda-ev-quality-factor-with-size-tilt-14dd0b",
   "spec": {
     "costs_bps": 10,

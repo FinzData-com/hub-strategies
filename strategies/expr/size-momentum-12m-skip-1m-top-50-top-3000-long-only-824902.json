@@ -2,9 +2,9 @@
   "description": "Smaller firms with strong momentum are more likely to be neglected by analysts, leading to slower information diffusion and stronger trends; falsified if the strategy does not outperform large-cap momentum after liquidity-adjusted costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": 0.02461819212643057,
-  "forward_sharpe": 1.5438253099296544,
+  "forward_days": 39,
+  "forward_return": 0.0237264212229662,
+  "forward_sharpe": 1.470354959871101,
   "slug": "size-momentum-12m-skip-1m-top-50-top-3000-long-only-824902",
   "spec": {
     "costs_bps": 15,

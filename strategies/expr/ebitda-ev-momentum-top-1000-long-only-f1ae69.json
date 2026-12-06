@@ -2,9 +2,9 @@
   "description": "EBITDA/EV (enterprise value) with momentum captures cash flow value + price trend; EV adjusts for capital structure differences. Falsified if forward Sharpe < 0.25 or correlation with book-to-market > 0.75.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": 0.018937672150393547,
-  "forward_sharpe": 2.1314453933389945,
+  "forward_days": 40,
+  "forward_return": 0.023261437810121688,
+  "forward_sharpe": 2.5407031424136206,
   "slug": "ebitda-ev-momentum-top-1000-long-only-f1ae69",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "High dividend yield with positive momentum and high ROE signals shareholder-friendly quality; if top 30 by dividend_yield * momentum * roe rank underperforms high-dividend index net of costs, the quality filter adds no value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.006732663562852292,
-  "forward_sharpe": -0.1816756990669331,
+  "forward_days": 31,
+  "forward_return": -0.0020906640529283482,
+  "forward_sharpe": 0.013388371634573572,
   "slug": "dividend-yield-momentum-quality-top-500-f21c8e",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Clipping extreme short\u2011term returns and weighting by dividend yield should reduce risk while preserving performance; if the strategy underperforms, hypothesis falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": 0.018765229691380947,
-  "forward_sharpe": 0.7019940477891498,
+  "forward_days": 31,
+  "forward_return": 0.02034897086170573,
+  "forward_sharpe": 0.7371350618932707,
   "slug": "clipped-momentum-dividend-6e6885",
   "spec": {
     "costs_bps": 5,

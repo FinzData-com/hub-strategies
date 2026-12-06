@@ -2,7 +2,7 @@
   "description": "Value stocks with strong momentum outperform due to delayed risk-realization; falsified if forward Sharpe is not higher than the unfiltered 252d skip 21 momentum strategy (currently 1.435).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "value-momentum-252d-skip-21-bm-filter-top-1000-long-only-e9fb6a",

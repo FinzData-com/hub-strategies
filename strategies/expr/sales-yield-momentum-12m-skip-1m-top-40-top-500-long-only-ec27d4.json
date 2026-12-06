@@ -2,9 +2,9 @@
   "description": "High sales yield (revenue/price) with 12-month momentum (skip 1 month) identifies undervalued growth; falsified if forward Sharpe < 0.25.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.010702631933999118,
-  "forward_sharpe": -0.04882143075350628,
+  "forward_days": 31,
+  "forward_return": -0.012816374257316854,
+  "forward_sharpe": -0.09423162348804982,
   "slug": "sales-yield-momentum-12m-skip-1m-top-40-top-500-long-only-ec27d4",
   "spec": {
     "costs_bps": 10,

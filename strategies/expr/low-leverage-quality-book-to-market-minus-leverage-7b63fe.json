@@ -2,9 +2,9 @@
   "description": "Low leverage firms with value characteristics should outperform because financial distress risk is priced, and the effect would be falsified if long-short returns are indistinguishable from zero after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": -0.017263840004393294,
-  "forward_sharpe": -4.882398851956428,
+  "forward_days": 16,
+  "forward_return": -0.02121572986402276,
+  "forward_sharpe": -5.730157996986452,
   "slug": "low-leverage-quality-book-to-market-minus-leverage-7b63fe",
   "spec": {
     "costs_bps": 30,

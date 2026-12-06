@@ -2,7 +2,7 @@
   "description": "Faster EMA crossover (20/100) captures Bitcoin regime changes more responsively than SMA; falsified if forward Sharpe is not higher than 50/200 SMA benchmark.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 4,
+  "forward_days": 5,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d",

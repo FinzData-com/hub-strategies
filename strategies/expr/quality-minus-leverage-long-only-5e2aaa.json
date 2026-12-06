@@ -2,9 +2,9 @@
   "description": "High ROE and low leverage stocks should earn higher risk-adjusted returns due to financial strength and lower distress risk, and the effect would be falsified if long-short spread shows no positive forward Sharpe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": -0.01275221839854046,
-  "forward_sharpe": -0.09607833592218486,
+  "forward_days": 20,
+  "forward_return": -0.02516441776002687,
+  "forward_sharpe": -0.4158328196740872,
   "slug": "quality-minus-leverage-long-only-5e2aaa",
   "spec": {
     "costs_bps": 10,

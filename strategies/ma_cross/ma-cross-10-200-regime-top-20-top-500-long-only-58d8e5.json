@@ -2,9 +2,9 @@
   "description": "Slow-moving institutional capital causes index-level trends, so a 10/200 average cross times exposure to bull and bear regimes; falsified if cross-based timing adds nothing versus holding the same names through the full sample after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 29,
-  "forward_return": -0.09714330586219966,
-  "forward_sharpe": -1.3781400462673987,
+  "forward_days": 30,
+  "forward_return": -0.09472548417024795,
+  "forward_sharpe": -1.3120442852643925,
   "slug": "ma-cross-10-200-regime-top-20-top-500-long-only-58d8e5",
   "spec": {
     "costs_bps": 15,

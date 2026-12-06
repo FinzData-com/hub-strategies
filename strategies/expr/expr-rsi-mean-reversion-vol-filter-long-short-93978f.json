@@ -2,9 +2,9 @@
   "description": "Oversold low RSI stocks with low volatility tend to rebound as sentiment normalizes, while overbought high RSI stocks revert; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": 0.022864834535122558,
-  "forward_sharpe": 0.9435975836940554,
+  "forward_days": 31,
+  "forward_return": 0.025456441112331474,
+  "forward_sharpe": 1.0194217770380345,
   "slug": "expr-rsi-mean-reversion-vol-filter-long-short-93978f",
   "spec": {
     "costs_bps": 15,

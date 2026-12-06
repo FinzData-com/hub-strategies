@@ -2,9 +2,9 @@
   "description": "High sales yield stocks with strong 12-month momentum skipping 1 month capture revenue-based value and momentum; falsified if forward Sharpe <= 0 or underperforms earnings yield momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.011394482988645649,
-  "forward_sharpe": -0.9635613096391172,
+  "forward_days": 40,
+  "forward_return": -0.009303853549448737,
+  "forward_sharpe": -0.7665117643366945,
   "slug": "sales-yield-momentum-12m-skip-1m-top-50-top-1000-long-only-4e1a5b",
   "spec": {
     "costs_bps": 10,

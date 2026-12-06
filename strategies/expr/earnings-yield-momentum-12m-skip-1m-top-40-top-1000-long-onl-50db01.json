@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum capture the 'value-momentum' synergy where cheap improvers outperform; falsified if the strategy cannot beat a simple momentum sort after accounting for higher turnover from fundamental data.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": 0.006196076875780943,
-  "forward_sharpe": 0.5109969924008922,
+  "forward_days": 46,
+  "forward_return": 0.003653384636744139,
+  "forward_sharpe": 0.3121940036291999,
   "slug": "earnings-yield-momentum-12m-skip-1m-top-40-top-1000-long-onl-50db01",
   "spec": {
     "costs_bps": 15,

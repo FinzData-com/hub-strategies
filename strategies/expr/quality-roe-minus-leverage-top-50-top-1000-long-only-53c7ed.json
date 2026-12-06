@@ -2,9 +2,9 @@
   "description": "Attention-constrained investors underreact to durable profitability, so high-ROE, low-leverage firms trade below intrinsic value and reprice only slowly; falsified if high-ROE low-leverage names fail to separate from the universe median after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.1279789400179826,
-  "forward_sharpe": -3.8177097939586075,
+  "forward_days": 40,
+  "forward_return": -0.13983856897586988,
+  "forward_sharpe": -4.12984539273978,
   "slug": "quality-roe-minus-leverage-top-50-top-1000-long-only-53c7ed",
   "spec": {
     "costs_bps": 10,

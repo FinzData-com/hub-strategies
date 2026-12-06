@@ -2,9 +2,9 @@
   "description": "Value and momentum anomalies stem from distinct behavioral biases; combining book-to-market with intermediate-term price momentum diversifies mispricing sources, and the strategy is falsified if the combined signal underperforms either standalone factor net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.01101651386335556,
-  "forward_sharpe": -1.055391488563753,
+  "forward_days": 40,
+  "forward_return": -0.01339036932590032,
+  "forward_sharpe": -1.2709215712021178,
   "slug": "value-momentum-composite-top-1000-long-only-412b54",
   "spec": {
     "costs_bps": 10,

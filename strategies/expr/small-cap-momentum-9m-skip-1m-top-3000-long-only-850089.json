@@ -1,0 +1,24 @@
+{
+  "description": "Momentum is stronger in smaller, less efficient stocks; if top 3000 universe with market cap filter does not outperform top 500 momentum after costs, the size-momentum interaction is falsified.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-momentum-9m-skip-1m-top-3000-long-only-850089",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(log_mcap) > 0.5, ret(189) - ret(21), -1e9)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top3000"
+  },
+  "title": "Small Cap Momentum \u00b7 9m skip 1m \u00b7 Top 3000 \u00b7 Long Only",
+  "universe": "top3000"
+}

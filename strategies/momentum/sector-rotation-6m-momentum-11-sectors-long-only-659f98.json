@@ -2,7 +2,7 @@
   "description": "Sector momentum captures business cycle rotation and institutional rebalancing flows; top sectors benefit from persistent fund flows. Falsified if strategy underperforms equal-weight sector portfolio during regime shifts.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "sector-rotation-6m-momentum-11-sectors-long-only-659f98",

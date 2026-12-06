@@ -2,9 +2,9 @@
   "description": "The enterprise multiple compares operating earnings with debt-inclusive value, so it ranks firms with different leverage fairly; cheap firms on it outperform. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 38,
-  "forward_return": 0.04014546711249567,
-  "forward_sharpe": 1.3103960294617103,
+  "forward_days": 39,
+  "forward_return": 0.03634989567640523,
+  "forward_sharpe": 1.18167575528544,
   "slug": "value-ebitda-to-enterprise-value-top-50-of-the-top-500-after-28b33a",
   "spec": {
     "costs_bps": 10,

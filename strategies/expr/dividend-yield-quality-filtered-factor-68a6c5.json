@@ -2,9 +2,9 @@
   "description": "High dividend yield combined with positive ROE selects sustainable payers and avoids value traps, generating premium from cash flow reliability; falsified if forward Sharpe does not exceed zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": -0.022711407304997877,
-  "forward_sharpe": -1.2884473619902477,
+  "forward_days": 35,
+  "forward_return": -0.020232595498999584,
+  "forward_sharpe": -1.1202688028408156,
   "slug": "dividend-yield-quality-filtered-factor-68a6c5",
   "spec": {
     "costs_bps": 10,

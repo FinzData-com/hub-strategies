@@ -2,9 +2,9 @@
   "description": "High sales yield (revenue/price) with strong short-term momentum identifies cheap revenue growth; long/short isolates the factor from market beta. Falsified if long-short spread shows zero or negative alpha after transaction costs in forward tracking period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": 0.052976323128165914,
-  "forward_sharpe": 1.101770884234865,
+  "forward_days": 28,
+  "forward_return": 0.09106651327796067,
+  "forward_sharpe": 1.6106500024302859,
   "slug": "sales-yield-momentum-63d-skip-0-top-30-top-500-long-short-863af3",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "50/200-day MA cross as regime filter for 12-month momentum reduces crash risk; if applying golden cross filter to momentum selection fails to improve risk-adjusted returns vs unfiltered momentum net of costs, the trend-filtering hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.06283929225539064,
-  "forward_sharpe": -0.45829366592569465,
+  "forward_days": 31,
+  "forward_return": -0.07612082199786796,
+  "forward_sharpe": -0.6209430505097157,
   "slug": "ma-cross-trend-filter-momentum-top-500-f1ff89",
   "spec": {
     "costs_bps": 15,

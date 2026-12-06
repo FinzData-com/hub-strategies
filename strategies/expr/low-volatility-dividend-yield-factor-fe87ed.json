@@ -2,9 +2,9 @@
   "description": "Low realized volatility combined with dividend yield should attract risk-averse capital and deliver stable returns, falsified if forward Sharpe is not higher than market volatility.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": -0.017059286731866297,
-  "forward_sharpe": -0.15702724229352596,
+  "forward_days": 20,
+  "forward_return": -0.03242647014624822,
+  "forward_sharpe": -0.5225637033852825,
   "slug": "low-volatility-dividend-yield-factor-fe87ed",
   "spec": {
     "costs_bps": 10,

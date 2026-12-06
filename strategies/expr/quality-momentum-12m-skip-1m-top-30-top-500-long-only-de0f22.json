@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12-month momentum skipping the recent month benefit from persistent profitability and investor underreaction to quality; falsified if forward Sharpe does not exceed 0.3 after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.09970090730130987,
-  "forward_sharpe": -0.6870020178980938,
+  "forward_days": 30,
+  "forward_return": -0.115916462527213,
+  "forward_sharpe": -0.8584908953529382,
   "slug": "quality-momentum-12m-skip-1m-top-30-top-500-long-only-de0f22",
   "spec": {
     "costs_bps": 10,

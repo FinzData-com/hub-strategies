@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect persistent competitive advantages; if ROE-filtered momentum underperforms raw momentum after costs, the quality screen adds no value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.15502878856682634,
-  "forward_sharpe": -4.096765136132552,
+  "forward_days": 40,
+  "forward_return": -0.16169364166802325,
+  "forward_sharpe": -4.2386482379568795,
   "slug": "quality-momentum-top-1000-quarterly-044f7b",
   "spec": {
     "costs_bps": 10,

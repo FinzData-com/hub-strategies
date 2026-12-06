@@ -2,9 +2,9 @@
   "description": "Holds E-mini Nasdaq-100 futures while the 50-day average is above the 200-day average, cash otherwise. Backtested on FinzData futures: each market is its front-month contract rolled on the FinzData roll calendar, as an excess-return index (no interest on collateral), 5 bps costs per trade, re-run free on full history.",
   "dsr": 0.809,
   "family": "ma_cross",
-  "forward_days": 12,
-  "forward_return": -0.05999490010733499,
-  "forward_sharpe": -2.627013117500001,
+  "forward_days": 17,
+  "forward_return": -0.05392741152773417,
+  "forward_sharpe": -1.8145351525949778,
   "slug": "nq-50-200-moving-average-trend-92aa46",
   "spec": {
     "costs_bps": 5,

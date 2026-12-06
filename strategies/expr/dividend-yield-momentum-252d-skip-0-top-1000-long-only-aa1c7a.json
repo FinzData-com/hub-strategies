@@ -2,9 +2,9 @@
   "description": "High dividend yield + momentum identifies sustainable shareholder yield compounders; falsified if strategy underperforms high-dividend or momentum alone on total return basis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.004253252032114796,
-  "forward_sharpe": 2.3229966967939344,
+  "forward_days": 5,
+  "forward_return": 0.0076666264349989355,
+  "forward_sharpe": 3.7755535876077153,
   "slug": "dividend-yield-momentum-252d-skip-0-top-1000-long-only-aa1c7a",
   "spec": {
     "costs_bps": 15,

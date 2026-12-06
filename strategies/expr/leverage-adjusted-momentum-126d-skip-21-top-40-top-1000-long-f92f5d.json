@@ -2,9 +2,9 @@
   "description": "Low leverage stocks with strong momentum outperform high leverage momentum stocks due to lower distress risk and more sustainable trends; long/short isolates this spread; falsified if long-short forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 37,
-  "forward_return": -0.03799496028025762,
-  "forward_sharpe": -3.4873737743876227,
+  "forward_days": 38,
+  "forward_return": -0.017931685750158466,
+  "forward_sharpe": -1.2511538966359872,
   "slug": "leverage-adjusted-momentum-126d-skip-21-top-40-top-1000-long-f92f5d",
   "spec": {
     "costs_bps": 15,

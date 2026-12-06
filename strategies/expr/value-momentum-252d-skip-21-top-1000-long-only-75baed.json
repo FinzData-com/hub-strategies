@@ -2,9 +2,9 @@
   "description": "Value and momentum are negatively correlated anomalies; combining high earnings yield (cheap) with strong 12-month momentum should capture both premia and smooth drawdowns, producing a higher forward Sharpe than either pure value or pure momentum; falsified if forward Sharpe is below the best pure momentum strategy in top1000 (currently 1.63 for 252d skip 21 top 50).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": 0.05862674574785598,
-  "forward_sharpe": 15.221704912277916,
+  "forward_days": 9,
+  "forward_return": 0.05355466448963897,
+  "forward_sharpe": 11.40590279098978,
   "slug": "value-momentum-252d-skip-21-top-1000-long-only-75baed",
   "spec": {
     "costs_bps": 20,

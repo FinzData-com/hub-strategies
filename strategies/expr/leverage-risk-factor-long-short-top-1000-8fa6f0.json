@@ -2,9 +2,9 @@
   "description": "Higher leverage increases financial distress risk and required return, so low leverage should outperform, falsified if the long low leverage short high leverage spread is flat in forward period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.007934001898665444,
-  "forward_sharpe": -0.6105033032448269,
+  "forward_days": 22,
+  "forward_return": -0.009920834264554257,
+  "forward_sharpe": -0.7631262800724505,
   "slug": "leverage-risk-factor-long-short-top-1000-8fa6f0",
   "spec": {
     "costs_bps": 10,

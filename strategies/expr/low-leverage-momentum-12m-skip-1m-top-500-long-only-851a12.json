@@ -1,0 +1,24 @@
+{
+  "description": "Low leverage reduces distress risk in momentum winners; if restricting to bottom 30% leverage does not improve forward Sharpe vs unconstrained momentum, the leverage filter adds no value.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-leverage-momentum-12m-skip-1m-top-500-long-only-851a12",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(leverage) < 0.3, ret(252) - ret(21), -1e9)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "Low Leverage Momentum \u00b7 12m skip 1m \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

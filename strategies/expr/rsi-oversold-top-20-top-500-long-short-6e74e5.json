@@ -2,9 +2,9 @@
   "description": "Oversold names (low 14-day RSI) mean-revert as short-term selling pressure is exhausted. Falsified if the low-RSI basket does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0398,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": 0.04530810744259539,
-  "forward_sharpe": 1.3919365823533312,
+  "forward_days": 39,
+  "forward_return": 0.03220561407005906,
+  "forward_sharpe": 1.0057809229073584,
   "slug": "rsi-oversold-top-20-top-500-long-short-6e74e5",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "High sales yield (price-to-sales) combined with 12-month momentum identifies cheap stocks with improving fundamentals; falsified if sales yield loses efficacy as value metric or if momentum in low P/S stocks reverts due to structural changes.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": 0.0011502538071066493,
-  "forward_sharpe": 0.3774270836539675,
+  "forward_days": 36,
+  "forward_return": 0.0009228426395939682,
+  "forward_sharpe": 0.3006812757507396,
   "slug": "sales-yield-momentum-12m-top-1000-long-only-9f35b8",
   "spec": {
     "costs_bps": 10,

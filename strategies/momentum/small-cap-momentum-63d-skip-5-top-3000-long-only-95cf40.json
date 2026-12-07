@@ -1,0 +1,25 @@
+{
+  "description": "Micro-cap stocks exhibit stronger short-term momentum due to limited analyst coverage and slower information diffusion, creating exploitable trends; falsified if forward Sharpe \u2264 0.1 after 50 bps costs reflecting higher liquidity impact.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-momentum-63d-skip-5-top-3000-long-only-95cf40",
+  "spec": {
+    "costs_bps": 50,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "lookback": 63,
+      "skip": 5,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 50,
+    "universe": "top3000"
+  },
+  "title": "Small-Cap Momentum \u00b7 63d skip 5 \u00b7 Top 3000 \u00b7 Long Only",
+  "universe": "top3000"
+}

@@ -2,9 +2,9 @@
   "description": "Combining low leverage, high ROE and cheap EBITDA to EV should select firms with durable cash flows trading at discount, falsified if the hybrid rank fails to generate positive forward excess returns net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.09388866438853294,
-  "forward_sharpe": -3.7702804080928765,
+  "forward_days": 41,
+  "forward_return": -0.09422018384617481,
+  "forward_sharpe": -3.73625255927166,
   "slug": "expr-quality-value-hybrid-ebitda-84469c",
   "spec": {
     "costs_bps": 10,

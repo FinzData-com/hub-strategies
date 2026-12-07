@@ -2,9 +2,9 @@
   "description": "Momentum effect stronger in small caps due to limits to arbitrage and analyst neglect; falsified if small-cap momentum underperforms large-cap momentum on risk-adjusted basis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.017412295289434443,
-  "forward_sharpe": 3.855349896784104,
+  "forward_days": 7,
+  "forward_return": 0.01769259893777475,
+  "forward_sharpe": 3.628940284701963,
   "slug": "small-cap-momentum-126d-skip-21-log-mcap-filter-top-3000-lon-7f9746",
   "spec": {
     "costs_bps": 30,

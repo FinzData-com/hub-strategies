@@ -2,9 +2,9 @@
   "description": "Combining ROE, book to market and earnings yield into a zscore should capture diversified factor exposure and reduce idiosyncratic risk; falsified if forward Sharpe is not positive after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": 0.036655264037797064,
-  "forward_sharpe": 2.407202008164256,
+  "forward_days": 35,
+  "forward_return": 0.036236815916460774,
+  "forward_sharpe": 2.3451507330163017,
   "slug": "composite-factor-zscore-quality-value-1f686d",
   "spec": {
     "costs_bps": 12,

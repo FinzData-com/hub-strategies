@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV (cheap valuation) combined with 12-month momentum (skip 1 month) captures value-momentum synergy; long/short removes market risk; falsified if forward Sharpe < 0.2.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.024701437924779635,
-  "forward_sharpe": -0.8727802837436177,
+  "forward_days": 41,
+  "forward_return": -0.025253213337589342,
+  "forward_sharpe": -0.8834449957065015,
   "slug": "ebitda-ev-momentum-12m-skip-1m-top-30-top-1000-long-short-0c4c0a",
   "spec": {
     "costs_bps": 15,

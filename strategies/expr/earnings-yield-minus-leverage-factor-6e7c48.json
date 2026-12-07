@@ -2,9 +2,9 @@
   "description": "High earnings yield combined with low leverage identifies financially healthy value stocks with lower distress risk, falsified if forward performance is indistinguishable from market.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.05650566973565185,
-  "forward_sharpe": -2.3743580184536777,
+  "forward_days": 41,
+  "forward_return": -0.056959927478500094,
+  "forward_sharpe": -2.3650023742702433,
   "slug": "earnings-yield-minus-leverage-factor-6e7c48",
   "spec": {
     "costs_bps": 10,

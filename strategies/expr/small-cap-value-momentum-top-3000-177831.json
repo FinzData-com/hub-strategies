@@ -2,9 +2,9 @@
   "description": "The intersection of small market cap, high book-to-market, and positive momentum creates an alpha pocket; falsified if log_mcap rank is positively correlated with returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": 0.011315660582804199,
-  "forward_sharpe": 1.0004820456316321,
+  "forward_days": 41,
+  "forward_return": 0.011265062923249358,
+  "forward_sharpe": 0.9839215382033492,
   "slug": "small-cap-value-momentum-top-3000-177831",
   "spec": {
     "costs_bps": 10,

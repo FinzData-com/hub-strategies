@@ -1,0 +1,24 @@
+{
+  "description": "Low-volatility stocks with positive momentum provide superior risk-adjusted returns as they capture upside participation while limiting drawdowns during market stress; falsified if forward Sharpe \u2264 0.3 after 20 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-volatility-momentum-126d-skip-21-top-1000-long-only-6db76a",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(-vol(252)) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Low-Volatility Momentum \u00b7 126d skip 21 \u00b7 Top 1000 \u00b7 Long Only",
+  "universe": "top1000"
+}

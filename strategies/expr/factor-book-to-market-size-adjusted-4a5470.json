@@ -2,9 +2,9 @@
   "description": "Book to market premium persists after controlling for size because investors underreact to distress risk, and the strategy is falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.02631287292578588,
-  "forward_sharpe": -0.5119757775555066,
+  "forward_days": 45,
+  "forward_return": -0.026340316252676965,
+  "forward_sharpe": -0.5069173737900131,
   "slug": "factor-book-to-market-size-adjusted-4a5470",
   "spec": {
     "costs_bps": 8,

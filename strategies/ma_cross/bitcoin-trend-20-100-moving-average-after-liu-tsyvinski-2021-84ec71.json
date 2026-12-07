@@ -2,9 +2,9 @@
   "description": "Holds Bitcoin while its 20-day average is above its 100-day average, cash otherwise. Crypto returns show strong time-series momentum. Falsified if the rule does not cut Bitcoin's drawdowns. Backtested on FinzData crypto daily closes (7-day weeks, weekends included), costs as stated, re-run free on full history.",
   "dsr": 0.8173,
   "family": "ma_cross",
-  "forward_days": 23,
+  "forward_days": 24,
   "forward_return": 0.09831090765511719,
-  "forward_sharpe": 3.3844564489065974,
+  "forward_sharpe": 3.3100637062042235,
   "slug": "bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71",
   "spec": {
     "costs_bps": 10,

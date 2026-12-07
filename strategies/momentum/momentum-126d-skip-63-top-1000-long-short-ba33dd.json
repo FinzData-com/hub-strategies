@@ -2,9 +2,9 @@
   "description": "Longer skip reduces short term reversal contamination and long short momentum should capture trend continuation; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 34,
-  "forward_return": -0.007286530952096415,
-  "forward_sharpe": -1.2609150813255277,
+  "forward_days": 35,
+  "forward_return": -0.0077163408720324345,
+  "forward_sharpe": -1.3175020485350537,
   "slug": "momentum-126d-skip-63-top-1000-long-short-ba33dd",
   "spec": {
     "costs_bps": 10,

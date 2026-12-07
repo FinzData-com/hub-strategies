@@ -2,9 +2,9 @@
   "description": "Low leverage firms with strong momentum outperform because high leverage amplifies momentum crashes during stress; falsified if leverage filter does not reduce tail risk or improve Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 37,
-  "forward_return": 0.0186655860361451,
-  "forward_sharpe": 0.7015642904749598,
+  "forward_days": 38,
+  "forward_return": 0.01805773136777189,
+  "forward_sharpe": 0.6732827187573265,
   "slug": "leverage-adjusted-momentum-12m-skip-1m-top-50-top-1000-long-0b9e2b",
   "spec": {
     "costs_bps": 10,

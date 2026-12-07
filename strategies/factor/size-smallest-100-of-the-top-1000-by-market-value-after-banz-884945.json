@@ -2,9 +2,9 @@
   "description": "Smaller listed companies earn a premium over larger ones. Disputed since the 1980s; included as a test. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 48,
-  "forward_return": 0.10126731095382513,
-  "forward_sharpe": 2.0761850658621634,
+  "forward_days": 49,
+  "forward_return": 0.10063703003794755,
+  "forward_sharpe": 2.0428846150032336,
   "slug": "size-smallest-100-of-the-top-1000-by-market-value-after-banz-884945",
   "spec": {
     "costs_bps": 10,

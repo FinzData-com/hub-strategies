@@ -2,9 +2,9 @@
   "description": "High sales yield combined with price momentum identifies companies with strong top-line growth that are still reasonably valued; falsified if the strategy fails to generate positive alpha net of costs in out-of-sample periods.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.013059682820547147,
-  "forward_sharpe": -1.118588007049015,
+  "forward_days": 40,
+  "forward_return": -0.013283866202553618,
+  "forward_sharpe": -1.1242502392992373,
   "slug": "sales-yield-momentum-12m-skip-1m-top-50-top-1000-long-only-5a0203",
   "spec": {
     "costs_bps": 10,

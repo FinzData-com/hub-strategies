@@ -1,0 +1,31 @@
+{
+  "description": "Factor indices (value, quality, momentum, low vol, size) show time-series momentum as institutional flows persistently chase recent factor performance; falsified if forward Sharpe \u2264 0.2 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "factor-momentum-12m-5-style-etfs-long-short-0e5487",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "lookback": 252,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2014-01-01",
+    "top_n": 3,
+    "universe": [
+      "VLUE",
+      "QUAL",
+      "MTUM",
+      "USMV",
+      "SIZE"
+    ]
+  },
+  "title": "Factor Momentum \u00b7 12M \u00b7 5 Style ETFs \u00b7 Long/Short",
+  "universe": "custom"
+}

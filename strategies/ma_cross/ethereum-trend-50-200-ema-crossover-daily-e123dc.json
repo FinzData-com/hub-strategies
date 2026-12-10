@@ -1,0 +1,27 @@
+{
+  "description": "Ethereum's trend-following behavior differs from Bitcoin due to distinct network effects and staking dynamics; falsified if forward Sharpe is not positive after 30 bps costs.",
+  "dsr": 0.0,
+  "family": "ma_cross",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "ethereum-trend-50-200-ema-crossover-daily-e123dc",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "D",
+    "side": "long",
+    "signal": {
+      "fast": 50,
+      "slow": 200,
+      "type": "ma_cross"
+    },
+    "start": "2018-01-01",
+    "top_n": 1,
+    "universe": [
+      "ETH-USD"
+    ]
+  },
+  "title": "Ethereum trend \u00b7 50/200 EMA crossover \u00b7 daily",
+  "universe": "custom"
+}

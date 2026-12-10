@@ -2,7 +2,7 @@
   "description": "A diversified futures trend-following strategy across equity, bond, commodity, and currency markets with volatility targeting captures persistent directional moves while controlling portfolio risk; falsified if forward Sharpe is below 0.5 or if correlation to equity market exceeds 0.3 during drawdowns >10%.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "multi-asset-trend-50-200-ma-15-futures-vol-targeted-e6031f",

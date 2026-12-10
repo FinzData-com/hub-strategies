@@ -2,9 +2,9 @@
   "description": "Time-series trend following: holding XLF only while its 50-day average is above its 200-day average should cut drawdowns in bear markets at a small cost in bull markets. Falsified if drawdowns are not smaller than buy-and-hold or the Sharpe ratio is lower.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 37,
-  "forward_return": 0.03540033990657521,
-  "forward_sharpe": 1.289004340120757,
+  "forward_days": 38,
+  "forward_return": 0.031732197937214046,
+  "forward_sharpe": 1.1504472501930223,
   "slug": "xlf-50-200-moving-average-trend-10666a",
   "spec": {
     "costs_bps": 10,

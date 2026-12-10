@@ -2,7 +2,7 @@
   "description": "Carry-adjusted momentum in futures captures both trend and roll yield; falsified if forward Sharpe is not higher than the unadjusted 12m futures momentum strategy (currently -6.089).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "futures-carry-12m-momentum-10-markets-long-short-e17e3d",

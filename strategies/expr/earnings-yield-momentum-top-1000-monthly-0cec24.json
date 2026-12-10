@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum represent undervalued improvers; if the intersection underperforms either factor alone after costs, the value-momentum interaction is spurious.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
+  "forward_days": 42,
   "forward_return": 0.022191469034505973,
-  "forward_sharpe": 2.3684620499975293,
+  "forward_sharpe": 2.3394801831598846,
   "slug": "earnings-yield-momentum-top-1000-monthly-0cec24",
   "spec": {
     "costs_bps": 10,

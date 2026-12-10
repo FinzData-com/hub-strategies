@@ -2,7 +2,7 @@
   "description": "Country and regional equity ETFs exhibit momentum from global capital flow cycles and slow information diffusion across borders; falsified if forward Sharpe \u2264 0.15 after 20 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "international-equity-momentum-126d-skip-21-40-etfs-long-only-74114f",

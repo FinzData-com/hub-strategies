@@ -2,7 +2,7 @@
   "description": "Commodity futures exhibit strong momentum from supply inelasticity and inventory cycles, with 126-day lookback capturing seasonal and cyclical trends; falsified if forward Sharpe \u2264 0.3 after 15 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "commodity-momentum-126d-skip-21-20-futures-long-short-a5c1b8",

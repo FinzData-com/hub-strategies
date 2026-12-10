@@ -1,0 +1,24 @@
+{
+  "description": "High-quality firms (high ROE, low leverage) outperform low-quality firms due to persistent competitive advantages and lower distress risk, a spread that should be positive out-of-sample; falsified if forward Sharpe of the long-short spread is not positive.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-minus-junk-long-short-top-1000-5ba8db",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "rank(roe) + rank(-leverage)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Quality Minus Junk \u00b7 Long/Short \u00b7 Top 1000",
+  "universe": "top1000"
+}

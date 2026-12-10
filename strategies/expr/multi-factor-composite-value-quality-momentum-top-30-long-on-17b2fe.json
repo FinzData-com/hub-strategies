@@ -1,0 +1,24 @@
+{
+  "description": "A diversified factor composite exploiting independent risk premia (value, quality, momentum) should deliver more consistent returns; falsified if forward Sharpe does not exceed 0.6 after 15 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "multi-factor-composite-value-quality-momentum-top-30-long-on-17b2fe",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) + rank(roe) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Multi-factor composite \u00b7 value + quality + momentum \u00b7 top 30 \u00b7 long only",
+  "universe": "top1000"
+}

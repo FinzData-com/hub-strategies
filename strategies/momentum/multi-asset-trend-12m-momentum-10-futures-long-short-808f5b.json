@@ -1,0 +1,36 @@
+{
+  "description": "A diversified portfolio of 10 liquid futures across equity, bond, commodity, and currency sectors using 12-month time-series momentum captures global trend-following premium with lower volatility than single-market strategies; falsified if forward Sharpe is not positive or if it underperforms the 26-market version (-3.84 forward Sharpe).",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "multi-asset-trend-12m-momentum-10-futures-long-short-808f5b",
+  "spec": {
+    "costs_bps": 5,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "lookback": 252,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2010-01-01",
+    "top_n": 10,
+    "universe": [
+      "ES",
+      "NQ",
+      "YM",
+      "RTY",
+      "ZB",
+      "ZN",
+      "GC",
+      "CL",
+      "EUR",
+      "JPY"
+    ]
+  },
+  "title": "Multi-Asset Trend \u00b7 12M Momentum \u00b7 10 Futures \u00b7 Long/Short",
+  "universe": "custom"
+}

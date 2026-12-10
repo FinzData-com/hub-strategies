@@ -2,7 +2,7 @@
   "description": "Factor indices (value, quality, momentum, low vol, size) show time-series momentum as institutional flows persistently chase recent factor performance; falsified if forward Sharpe \u2264 0.2 after 10 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "factor-momentum-12m-5-style-etfs-long-short-0e5487",

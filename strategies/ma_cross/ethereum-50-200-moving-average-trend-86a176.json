@@ -2,9 +2,9 @@
   "description": "Same trend rule on Ether: hold while the 50-day average is above the 200-day average. Falsified if drawdowns are not much smaller than buy-and-hold.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 53,
-  "forward_return": -0.47232723375031294,
-  "forward_sharpe": -5.69612693844208,
+  "forward_days": 55,
+  "forward_return": -0.4314797104891006,
+  "forward_sharpe": -4.557859124427819,
   "slug": "ethereum-50-200-moving-average-trend-86a176",
   "spec": {
     "costs_bps": 10,

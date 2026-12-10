@@ -2,9 +2,9 @@
   "description": "Holds E-mini S&P 500 futures while the 50-day average is above the 200-day average, cash otherwise. Backtested on FinzData futures: each market is its front-month contract rolled on the FinzData roll calendar, as an excess-return index (no interest on collateral), 5 bps costs per trade, re-run free on full history.",
   "dsr": 0.8147,
   "family": "ma_cross",
-  "forward_days": 19,
-  "forward_return": -0.035548535848136664,
-  "forward_sharpe": -1.7178689720202707,
+  "forward_days": 20,
+  "forward_return": -0.04528530706269296,
+  "forward_sharpe": -2.163575264380253,
   "slug": "es-50-200-moving-average-trend-f5bad3",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12-month momentum reflect profitable growth persistence; if ROE-momentum interaction adds no alpha over momentum alone net of costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
+  "forward_days": 42,
   "forward_return": -0.031125333595398375,
-  "forward_sharpe": -1.8321917923646813,
+  "forward_sharpe": -1.8099743098502492,
   "slug": "quality-momentum-top1000-long-only-de4627",
   "spec": {
     "costs_bps": 10,

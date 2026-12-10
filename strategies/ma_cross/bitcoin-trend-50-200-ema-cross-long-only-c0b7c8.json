@@ -1,0 +1,27 @@
+{
+  "description": "Exponential moving averages react faster to trend changes than simple MAs, capturing Bitcoin's regime shifts more effectively while avoiding whipsaws in choppy markets; falsified if forward Sharpe is not higher than 3.31 (best Bitcoin MA strategy) or maximum drawdown is not lower.",
+  "dsr": 0.0,
+  "family": "ma_cross",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "bitcoin-trend-50-200-ema-cross-long-only-c0b7c8",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "D",
+    "side": "long",
+    "signal": {
+      "fast": 50,
+      "slow": 200,
+      "type": "ma_cross"
+    },
+    "start": "2015-01-01",
+    "top_n": 1,
+    "universe": [
+      "BTC-USD"
+    ]
+  },
+  "title": "Bitcoin Trend \u00b7 50/200 EMA Cross \u00b7 Long Only",
+  "universe": "custom"
+}

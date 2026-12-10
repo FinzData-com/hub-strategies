@@ -2,9 +2,9 @@
   "description": "High sales yield combined with momentum identifies companies with strong top-line growth that the market has not fully priced. Falsified if sales yield adds no incremental predictive power beyond earnings yield and momentum in multivariate sorts.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
+  "forward_days": 42,
   "forward_return": -0.019515321099274008,
-  "forward_sharpe": -1.6557608671749509,
+  "forward_sharpe": -1.6357327633232952,
   "slug": "sales-yield-momentum-top-1000-long-only-a2cb9d",
   "spec": {
     "costs_bps": 10,

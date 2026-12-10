@@ -2,7 +2,7 @@
   "description": "Diversified futures trend following across uncorrelated asset classes (equities, bonds, commodities, currencies) captures persistent risk premia from hedging demand and behavioral biases; falsified if forward Sharpe \u2264 0.25 after 10 bps costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "multi-asset-trend-50-200-ma-15-futures-long-short-8b3b91",

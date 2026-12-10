@@ -1,0 +1,24 @@
+{
+  "description": "Low-leverage firms with strong momentum have lower distress risk and more sustainable earnings growth; falsified if forward Sharpe is not significantly above zero after 15 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "leverage-adjusted-momentum-low-leverage-252d-skip-21-top-40-73a5ce",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(-leverage) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "Leverage-adjusted momentum \u00b7 low leverage + 252d skip 21 \u00b7 top 40 \u00b7 long only",
+  "universe": "top1000"
+}

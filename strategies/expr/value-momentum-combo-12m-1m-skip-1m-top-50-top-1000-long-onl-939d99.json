@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) with 12-month momentum skipping the most recent month targets the value-momentum negative correlation documented by Asness et al. (2013); if the combined portfolio fails to outperform either standalone factor after transaction costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
+  "forward_days": 48,
   "forward_return": 0.010648517116718548,
-  "forward_sharpe": 1.3769813673982838,
+  "forward_sharpe": 1.3624644025276686,
   "slug": "value-momentum-combo-12m-1m-skip-1m-top-50-top-1000-long-onl-939d99",
   "spec": {
     "costs_bps": 15,

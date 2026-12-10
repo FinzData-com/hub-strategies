@@ -1,0 +1,24 @@
+{
+  "description": "High earnings yield stocks outperform due to systematic undervaluation of distressed or boring firms and compensation for fundamental risk, a premium that should persist out-of-sample; falsified if forward Sharpe is not positive and statistically significant.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-yield-tilt-top-500-long-only-ca19f9",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top500"
+  },
+  "title": "Earnings Yield Tilt \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

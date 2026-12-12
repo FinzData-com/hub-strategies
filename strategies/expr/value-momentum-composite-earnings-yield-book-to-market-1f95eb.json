@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield and high book to market should earn risk-adjusted premiums due to distress and mispricing, and the effect should persist after controlling for momentum; falsified if forward Sharpe is not positive and statistically indistinguishable from zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 36,
-  "forward_return": -0.013579172648772175,
-  "forward_sharpe": -3.5403628615632363,
+  "forward_days": 39,
+  "forward_return": -0.014732102549245174,
+  "forward_sharpe": -3.515646193089446,
   "slug": "value-momentum-composite-earnings-yield-book-to-market-1f95eb",
   "spec": {
     "costs_bps": 10,

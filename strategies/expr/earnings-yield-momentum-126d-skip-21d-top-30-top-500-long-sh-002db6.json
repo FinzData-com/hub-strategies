@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield and positive intermediate momentum represent undervalued firms with improving fundamentals, while low earnings yield with negative momentum captures overvalued deteriorating firms; falsified if the long-short spread returns are not significantly positive after transaction costs in a Fama-French 5-factor regression.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": 0.033522935426026246,
-  "forward_sharpe": 1.1791289947279813,
+  "forward_days": 34,
+  "forward_return": 0.04496076200759691,
+  "forward_sharpe": 1.4350432848875194,
   "slug": "earnings-yield-momentum-126d-skip-21d-top-30-top-500-long-sh-002db6",
   "spec": {
     "costs_bps": 15,

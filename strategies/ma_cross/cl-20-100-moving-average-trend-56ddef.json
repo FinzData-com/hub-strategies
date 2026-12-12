@@ -2,9 +2,9 @@
   "description": "Holds WTI crude oil futures while the 20-day average is above the 100-day average, cash otherwise. Backtested on FinzData futures: each market is its front-month contract rolled on the FinzData roll calendar, as an excess-return index (no interest on collateral), 5 bps costs per trade, re-run free on full history.",
   "dsr": 0.0138,
   "family": "ma_cross",
-  "forward_days": 19,
+  "forward_days": 21,
   "forward_return": 0.010065938679740372,
-  "forward_sharpe": 0.5668344425883559,
+  "forward_sharpe": 0.5392892553907088,
   "slug": "cl-20-100-moving-average-trend-56ddef",
   "spec": {
     "costs_bps": 5,

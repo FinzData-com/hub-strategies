@@ -1,0 +1,24 @@
+{
+  "description": "Combining value and momentum factors exploits distinct behavioral biases (anchoring on fundamentals vs. underreaction to price trends); if the blended portfolio fails to outperform either pure factor after costs, the diversification benefit is illusory.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-value-momentum-blend-12-month-lookback-top-30-894c19",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Small-cap value momentum blend \u00b7 12-month lookback \u00b7 top 30",
+  "universe": "top1000"
+}

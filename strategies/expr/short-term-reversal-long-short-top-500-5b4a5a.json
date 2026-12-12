@@ -2,9 +2,9 @@
   "description": "Short-term reversal (1-month) exploits liquidity provision and overreaction; long/short construction isolates pure reversal premium. Falsified if forward Sharpe < 0.2 or turnover > 500% annually.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.06292982566704208,
-  "forward_sharpe": -0.8486045276326253,
+  "forward_days": 34,
+  "forward_return": -0.05365386281815954,
+  "forward_sharpe": -0.6498572627702051,
   "slug": "short-term-reversal-long-short-top-500-5b4a5a",
   "spec": {
     "costs_bps": 15,

@@ -2,7 +2,7 @@
   "description": "Ethereum's trend-following behavior differs from Bitcoin due to distinct network effects and staking dynamics; falsified if forward Sharpe is not positive after 30 bps costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "ethereum-trend-50-200-ema-crossover-daily-e123dc",

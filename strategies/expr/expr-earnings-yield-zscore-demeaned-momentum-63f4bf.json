@@ -2,9 +2,9 @@
   "description": "Stocks with extreme positive earnings yield zscores that also show positive short term momentum should outperform as analyst revisions catch up, falsified if the intersection portfolio underperforms the broad market over the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.04539813867835363,
-  "forward_sharpe": -1.83769085511011,
+  "forward_days": 24,
+  "forward_return": -0.03299986438272218,
+  "forward_sharpe": -1.188710134342368,
   "slug": "expr-earnings-yield-zscore-demeaned-momentum-63f4bf",
   "spec": {
     "costs_bps": 15,

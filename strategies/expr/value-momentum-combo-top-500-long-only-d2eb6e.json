@@ -2,9 +2,9 @@
   "description": "Combining value and momentum factors captures complementary risk premia; value stocks with strong recent momentum outperform due to delayed market reaction to fundamental improvements. Falsified if the combined strategy underperforms pure momentum or value alone over a full market cycle.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.04654271779763819,
-  "forward_sharpe": -0.7156012105727221,
+  "forward_days": 34,
+  "forward_return": -0.057862500928378746,
+  "forward_sharpe": -0.8923728491286306,
   "slug": "value-momentum-combo-top-500-long-only-d2eb6e",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Each month, long the 3 currency futures with the strongest 12-month return (skipping the last month) and short the 3 weakest. Falsified if cross-sectional currency momentum has decayed since publication. Backtested on FinzData currency futures: front-month contract rolled on the FinzData roll calendar as an excess-return index, so the interest-rate differential (carry) is in the return; costs as stated, re-run free on full history.",
   "dsr": 0.0045,
   "family": "momentum",
-  "forward_days": 17,
-  "forward_return": -0.006991766077603212,
-  "forward_sharpe": -1.689440862069917,
+  "forward_days": 19,
+  "forward_return": -0.005980195677215749,
+  "forward_sharpe": -1.351503352506709,
   "slug": "currency-futures-momentum-12-1-long-short-top-3-of-9-after-m-a48bfb",
   "spec": {
     "costs_bps": 5,

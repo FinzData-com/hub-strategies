@@ -2,9 +2,9 @@
   "description": "'Momentum Strategies in Commodity Futures Markets' found buying the best 12-month performers among commodities beats buying the worst. Approximation: commodity ETFs, top 4 by 12-1 month return. Falsified if it does not beat an equal-weight commodity basket.",
   "dsr": 0.1302,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.11928772500198237,
-  "forward_sharpe": -2.679669277489793,
+  "forward_days": 40,
+  "forward_return": -0.10629509951629523,
+  "forward_sharpe": -2.269007499521189,
   "slug": "commodity-momentum-12-1-top-4-of-13-commodity-etfs-after-mif-b37817",
   "spec": {
     "costs_bps": 10,

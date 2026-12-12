@@ -2,9 +2,9 @@
   "description": "High sales yield combined with momentum identifies undervalued growth; falsified if sales yield adds no predictive power over pure momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.012820098308648387,
-  "forward_sharpe": -1.031347216599166,
+  "forward_days": 45,
+  "forward_return": -0.018759375033679082,
+  "forward_sharpe": -1.4596714498926322,
   "slug": "sales-yield-momentum-top-1000-17386c",
   "spec": {
     "costs_bps": 5,

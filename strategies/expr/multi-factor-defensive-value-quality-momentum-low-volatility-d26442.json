@@ -2,9 +2,9 @@
   "description": "Diversifying across four documented style premia gives a steadier return than any one: earnings yield, ROE, 12-1 momentum and low 1-year volatility, equally ranked. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": 0.013541968165682317,
-  "forward_sharpe": 0.4516799141851187,
+  "forward_days": 42,
+  "forward_return": -0.005177080007519375,
+  "forward_sharpe": 0.01844888607535972,
   "slug": "multi-factor-defensive-value-quality-momentum-low-volatility-d26442",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Medium term moving average crossovers should capture trend persistence in individual equities due to slow information diffusion; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 16,
-  "forward_return": 0.01170471016932817,
-  "forward_sharpe": 0.6909805125835254,
+  "forward_days": 19,
+  "forward_return": -0.023423925600440043,
+  "forward_sharpe": -0.7188313817988949,
   "slug": "ma-cross-30-150-on-top-500-equal-weight-c7f6ec",
   "spec": {
     "costs_bps": 20,

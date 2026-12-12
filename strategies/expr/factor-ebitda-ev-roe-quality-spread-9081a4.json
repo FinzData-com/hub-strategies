@@ -2,9 +2,9 @@
   "description": "Firms with high EBITDA to EV and high ROE should earn a premium from efficient capital allocation, falsified if the top decile does not outperform the bottom decile net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 22,
-  "forward_return": 0.04054083979792167,
-  "forward_sharpe": 1.549124224703258,
+  "forward_days": 25,
+  "forward_return": 0.039689699761314756,
+  "forward_sharpe": 1.4256406346014443,
   "slug": "factor-ebitda-ev-roe-quality-spread-9081a4",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Time-series trend following: holding XLK only while its 50-day average is above its 200-day average should cut drawdowns in bear markets at a small cost in bull markets. Falsified if drawdowns are not smaller than buy-and-hold or the Sharpe ratio is lower.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 38,
-  "forward_return": -0.17434185858607198,
-  "forward_sharpe": -2.3778616415594223,
+  "forward_days": 40,
+  "forward_return": -0.15522790044307377,
+  "forward_sharpe": -1.9952702304634289,
   "slug": "xlk-50-200-moving-average-trend-4daf6c",
   "spec": {
     "costs_bps": 10,

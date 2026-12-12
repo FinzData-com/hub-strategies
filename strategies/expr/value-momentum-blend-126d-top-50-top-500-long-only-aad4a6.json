@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) with 126-day momentum captures complementary risk premia; if the blended rank portfolio underperforms pure momentum after costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": -0.028484981130289744,
-  "forward_sharpe": -0.6441992420445102,
+  "forward_days": 35,
+  "forward_return": -0.03198287726604132,
+  "forward_sharpe": -0.709088654670149,
   "slug": "value-momentum-blend-126d-top-50-top-500-long-only-aad4a6",
   "spec": {
     "costs_bps": 10,

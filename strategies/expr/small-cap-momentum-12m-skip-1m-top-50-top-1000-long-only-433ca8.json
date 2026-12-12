@@ -2,9 +2,9 @@
   "description": "Small market cap stocks with strong 12-month momentum skipping 1 month exploit size and momentum premia jointly; falsified if forward Sharpe <= 0 or higher volatility than large-cap momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.06041790008778547,
-  "forward_sharpe": -1.8269067681204996,
+  "forward_days": 45,
+  "forward_return": -0.05823551027907636,
+  "forward_sharpe": -1.684552426804906,
   "slug": "small-cap-momentum-12m-skip-1m-top-50-top-1000-long-only-433ca8",
   "spec": {
     "costs_bps": 15,

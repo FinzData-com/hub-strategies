@@ -2,9 +2,9 @@
   "description": "Stocks with high sales-to-EV ratios are undervalued and provide a value premium; falsified if sales_yield rank is negatively correlated with forward returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.04397004566655094,
-  "forward_sharpe": -1.2533363944903984,
+  "forward_days": 45,
+  "forward_return": -0.0528688299900707,
+  "forward_sharpe": -1.4709821577566298,
   "slug": "sales-yield-value-top-3000-dbde47",
   "spec": {
     "costs_bps": 10,

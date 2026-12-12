@@ -2,9 +2,9 @@
   "description": "Low volatility stocks that have recently oversold as measured by RSI should revert as risk aversion normalizes, generating a contrarian premium, falsified if the signal shows negative forward Sharpe or no outperformance versus market.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.00145677459606941,
-  "forward_sharpe": -0.04648716027304555,
+  "forward_days": 34,
+  "forward_return": 0.0027323189058841013,
+  "forward_sharpe": 0.23830849158080736,
   "slug": "expr-low-vol-mean-reversion-rsi-798575",
   "spec": {
     "costs_bps": 10,

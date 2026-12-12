@@ -2,7 +2,7 @@
   "description": "Cheap EBITDA/EV stocks with short-term momentum capture value-momentum synergy in cash-flow-based valuation; falsified if forward Sharpe is not significantly above zero after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "ebitda-ev-yield-momentum-63d-skip-0-top-40-long-only-5d98fb",

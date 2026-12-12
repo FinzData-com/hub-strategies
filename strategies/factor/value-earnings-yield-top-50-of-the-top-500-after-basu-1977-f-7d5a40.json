@@ -2,9 +2,9 @@
   "description": "Cheap stocks on trailing earnings over market value earn more than expensive ones, as investors over-extrapolate growth. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 39,
-  "forward_return": 0.011065443248667428,
-  "forward_sharpe": 0.43378375030356386,
+  "forward_days": 42,
+  "forward_return": 0.0037175242410221188,
+  "forward_sharpe": 0.2099597656466915,
   "slug": "value-earnings-yield-top-50-of-the-top-500-after-basu-1977-f-7d5a40",
   "spec": {
     "costs_bps": 10,

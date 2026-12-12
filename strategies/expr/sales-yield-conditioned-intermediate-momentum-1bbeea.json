@@ -2,9 +2,9 @@
   "description": "Intermediate price trends combined with high sales yields should capture gradual information diffusion in operationally cheap firms; falsified if high-scoring firms do not earn higher subsequent returns than low-scoring firms after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.015833449974736125,
-  "forward_sharpe": 1.4760706478362664,
+  "forward_days": 45,
+  "forward_return": 0.011124115386639044,
+  "forward_sharpe": 0.9956639929186109,
   "slug": "sales-yield-conditioned-intermediate-momentum-1bbeea",
   "spec": {
     "costs_bps": 15,

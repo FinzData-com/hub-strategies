@@ -2,9 +2,9 @@
   "description": "Tests whether the low-volatility anomaly seen in stocks also holds in crypto: hold the 3 coins with the lowest 60-day volatility, rebalanced weekly. Falsified if its Sharpe ratio is not above the basket's.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.4264387975257048,
-  "forward_sharpe": -4.695790580197764,
+  "forward_days": 57,
+  "forward_return": -0.39830819060528444,
+  "forward_sharpe": -4.049033686231862,
   "slug": "crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da",
   "spec": {
     "costs_bps": 10,

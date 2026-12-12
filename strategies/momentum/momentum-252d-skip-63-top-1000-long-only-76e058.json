@@ -2,9 +2,9 @@
   "description": "Longer lookback momentum with a skip period should avoid short term reversal and capture intermediate trend persistence, falsified if forward Sharpe is not statistically different from zero.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 22,
-  "forward_return": -0.11248805041704613,
-  "forward_sharpe": -0.11764071346854421,
+  "forward_days": 25,
+  "forward_return": -0.153171000231063,
+  "forward_sharpe": -0.4110212817949954,
   "slug": "momentum-252d-skip-63-top-1000-long-only-76e058",
   "spec": {
     "costs_bps": 10,

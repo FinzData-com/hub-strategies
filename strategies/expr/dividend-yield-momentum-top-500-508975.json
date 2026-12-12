@@ -2,9 +2,9 @@
   "description": "High dividend yield combined with momentum filters for 'quality' value stocks; falsified if the combination is inferior to a simple dividend yield rank.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.0428381684317789,
-  "forward_sharpe": -1.6702113813855575,
+  "forward_days": 34,
+  "forward_return": -0.04832797252569876,
+  "forward_sharpe": -1.8027518044122044,
   "slug": "dividend-yield-momentum-top-500-508975",
   "spec": {
     "costs_bps": 5,

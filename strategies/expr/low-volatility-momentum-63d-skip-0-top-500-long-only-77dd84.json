@@ -2,9 +2,9 @@
   "description": "Low-volatility stocks exhibit higher risk-adjusted momentum because they are less subject to speculative bubbles and crashes, so ranking by 63-day momentum divided by 63-day volatility should select more persistent trends; falsified if forward Sharpe is not higher than the best existing 63d-skip-0 momentum strategy (currently -2.53).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": 0.009419999999999984,
-  "forward_sharpe": 2.7405602218078973,
+  "forward_days": 14,
+  "forward_return": -0.00779300000000005,
+  "forward_sharpe": -1.2556809750486855,
   "slug": "low-volatility-momentum-63d-skip-0-top-500-long-only-77dd84",
   "spec": {
     "costs_bps": 20,

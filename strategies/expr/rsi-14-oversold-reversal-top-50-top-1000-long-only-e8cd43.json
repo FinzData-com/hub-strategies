@@ -2,9 +2,9 @@
   "description": "Liquidity-shock selling is typically unwound as liquidity providers earn a spread, so oversold names revert over short horizons; falsified if low-RSI names keep underperforming the universe after costs at weekly rebalance.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.02377939866994616,
-  "forward_sharpe": 0.832774983529761,
+  "forward_days": 45,
+  "forward_return": 0.02173169587696,
+  "forward_sharpe": 0.7431683975472554,
   "slug": "rsi-14-oversold-reversal-top-50-top-1000-long-only-e8cd43",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with 9-month momentum (skipping 1 month) should capture value and momentum premia simultaneously; falsified if forward Sharpe < 0.35 after 12 months.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.06108301956619677,
-  "forward_sharpe": -1.0183243552964723,
+  "forward_days": 34,
+  "forward_return": -0.06991073727231778,
+  "forward_sharpe": -1.1390489879357706,
   "slug": "earnings-yield-momentum-9m-skip-1m-top-50-top-500-long-only-135654",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Momentum signals weighted by RSI should filter overbought conditions and improve performance; if weighted signals do not outperform simple momentum, hypothesis falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.14058509644332784,
-  "forward_sharpe": -1.2213135178199606,
+  "forward_days": 34,
+  "forward_return": -0.1312704971114953,
+  "forward_sharpe": -1.050517283708101,
   "slug": "rsi-weighted-momentum-7fb3b5",
   "spec": {
     "costs_bps": 5,

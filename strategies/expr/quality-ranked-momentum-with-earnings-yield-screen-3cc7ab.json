@@ -2,9 +2,9 @@
   "description": "High ROE firms with positive recent price momentum should persist due to competitive advantage and underreaction to quality signals, falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": 0.0008968714949313394,
-  "forward_sharpe": 0.10290600983594443,
+  "forward_days": 46,
+  "forward_return": 0.005512244639275465,
+  "forward_sharpe": 0.3493010341135177,
   "slug": "quality-ranked-momentum-with-earnings-yield-screen-3cc7ab",
   "spec": {
     "costs_bps": 10,

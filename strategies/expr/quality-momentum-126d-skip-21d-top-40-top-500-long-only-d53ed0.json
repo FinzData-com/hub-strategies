@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum benefit from persistent profitability and investor underreaction to fundamental improvements; falsified if the strategy's information ratio versus the momentum-only benchmark is not statistically positive over rolling 3-year windows.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.05087533460687654,
-  "forward_sharpe": -0.5476704920777469,
+  "forward_days": 34,
+  "forward_return": -0.05656402874224031,
+  "forward_sharpe": -0.6109830078838788,
   "slug": "quality-momentum-126d-skip-21d-top-40-top-500-long-only-d53ed0",
   "spec": {
     "costs_bps": 10,

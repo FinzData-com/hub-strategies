@@ -2,9 +2,9 @@
   "description": "Man Group's 'Trend Following: Equity and Bond Crisis Alpha' found trend strategies paid off in most equity and bond sell-offs since 1960. Approximation: hold every ETF whose 6-month plus 12-month return is positive, equal weight, cash otherwise. Falsified if drawdowns in 2008, 2020 and 2022 are not smaller than buy-and-hold.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.07579916397374364,
-  "forward_sharpe": -1.9667905004604864,
+  "forward_days": 40,
+  "forward_return": -0.07237896282425915,
+  "forward_sharpe": -1.817751832528009,
   "slug": "multi-asset-trend-following-6-and-12-month-16-etfs-after-ham-6c2015",
   "spec": {
     "costs_bps": 10,

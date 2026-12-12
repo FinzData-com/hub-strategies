@@ -2,9 +2,9 @@
   "description": "Weekly RSI mean reversion captures institutional rebalancing flows; oversold large-caps outperform over 1-week horizon. Falsified if forward Sharpe < 0.15 or win rate < 52%.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": 0.02905849624879231,
-  "forward_sharpe": 0.7306385791716848,
+  "forward_days": 34,
+  "forward_return": -0.06597748266617176,
+  "forward_sharpe": -0.7193115453142453,
   "slug": "rsi-mean-reversion-weekly-top-500-long-only-d41115",
   "spec": {
     "costs_bps": 15,

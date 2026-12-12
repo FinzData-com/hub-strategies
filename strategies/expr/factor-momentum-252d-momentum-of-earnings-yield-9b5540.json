@@ -2,9 +2,9 @@
   "description": "Momentum in fundamental earnings yield should persist due to slow diffusion of accounting information; falsified if forward Sharpe is negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": 0.004560171088433318,
-  "forward_sharpe": 0.4157243154241628,
+  "forward_days": 18,
+  "forward_return": -0.00918390571272154,
+  "forward_sharpe": -0.366537882078335,
   "slug": "factor-momentum-252d-momentum-of-earnings-yield-9b5540",
   "spec": {
     "costs_bps": 20,

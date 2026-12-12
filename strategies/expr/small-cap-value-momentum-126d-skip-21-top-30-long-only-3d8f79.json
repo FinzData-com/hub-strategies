@@ -2,7 +2,7 @@
   "description": "Combining value and momentum factors in small-cap stocks exploits limits-to-arbitrage and behavioral biases that persist due to higher transaction costs and lower analyst coverage; falsified if forward Sharpe is not positive after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "small-cap-value-momentum-126d-skip-21-top-30-long-only-3d8f79",

@@ -2,9 +2,9 @@
   "description": "Cross-sectional momentum: stocks with the strongest 63-day returns (skipping the last 0 days to avoid short-term reversal) keep outperforming as investors under-react to news. Falsified if the strategy does not beat the equal-weight benchmark out of sample after costs.",
   "dsr": 0.8319,
   "family": "momentum",
-  "forward_days": 39,
-  "forward_return": -0.10018333668441648,
-  "forward_sharpe": -0.0922015315436971,
+  "forward_days": 42,
+  "forward_return": -0.07971578489937026,
+  "forward_sharpe": 0.03830390738882677,
   "slug": "momentum-63d-skip-0-top-20-top-500-long-only-817559",
   "spec": {
     "costs_bps": 10,

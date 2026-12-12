@@ -2,9 +2,9 @@
   "description": "Combining value and quality fundamentals with recent price momentum should capture stocks with durable earnings power and positive trend, while pure momentum fails during reversals; falsified if forward Sharpe is not positive and underperforms equal weight.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.0048857279288162525,
-  "forward_sharpe": -0.5526040944564984,
+  "forward_days": 45,
+  "forward_return": -0.0011394208558661578,
+  "forward_sharpe": -0.09790217372450455,
   "slug": "expr-value-momentum-quality-composite-long-only-a0450f",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Higher return on equity combined with lower leverage should persist due to operational efficiency and lower distress risk, so a long-short portfolio sorted on ROE minus leverage should earn positive risk-adjusted returns; falsified if forward Sharpe is not significantly positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 16,
-  "forward_return": -0.006953774956576675,
-  "forward_sharpe": -2.164128266763909,
+  "forward_days": 19,
+  "forward_return": -0.007934126779458928,
+  "forward_sharpe": -2.133475524417998,
   "slug": "quality-minus-junk-via-roe-and-leverage-screen-0a50d2",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Analysts and institutions neglect small cheap firms, so information diffuses slowly and mispricing persists longer than in large caps; falsified if the small-value tilt shows no spread versus the top500 universe after the higher trading costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.07783592345913948,
-  "forward_sharpe": 2.331893532587111,
+  "forward_days": 45,
+  "forward_return": 0.0732151037812312,
+  "forward_sharpe": 2.1048583246748716,
   "slug": "small-cap-value-tilt-top-50-top-3000-long-only-9a20e2",
   "spec": {
     "costs_bps": 30,

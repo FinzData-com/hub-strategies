@@ -2,9 +2,9 @@
   "description": "Longer horizon factor momentum captures slower fundamental diffusion; falsified if 252 day no skip momentum does not beat 1 month buy-and-hold in forward tracking.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 8,
-  "forward_return": 0.0768037949802125,
-  "forward_sharpe": 9.331920594719346,
+  "forward_days": 11,
+  "forward_return": 0.05491648247966663,
+  "forward_sharpe": 4.659744489166856,
   "slug": "factor-momentum-252d-skip-0-top-100-top500-long-only-3ad36b",
   "spec": {
     "costs_bps": 20,

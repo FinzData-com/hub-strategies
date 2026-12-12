@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong momentum reflect persistent competitive advantages and underreaction to fundamental improvement. Falsified if strategy underperforms momentum-only benchmark during periods of quality factor drawdown.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": -0.006830584211711899,
+  "forward_sharpe": -1.9138472495861614,
   "slug": "quality-momentum-composite-roe-12m-skip-1m-top-1000-long-onl-8a42b6",
   "spec": {
     "costs_bps": 15,

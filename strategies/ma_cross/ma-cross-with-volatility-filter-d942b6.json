@@ -2,9 +2,9 @@
   "description": "Filtering MA cross trades to periods where 21\u2011day volatility is below its median should improve risk\u2011adjusted performance by avoiding noisy markets; a negative Sharpe would falsify this idea.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 30,
-  "forward_return": -0.07965364338673109,
-  "forward_sharpe": -1.2977155414526464,
+  "forward_days": 33,
+  "forward_return": -0.1274741539056875,
+  "forward_sharpe": -1.9744781226504147,
   "slug": "ma-cross-with-volatility-filter-d942b6",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "High earnings yield (cheap) stocks with strong 12-month momentum capture value-momentum interaction; falsified if earnings yield fails to predict returns in current regime or if momentum in value stocks reverts faster than growth stocks.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.03481028519873686,
-  "forward_sharpe": -0.5267306275034452,
+  "forward_days": 29,
+  "forward_return": -0.04626935993183312,
+  "forward_sharpe": -0.7289764330943495,
   "slug": "earnings-yield-momentum-12m-top-500-long-only-09f44d",
   "spec": {
     "costs_bps": 10,

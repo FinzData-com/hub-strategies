@@ -2,9 +2,9 @@
   "description": "Oversold stocks with low RSI should revert upward over medium term due to contrarian demand, falsified if forward returns are negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": -0.06884988515327428,
-  "forward_sharpe": -0.9093809089874221,
+  "forward_days": 23,
+  "forward_return": -0.06733313303805921,
+  "forward_sharpe": -0.8202188972181407,
   "slug": "rsi-mean-reversion-expr-long-only-a658f3",
   "spec": {
     "costs_bps": 10,

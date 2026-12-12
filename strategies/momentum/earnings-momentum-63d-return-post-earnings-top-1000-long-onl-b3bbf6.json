@@ -2,9 +2,9 @@
   "description": "Post-earnings announcement drift reflects gradual information diffusion; buying recent winners after earnings should capture this; falsified if forward Sharpe is not positive after 20 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 5,
-  "forward_return": 0.021654219246287187,
-  "forward_sharpe": 16.778129753249246,
+  "forward_days": 8,
+  "forward_return": -0.002440708917659684,
+  "forward_sharpe": -0.28179526439362124,
   "slug": "earnings-momentum-63d-return-post-earnings-top-1000-long-onl-b3bbf6",
   "spec": {
     "costs_bps": 20,

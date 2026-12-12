@@ -2,9 +2,9 @@
   "description": "Intermediate-horizon 6-1 price momentum skipping the 21-day microstructure reversal window (lag(ret(105), 21); Jegadeesh-Titman / Novy-Marx), anchored by point-in-time cash-flow and profitability quality (earnings_yield, roe) while penalizing realized 63-day volatility and balance-sheet leverage (-vol(63), -leverage; Frazzini-Pedersen BAB14), compounds defensive alpha on liquid Top-500 US equities with compressed drawdown and low monthly turnover under 10 bps transaction friction. Falsification test: this hypothesis is falsified if the live forward-tracked out-of-sample net Sharpe ratio from submission through 31 January 2027 (and across >= 63 forward sessions) trails the equal-weight Top-500 benchmark after 10 bps transaction costs, or if realized maximum drawdown exceeds 15%.",
   "dsr": 0.5,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.031834892447327956,
-  "forward_sharpe": 11.708393808450428,
+  "forward_days": 10,
+  "forward_return": 0.005866322624118903,
+  "forward_sharpe": 1.0023886349795128,
   "slug": "round-2-hle-core-v2-vol-scaled-quality-momentum-low-beta-dafd61",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Cross-sectional momentum: stocks with the strongest 126-day returns (skipping the last 21 days to avoid short-term reversal) keep outperforming as investors under-react to news. Falsified if the strategy does not beat the equal-weight benchmark out of sample after costs.",
   "dsr": 0.7022,
   "family": "momentum",
-  "forward_days": 50,
-  "forward_return": 0.1373157939678844,
-  "forward_sharpe": 1.3736869617609495,
+  "forward_days": 53,
+  "forward_return": 0.14530198778476366,
+  "forward_sharpe": 1.3911039603002298,
   "slug": "momentum-126d-skip-21-top-50-top-1000-long-only-41936a",
   "spec": {
     "costs_bps": 10,

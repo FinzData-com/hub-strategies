@@ -2,9 +2,9 @@
   "description": "Combining price momentum with a valuation filter (earnings yield) should isolate stocks with sustainable fundamental improvement rather than pure extrapolation; falsified if the combo underperforms pure momentum after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 5,
-  "forward_return": 0.021107252859356773,
-  "forward_sharpe": 6.852785685214463,
+  "forward_days": 8,
+  "forward_return": 0.008595727149667498,
+  "forward_sharpe": 1.5849546522105513,
   "slug": "value-momentum-combo-12m-momentum-earnings-yield-top-500-lon-7c4a3d",
   "spec": {
     "costs_bps": 20,

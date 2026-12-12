@@ -2,8 +2,8 @@
   "description": "High-quality firms (high ROE, low leverage) outperform low-quality firms due to persistent competitive advantages and lower distress risk, a spread that should be positive out-of-sample; falsified if forward Sharpe of the long-short spread is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.002086936677236473,
   "forward_sharpe": 0.0,
   "slug": "quality-minus-junk-long-short-top-1000-5ba8db",
   "spec": {

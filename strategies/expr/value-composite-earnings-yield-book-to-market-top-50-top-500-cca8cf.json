@@ -2,9 +2,9 @@
   "description": "Cheap stocks earn a premium because investors overextrapolate recent distress and demand compensation for bearing value risk; falsified if the top composite-value portfolio underperforms the bottom-value names net of costs over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.0016054088428182345,
-  "forward_sharpe": 0.040770047561349186,
+  "forward_days": 34,
+  "forward_return": 0.0018511944007708614,
+  "forward_sharpe": 0.167615662539527,
   "slug": "value-composite-earnings-yield-book-to-market-top-50-top-500-cca8cf",
   "spec": {
     "costs_bps": 10,

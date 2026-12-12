@@ -1,0 +1,24 @@
+{
+  "description": "Assets with both positive absolute 12m returns and strong 6m relative strength capture trend persistence across time horizons; if forward returns match single-horizon momentum, the dual filter adds no value.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "dual-momentum-12m-absolute-6m-relative-top-1000-bc41cd",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(ret(252) > 0, rank(ret(126) - ret(21)), -999)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top1000"
+  },
+  "title": "Dual momentum: 12m absolute + 6m relative \u00b7 top 1000",
+  "universe": "top1000"
+}

@@ -2,9 +2,9 @@
   "description": "High-dividend-yield stocks with strong momentum represent 'quality income' companies where shareholder-friendly capital allocation is confirmed by price trends, reducing the risk of dividend cuts; falsified if the portfolio's forward Sharpe does not exceed that of a high-dividend-yield-only portfolio after 25 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": -0.0030704006505393178,
-  "forward_sharpe": -2.152329236420762,
+  "forward_days": 7,
+  "forward_return": -0.01036987972275738,
+  "forward_sharpe": -5.570749236494319,
   "slug": "dividend-yield-momentum-252d-skip-21-top-1000-long-only-2fa318",
   "spec": {
     "costs_bps": 25,

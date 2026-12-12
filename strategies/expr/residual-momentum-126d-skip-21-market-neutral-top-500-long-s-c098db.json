@@ -2,9 +2,9 @@
   "description": "Idiosyncratic momentum reflects firm-specific information diffusion; falsified if forward Sharpe is not positive after market-neutral construction.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.007890369645676243,
+  "forward_sharpe": -4.991127795507917,
   "slug": "residual-momentum-126d-skip-21-market-neutral-top-500-long-s-c098db",
   "spec": {
     "costs_bps": 20,

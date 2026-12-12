@@ -2,9 +2,9 @@
   "description": "A composite of quality, value and momentum should diversify factor exposures and deliver more stable risk-adjusted returns than single factors; falsified if forward Sharpe is negative after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 16,
-  "forward_return": -0.007217069468633208,
-  "forward_sharpe": -0.5778534022026073,
+  "forward_days": 19,
+  "forward_return": -0.0056770293909463865,
+  "forward_sharpe": -0.3573001631595327,
   "slug": "factor-composite-quality-value-momentum-a82067",
   "spec": {
     "costs_bps": 20,

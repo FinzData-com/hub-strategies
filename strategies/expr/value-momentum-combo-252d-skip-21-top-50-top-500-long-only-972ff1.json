@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) with 12-month momentum skipping the most recent month captures the value premium and momentum anomaly while avoiding short-term reversal; falsified if forward Sharpe is not significantly higher than pure momentum or value alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.04091740194840998,
-  "forward_sharpe": -0.8733541492497064,
+  "forward_days": 32,
+  "forward_return": -0.055225078873878064,
+  "forward_sharpe": -1.1801875145428922,
   "slug": "value-momentum-combo-252d-skip-21-top-50-top-500-long-only-972ff1",
   "spec": {
     "costs_bps": 10,

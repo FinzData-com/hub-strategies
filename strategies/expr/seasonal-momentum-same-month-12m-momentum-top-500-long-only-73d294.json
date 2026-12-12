@@ -2,9 +2,9 @@
   "description": "Seasonal patterns in returns (Heston & Sadka) imply same-month momentum captures recurring institutional flows; falsified if same-month momentum does not outperform standard 12m momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.13678690619041922,
-  "forward_sharpe": 10.090409341962426,
+  "forward_days": 10,
+  "forward_return": 0.0899920477180669,
+  "forward_sharpe": 4.459362415999822,
   "slug": "seasonal-momentum-same-month-12m-momentum-top-500-long-only-73d294",
   "spec": {
     "costs_bps": 20,

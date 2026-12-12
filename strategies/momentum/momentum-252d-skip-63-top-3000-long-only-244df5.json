@@ -2,9 +2,9 @@
   "description": "Longer lookback momentum with a skip avoids short-term reversal and should persist in broader universe; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 35,
-  "forward_return": -0.17936056287291746,
-  "forward_sharpe": -3.103215224245449,
+  "forward_days": 38,
+  "forward_return": -0.16392382725265253,
+  "forward_sharpe": -2.651902885709154,
   "slug": "momentum-252d-skip-63-top-3000-long-only-244df5",
   "spec": {
     "costs_bps": 10,

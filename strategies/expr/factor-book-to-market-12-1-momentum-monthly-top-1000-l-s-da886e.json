@@ -2,9 +2,9 @@
   "description": "Cheap book equity should mean-revert as prices adjust, while 12-1 momentum captures persistent underreaction; falsified if quintile returns are not monotonic or the forward spread is non-positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.019659950592479936,
-  "forward_sharpe": -1.1711094959422252,
+  "forward_days": 45,
+  "forward_return": -0.031432507906904106,
+  "forward_sharpe": -1.806198632015668,
   "slug": "factor-book-to-market-12-1-momentum-monthly-top-1000-l-s-da886e",
   "spec": {
     "costs_bps": 15,

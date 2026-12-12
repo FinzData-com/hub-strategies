@@ -2,9 +2,9 @@
   "description": "Combining value rank with short term momentum should reduce value traps via recent price confirmation, falsified if hybrid signal does not improve forward stability versus pure value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.03280460902885629,
-  "forward_sharpe": -0.3702812212490726,
+  "forward_days": 24,
+  "forward_return": -0.03552619815414293,
+  "forward_sharpe": -0.3988941528120711,
   "slug": "value-momentum-hybrid-top-500-bb944b",
   "spec": {
     "costs_bps": 10,

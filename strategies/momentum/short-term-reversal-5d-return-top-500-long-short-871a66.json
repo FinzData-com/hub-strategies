@@ -2,9 +2,9 @@
   "description": "Liquidity provision earns a premium by accommodating short-term selling pressure; falsified if 5-day reversal forward Sharpe is not positive after 25 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 5,
-  "forward_return": 0.013031889944099984,
-  "forward_sharpe": 2.1424091359781037,
+  "forward_days": 8,
+  "forward_return": -0.017901190285679602,
+  "forward_sharpe": -1.8350858952080182,
   "slug": "short-term-reversal-5d-return-top-500-long-short-871a66",
   "spec": {
     "costs_bps": 25,

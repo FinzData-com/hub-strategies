@@ -2,9 +2,9 @@
   "description": "Value premium should be stronger after controlling for size because small value firms carry higher distress risk, and the strategy is falsified if the deflated Sharpe does not exceed that of raw book-to-market.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": -0.022559293409279313,
-  "forward_sharpe": -1.743299679352641,
+  "forward_days": 23,
+  "forward_return": -0.01915851087264364,
+  "forward_sharpe": -1.3265602568200296,
   "slug": "size-adjusted-value-book-to-market-over-log-market-cap-f587c9",
   "spec": {
     "costs_bps": 20,

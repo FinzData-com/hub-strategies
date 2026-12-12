@@ -1,0 +1,24 @@
+{
+  "description": "Scaling momentum by trailing volatility equalizes risk contribution across regimes; if risk-adjusted forward returns don't improve, volatility scaling merely reduces exposure without improving signal.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "volatility-adjusted-momentum-12-month-rolling-vol-top-1000-5b9743",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "(ret(252) - ret(21)) / vol(252)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Volatility-adjusted momentum \u00b7 12-month / rolling vol \u00b7 top 1000",
+  "universe": "top1000"
+}

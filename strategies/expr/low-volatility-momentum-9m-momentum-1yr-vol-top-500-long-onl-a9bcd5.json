@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum scaled by trailing volatility) exploits the low-vol anomaly within trend followers; falsified if vol-scaling reduces Sharpe versus raw momentum net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.021660135005022285,
-  "forward_sharpe": 6.312092740854814,
+  "forward_days": 10,
+  "forward_return": 0.06843620049859211,
+  "forward_sharpe": 7.841127992294426,
   "slug": "low-volatility-momentum-9m-momentum-1yr-vol-top-500-long-onl-a9bcd5",
   "spec": {
     "costs_bps": 20,

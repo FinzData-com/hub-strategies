@@ -2,9 +2,9 @@
   "description": "Cross-country momentum reflects slow diffusion of global macro information and capital flow persistence. Falsified if strategy fails to generate positive returns during periods of synchronized global growth.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 2,
-  "forward_return": -0.010818529852544057,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": -0.0034626648490658773,
+  "forward_sharpe": -2.142113697662978,
   "slug": "global-equity-index-momentum-12m-skip-1m-15-indices-long-sho-2ea663",
   "spec": {
     "costs_bps": 10,

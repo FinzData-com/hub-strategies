@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and momentum (12m return skipping 1m) captures complementary risk premia; if the composite rank signal fails to outperform either standalone factor after transaction costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.047272582815657826,
-  "forward_sharpe": -1.0413448862832948,
+  "forward_days": 34,
+  "forward_return": -0.062007835893157726,
+  "forward_sharpe": -1.3539009490886433,
   "slug": "value-momentum-blend-top-500-monthly-4d4fcc",
   "spec": {
     "costs_bps": 15,

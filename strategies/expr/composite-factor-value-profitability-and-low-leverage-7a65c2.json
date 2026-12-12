@@ -2,9 +2,9 @@
   "description": "Combining value, profitability and low leverage should capture multiple risk premia and reduce idiosyncratic noise, and the hypothesis fails if the composite does not outperform its individual components in out-of-sample Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": 0.007199292828957704,
-  "forward_sharpe": 0.6182155789182323,
+  "forward_days": 18,
+  "forward_return": -0.006971467106522078,
+  "forward_sharpe": -0.29855532736727025,
   "slug": "composite-factor-value-profitability-and-low-leverage-7a65c2",
   "spec": {
     "costs_bps": 25,

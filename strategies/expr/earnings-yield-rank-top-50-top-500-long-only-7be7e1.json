@@ -2,9 +2,9 @@
   "description": "Cheapness on earnings is rewarded because fundamental information diffuses slowly while glamour stocks attract crowded demand that fades; falsified if top earnings-yield ranks show no monotonic spread versus low ranks net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.010716286053634061,
-  "forward_sharpe": -0.3483868456951113,
+  "forward_days": 34,
+  "forward_return": -0.011168135757498643,
+  "forward_sharpe": -0.34686772081484935,
   "slug": "earnings-yield-rank-top-50-top-500-long-only-7be7e1",
   "spec": {
     "costs_bps": 10,

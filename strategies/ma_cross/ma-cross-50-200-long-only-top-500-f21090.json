@@ -2,9 +2,9 @@
   "description": "Long term moving average cross captures trend persistence from institutional momentum and slow mean reversion, so 50/200 cross should generate positive risk-adjusted returns; falsified if forward Sharpe is zero.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 26,
-  "forward_return": -0.052215456226833545,
-  "forward_sharpe": -0.1309862360831059,
+  "forward_days": 29,
+  "forward_return": -0.10570808911130869,
+  "forward_sharpe": -0.6696693510763522,
   "slug": "ma-cross-50-200-long-only-top-500-f21090",
   "spec": {
     "costs_bps": 5,

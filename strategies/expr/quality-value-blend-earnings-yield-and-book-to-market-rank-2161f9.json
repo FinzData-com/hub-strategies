@@ -2,9 +2,9 @@
   "description": "High earnings yield and high book-to-market should earn premium due to distress risk and mispricing, but if fundamentals add no incremental return after controlling for momentum the strategy will be falsified by zero forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": -0.043624743355837325,
-  "forward_sharpe": -1.206203158429676,
+  "forward_days": 23,
+  "forward_return": -0.057797218263134664,
+  "forward_sharpe": -1.5507603413656377,
   "slug": "quality-value-blend-earnings-yield-and-book-to-market-rank-2161f9",
   "spec": {
     "costs_bps": 10,

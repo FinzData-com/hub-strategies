@@ -2,9 +2,9 @@
   "description": "3-month momentum skipping 1-month captures post-earnings drift with mean-reversion hedge; falsified if forward Sharpe < 0.25 indicating drift is arbitraged.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 42,
-  "forward_return": -0.11538586149656282,
-  "forward_sharpe": -2.362914188052559,
+  "forward_days": 45,
+  "forward_return": -0.12299484094993607,
+  "forward_sharpe": -2.442903657820733,
   "slug": "momentum-63d-skip-21-top-1000-long-short-e4f937",
   "spec": {
     "costs_bps": 15,

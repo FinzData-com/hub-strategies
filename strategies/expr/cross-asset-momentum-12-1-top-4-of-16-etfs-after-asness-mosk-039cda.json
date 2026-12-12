@@ -2,9 +2,9 @@
   "description": "'Value and Momentum Everywhere' found 12-1 momentum across asset classes, not just stocks. Approximation: rank 16 asset ETFs on 12-month return excluding the last month and hold the top 4. Falsified if it does not beat an equal-weight mix of the same ETFs.",
   "dsr": 0.3556,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.10775144604885356,
-  "forward_sharpe": -2.1705497984123814,
+  "forward_days": 40,
+  "forward_return": -0.09752611210519746,
+  "forward_sharpe": -1.8786227110239413,
   "slug": "cross-asset-momentum-12-1-top-4-of-16-etfs-after-asness-mosk-039cda",
   "spec": {
     "costs_bps": 10,

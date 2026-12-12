@@ -2,9 +2,9 @@
   "description": "Combining value (earnings yield) and momentum (12m return) exploits distinct risk premia; if the long-short portfolio Sharpe does not exceed either standalone factor after costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.005130459548261412,
+  "forward_sharpe": -19.73276936622247,
   "slug": "value-momentum-combo-12m-momentum-earnings-yield-top-500-lon-0c11be",
   "spec": {
     "costs_bps": 20,

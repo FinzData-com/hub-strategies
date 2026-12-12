@@ -2,9 +2,9 @@
   "description": "One-month losers rebound due to liquidity provision and overreaction correction; if buying prior month losers and selling winners (skip 0) yields no premium after 10bps costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 31,
-  "forward_return": 0.054833424898906635,
-  "forward_sharpe": 1.338119089535452,
+  "forward_days": 34,
+  "forward_return": 0.07422552848184272,
+  "forward_sharpe": 1.6365121970274519,
   "slug": "short-term-reversal-top-500-long-short-434b66",
   "spec": {
     "costs_bps": 10,

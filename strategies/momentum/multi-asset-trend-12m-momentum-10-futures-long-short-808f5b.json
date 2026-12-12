@@ -2,8 +2,8 @@
   "description": "A diversified portfolio of 10 liquid futures across equity, bond, commodity, and currency sectors using 12-month time-series momentum captures global trend-following premium with lower volatility than single-market strategies; falsified if forward Sharpe is not positive or if it underperforms the 26-market version (-3.84 forward Sharpe).",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": 0.004157427664409852,
   "forward_sharpe": 0.0,
   "slug": "multi-asset-trend-12m-momentum-10-futures-long-short-808f5b",
   "spec": {

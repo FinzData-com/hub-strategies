@@ -2,9 +2,9 @@
   "description": "Extremely oversold stocks (low RSI) in the top 1000 tend to bounce back; falsified if the strategy exhibits a negative deflated Sharpe ratio.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.002304898888490836,
-  "forward_sharpe": 0.1669035101781771,
+  "forward_days": 45,
+  "forward_return": 0.0018041829349180194,
+  "forward_sharpe": 0.14363981877846607,
   "slug": "rsi-mean-reversion-top-1000-ed29b5",
   "spec": {
     "costs_bps": 5,

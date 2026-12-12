@@ -2,9 +2,9 @@
   "description": "One-month losers rebound and winners reverse due to liquidity provision; if the strategy shows no positive expectancy after 20bps round-trip costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.06261897352371792,
-  "forward_sharpe": -0.6751826816939575,
+  "forward_days": 34,
+  "forward_return": -0.053150600778405166,
+  "forward_sharpe": -0.5013957137856444,
   "slug": "short-term-reversal-top500-long-short-1c4898",
   "spec": {
     "costs_bps": 20,

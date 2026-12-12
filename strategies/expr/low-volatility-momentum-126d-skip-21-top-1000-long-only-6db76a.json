@@ -2,9 +2,9 @@
   "description": "Low-volatility stocks with positive momentum provide superior risk-adjusted returns as they capture upside participation while limiting drawdowns during market stress; falsified if forward Sharpe \u2264 0.3 after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.0018419222714831651,
+  "forward_sharpe": -4.0224027009624805,
   "slug": "low-volatility-momentum-126d-skip-21-top-1000-long-only-6db76a",
   "spec": {
     "costs_bps": 20,

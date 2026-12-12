@@ -2,9 +2,9 @@
   "description": "Stocks with extreme earnings yields relative to their sector tend to mean revert over a quarter; falsified if high earnings yield stocks continue to underperform.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.009890590032676005,
-  "forward_sharpe": -0.3188952079950341,
+  "forward_days": 33,
+  "forward_return": -0.00985705592207442,
+  "forward_sharpe": -0.29922065643965884,
   "slug": "earnings-yield-mean-reversion-5c6aad",
   "spec": {
     "costs_bps": 5,

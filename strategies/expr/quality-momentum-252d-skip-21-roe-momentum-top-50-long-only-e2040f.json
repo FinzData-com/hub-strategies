@@ -2,9 +2,9 @@
   "description": "High-ROE firms with strong momentum benefit from persistent competitive advantages and slower mean-reversion of profitability; falsified if forward Sharpe falls below the momentum 252d skip 21 top 50 top 1000 benchmark (currently 1.54) after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.012030756007002541,
+  "forward_sharpe": 31.836928033038706,
   "slug": "quality-momentum-252d-skip-21-roe-momentum-top-50-long-only-e2040f",
   "spec": {
     "costs_bps": 20,

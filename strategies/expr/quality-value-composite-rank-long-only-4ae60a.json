@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield and low leverage should earn higher risk adjusted returns due to distress risk premium and quality, falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.04665848693678465,
-  "forward_sharpe": -0.8074491579143853,
+  "forward_days": 38,
+  "forward_return": -0.058231537061982586,
+  "forward_sharpe": -0.9972750137295998,
   "slug": "quality-value-composite-rank-long-only-4ae60a",
   "spec": {
     "costs_bps": 10,

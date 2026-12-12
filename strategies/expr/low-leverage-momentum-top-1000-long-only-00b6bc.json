@@ -2,9 +2,9 @@
   "description": "Low leverage firms with momentum have more flexible balance sheets to sustain growth; falsified if forward Sharpe <= high leverage momentum portfolio.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.03790305209165212,
-  "forward_sharpe": -1.8288412281436373,
+  "forward_days": 44,
+  "forward_return": -0.02459865281669671,
+  "forward_sharpe": -1.047324907801566,
   "slug": "low-leverage-momentum-top-1000-long-only-00b6bc",
   "spec": {
     "costs_bps": 10,

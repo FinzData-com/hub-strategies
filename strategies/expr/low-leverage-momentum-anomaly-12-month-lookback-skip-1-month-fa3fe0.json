@@ -1,0 +1,24 @@
+{
+  "description": "Low-leverage firms face less financial distress risk, allowing momentum profits to compound without crash risk; if drawdowns and forward Sharpe are indistinguishable from high-leverage momentum, the leverage filter is irrelevant.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-leverage-momentum-anomaly-12-month-lookback-skip-1-month-fa3fe0",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(leverage) < 0.3, ret(252) - ret(21), -999)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Low-leverage momentum anomaly \u00b7 12-month lookback \u00b7 skip 1 month",
+  "universe": "top1000"
+}

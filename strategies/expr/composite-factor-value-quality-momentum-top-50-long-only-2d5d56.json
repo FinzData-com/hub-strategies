@@ -2,9 +2,9 @@
   "description": "A diversified factor combination exploits independent risk premia (value, quality, momentum) with low correlation, improving risk-adjusted returns; falsified if forward Sharpe does not exceed the best single-factor strategy by at least 0.15 after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.0030131619318851666,
+  "forward_sharpe": 8.994818512692957,
   "slug": "composite-factor-value-quality-momentum-top-50-long-only-2d5d56",
   "spec": {
     "costs_bps": 20,

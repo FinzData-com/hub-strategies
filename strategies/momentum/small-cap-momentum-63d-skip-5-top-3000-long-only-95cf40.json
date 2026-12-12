@@ -2,9 +2,9 @@
   "description": "Micro-cap stocks exhibit stronger short-term momentum due to limited analyst coverage and slower information diffusion, creating exploitable trends; falsified if forward Sharpe \u2264 0.1 after 50 bps costs reflecting higher liquidity impact.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.012283930807119203,
+  "forward_sharpe": -17.953092284246594,
   "slug": "small-cap-momentum-63d-skip-5-top-3000-long-only-95cf40",
   "spec": {
     "costs_bps": 50,

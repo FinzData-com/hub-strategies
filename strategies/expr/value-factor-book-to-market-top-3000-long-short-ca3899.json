@@ -2,9 +2,9 @@
   "description": "High book-to-market stocks earn a risk premium for distress exposure; a broad long-short portfolio should produce positive forward Sharpe; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": -0.003777110309702958,
-  "forward_sharpe": -1.5430831095651851,
+  "forward_days": 16,
+  "forward_return": -0.010214270646026424,
+  "forward_sharpe": -3.0475977549295243,
   "slug": "value-factor-book-to-market-top-3000-long-short-ca3899",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Sector-neutral momentum isolates stock-specific momentum from industry trends; falsified if forward Sharpe is not higher than the long-only sector-agnostic momentum strategy.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.007028660875520343,
+  "forward_sharpe": -4.342030343506024,
   "slug": "sector-neutral-momentum-126d-skip-21-top-1000-long-short-e7bcd6",
   "spec": {
     "costs_bps": 20,

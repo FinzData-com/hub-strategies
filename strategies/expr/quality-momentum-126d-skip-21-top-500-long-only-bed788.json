@@ -2,9 +2,9 @@
   "description": "High-quality firms with strong profitability and low leverage exhibit more persistent price trends because their earnings streams are more predictable, attracting sustained institutional flow; falsified if forward Sharpe \u2264 0 after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.006998372355077054,
+  "forward_sharpe": 9.995755365923333,
   "slug": "quality-momentum-126d-skip-21-top-500-long-only-bed788",
   "spec": {
     "costs_bps": 20,

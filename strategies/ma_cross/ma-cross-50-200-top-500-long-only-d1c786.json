@@ -2,9 +2,9 @@
   "description": "Golden cross (50-day SMA above 200-day SMA) signals sustained uptrends in large-cap stocks due to institutional trend following; falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 29,
-  "forward_return": -0.013200400357205044,
-  "forward_sharpe": -1.222911178781103,
+  "forward_days": 32,
+  "forward_return": -0.03841451354801595,
+  "forward_sharpe": -2.6241551241345125,
   "slug": "ma-cross-50-200-top-500-long-only-d1c786",
   "spec": {
     "costs_bps": 5,

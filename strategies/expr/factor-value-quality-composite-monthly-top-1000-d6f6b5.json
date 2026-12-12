@@ -2,9 +2,9 @@
   "description": "Cheap, profitable firms can be underpriced because markets underreact to durable cash generation, while ROE filters distressed value traps; reject if composite ranks do not predict subsequent returns or if the portfolio fails to beat an equal-weight universe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.01622364173363544,
-  "forward_sharpe": 1.590850428580996,
+  "forward_days": 45,
+  "forward_return": 0.02105717621893155,
+  "forward_sharpe": 1.951006536334643,
   "slug": "factor-value-quality-composite-monthly-top-1000-d6f6b5",
   "spec": {
     "costs_bps": 15,

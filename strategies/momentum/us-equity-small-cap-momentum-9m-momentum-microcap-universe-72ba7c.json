@@ -1,0 +1,25 @@
+{
+  "description": "Momentum is stronger in less-analyzed small caps due to slower information diffusion; if 9-month momentum in top3000 (ex-top1000) fails to exceed top500 momentum after 30 bps costs, the size-dependent hypothesis is falsified.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-equity-small-cap-momentum-9m-momentum-microcap-universe-72ba7c",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2025-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 189,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top3000"
+  },
+  "title": "US Equity Small-Cap Momentum \u00b7 9M Momentum \u00b7 Microcap Universe",
+  "universe": "top3000"
+}

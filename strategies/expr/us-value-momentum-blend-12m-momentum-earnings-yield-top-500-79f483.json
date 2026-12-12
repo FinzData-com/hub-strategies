@@ -2,9 +2,9 @@
   "description": "Combining 12-month momentum with high earnings yield captures both trend persistence and valuation mean-reversion; falsified if forward Sharpe is not higher than either standalone momentum or value strategy over the same universe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 5,
-  "forward_return": 0.021107252859356773,
-  "forward_sharpe": 6.852785685214463,
+  "forward_days": 8,
+  "forward_return": 0.008595727149667498,
+  "forward_sharpe": 1.5849546522105513,
   "slug": "us-value-momentum-blend-12m-momentum-earnings-yield-top-500-79f483",
   "spec": {
     "costs_bps": 20,

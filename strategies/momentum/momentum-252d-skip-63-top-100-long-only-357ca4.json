@@ -2,9 +2,9 @@
   "description": "Longer lookback momentum with a skip reduces reversal noise and should improve persistence, falsified if forward Sharpe is below zero after costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 20,
-  "forward_return": -0.09125850172968386,
-  "forward_sharpe": -0.3730279186027181,
+  "forward_days": 23,
+  "forward_return": -0.11910596056380973,
+  "forward_sharpe": -0.6279321645841819,
   "slug": "momentum-252d-skip-63-top-100-long-only-357ca4",
   "spec": {
     "costs_bps": 10,

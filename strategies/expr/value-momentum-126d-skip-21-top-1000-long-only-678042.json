@@ -2,8 +2,8 @@
   "description": "Value stocks with high earnings yield that also show strong intermediate momentum benefit from both mean reversion in valuation and continuation in price trends, so the combination should produce higher forward Sharpe than either factor alone; falsified if forward Sharpe does not exceed the 1.389 of the best long-only momentum strategy.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.0007092812040481178,
   "forward_sharpe": 0.0,
   "slug": "value-momentum-126d-skip-21-top-1000-long-only-678042",
   "spec": {

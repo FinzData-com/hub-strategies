@@ -1,0 +1,24 @@
+{
+  "description": "Low-leverage firms have less distress risk during momentum crashes; if filtering momentum winners by bottom-quintile leverage fails to reduce drawdowns versus unfiltered momentum, the leverage screen is falsified.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-equity-low-leverage-momentum-delevered-12m-winners-top-50-d16a73",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2025-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(leverage) <= 0.2, rank(ret(252) - ret(21)), -1)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top500"
+  },
+  "title": "US Equity Low-Leverage Momentum \u00b7 Delevered 12M Winners \u00b7 Top 500",
+  "universe": "top500"
+}

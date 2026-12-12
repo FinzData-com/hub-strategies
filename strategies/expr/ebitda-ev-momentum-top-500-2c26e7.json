@@ -2,9 +2,9 @@
   "description": "Cash-flow based value (EBITDA/EV) combined with momentum filters out 'value traps'; falsified if the strategy underperforms pure value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.01762027554704204,
-  "forward_sharpe": -0.2581185248499536,
+  "forward_days": 34,
+  "forward_return": -0.023685257496500522,
+  "forward_sharpe": -0.3870820387933392,
   "slug": "ebitda-ev-momentum-top-500-2c26e7",
   "spec": {
     "costs_bps": 5,

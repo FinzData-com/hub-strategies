@@ -2,9 +2,9 @@
   "description": "Momentum is stronger in less efficient small caps; if top 3000 momentum underperforms top 500 momentum after higher costs, the size-dependent anomaly is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 42,
-  "forward_return": -0.2182988921338791,
-  "forward_sharpe": -3.241868279466401,
+  "forward_days": 45,
+  "forward_return": -0.21103837137208814,
+  "forward_sharpe": -2.992268282847753,
   "slug": "small-cap-momentum-top-3000-monthly-76d76b",
   "spec": {
     "costs_bps": 20,

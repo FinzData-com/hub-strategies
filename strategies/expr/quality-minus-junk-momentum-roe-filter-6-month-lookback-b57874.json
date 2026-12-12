@@ -1,0 +1,24 @@
+{
+  "description": "High-ROE firms exhibit more persistent earnings trends, so momentum signals within quality stocks should decay slower; if forward Sharpe matches or underperforms unfiltered momentum, the quality screen adds no predictive power.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-minus-junk-momentum-roe-filter-6-month-lookback-b57874",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(roe) > 0.7, ret(126) - ret(21), -999)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "Quality-minus-junk momentum \u00b7 ROE filter \u00b7 6-month lookback",
+  "universe": "top500"
+}

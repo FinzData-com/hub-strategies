@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV (cheap quality) with 63-day momentum captures value-momentum synergy; if the combo does not beat either factor alone, the interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": -0.0640190887611799,
-  "forward_sharpe": -0.815923708263576,
+  "forward_days": 35,
+  "forward_return": -0.06919188571695922,
+  "forward_sharpe": -0.8617623803092562,
   "slug": "ebitda-ev-momentum-63d-top-30-top-500-long-only-c4315c",
   "spec": {
     "costs_bps": 10,

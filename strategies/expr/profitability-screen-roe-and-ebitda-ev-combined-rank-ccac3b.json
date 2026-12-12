@@ -2,9 +2,9 @@
   "description": "Firms with high return on equity and high EBITDA over enterprise value should outperform because of persistent competitive advantage, falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": 0.014536440278190454,
-  "forward_sharpe": 0.9495879474846172,
+  "forward_days": 23,
+  "forward_return": 0.0026937224242886693,
+  "forward_sharpe": 0.24389850950896114,
   "slug": "profitability-screen-roe-and-ebitda-ev-combined-rank-ccac3b",
   "spec": {
     "costs_bps": 10,

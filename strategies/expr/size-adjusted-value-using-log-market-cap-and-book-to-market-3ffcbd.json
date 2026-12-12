@@ -2,9 +2,9 @@
   "description": "Value effect is stronger after controlling for size, so ranking on book_to_market minus log_mcap should isolate mispricing; falsified if forward Sharpe is indistinguishable from zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 23,
-  "forward_return": 0.001560948631965875,
-  "forward_sharpe": 0.4036614180862622,
+  "forward_days": 26,
+  "forward_return": -0.0045746414977893,
+  "forward_sharpe": -0.8892393644616134,
   "slug": "size-adjusted-value-using-log-market-cap-and-book-to-market-3ffcbd",
   "spec": {
     "costs_bps": 20,

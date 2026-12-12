@@ -2,9 +2,9 @@
   "description": "Recent improvements in sales yield reflect demand acceleration that is underpriced, and the effect is falsified by a non-positive forward Sharpe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": 0.014327418495046595,
-  "forward_sharpe": 0.7960311055907341,
+  "forward_days": 18,
+  "forward_return": 0.0044923077543197465,
+  "forward_sharpe": 0.35271825389000283,
   "slug": "sales-yield-momentum-6m-change-in-sales-yield-ff6b81",
   "spec": {
     "costs_bps": 20,

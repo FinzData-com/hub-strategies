@@ -2,9 +2,9 @@
   "description": "Holds DAX futures while the 50-day average is above the 200-day average, cash otherwise. Backtested on FinzData futures: each market is its front-month contract rolled on the FinzData roll calendar, as an excess-return index (no interest on collateral), 5 bps costs per trade, re-run free on full history.",
   "dsr": 0.3655,
   "family": "ma_cross",
-  "forward_days": 21,
-  "forward_return": -0.020117743072888272,
-  "forward_sharpe": -1.1954934862000872,
+  "forward_days": 23,
+  "forward_return": -0.012032811175291425,
+  "forward_sharpe": -0.6291765696671121,
   "slug": "fdax-50-200-moving-average-trend-b40c18",
   "spec": {
     "costs_bps": 5,

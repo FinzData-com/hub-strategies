@@ -2,9 +2,9 @@
   "description": "Value premium is stronger among smaller large caps after controlling for size, falsified if forward Sharpe does not exceed plain book-to-market.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 23,
-  "forward_return": -0.08239694364008932,
-  "forward_sharpe": -1.217578751934573,
+  "forward_days": 25,
+  "forward_return": -0.1202303302999087,
+  "forward_sharpe": -1.8548419619369423,
   "slug": "book-to-market-value-with-size-tilt-f71d74",
   "spec": {
     "costs_bps": 10,

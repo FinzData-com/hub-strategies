@@ -2,9 +2,9 @@
   "description": "Overbought RSI levels revert as short-term sentiment corrects, providing contrarian alpha, falsified if the portfolio exhibits positive autocorrelation in monthly returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": 0.0010470000000000201,
-  "forward_sharpe": 0.13851930470444432,
+  "forward_days": 31,
+  "forward_return": -0.009448000000000012,
+  "forward_sharpe": -0.3784506248293371,
   "slug": "expr-rsi-mean-reversion-top-1000-8de7be",
   "spec": {
     "costs_bps": 12,

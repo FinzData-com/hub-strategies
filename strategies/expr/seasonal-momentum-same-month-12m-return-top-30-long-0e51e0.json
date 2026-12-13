@@ -1,0 +1,24 @@
+{
+  "description": "Returns in the same calendar month exhibit persistence due to institutional window-dressing and tax-loss selling cycles; falsified if forward Sharpe not positive.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "seasonal-momentum-same-month-12m-return-top-30-long-0e51e0",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "ret(252)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Seasonal Momentum \u00b7 same-month 12m return \u00b7 top 30 long",
+  "universe": "top500"
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Blending multiple momentum horizons captures both short-term continuation and long-term trends while diversifying timing risk; falsified if forward Sharpe \u2264 0.25 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "multi-factor-momentum-63-126-252d-top-500-61b7a0",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(63)) + rank(ret(126) - ret(21)) + rank(ret(252) - ret(63))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 40,
+    "universe": "top500"
+  },
+  "title": "Multi-factor momentum \u00b7 63/126/252d \u00b7 top 500",
+  "universe": "top500"
+}

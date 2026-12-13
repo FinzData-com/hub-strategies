@@ -2,9 +2,9 @@
   "description": "Extreme RSI levels predict short term mean reversion due to overbought oversold conditions, falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": 0.0003736598843937511,
-  "forward_sharpe": 0.1458936343310244,
+  "forward_days": 36,
+  "forward_return": -0.008505952090575253,
+  "forward_sharpe": -0.0931734339668887,
   "slug": "rsi-mean-reversion-long-short-ee2a25",
   "spec": {
     "costs_bps": 10,

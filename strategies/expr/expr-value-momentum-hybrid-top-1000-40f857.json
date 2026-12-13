@@ -2,9 +2,9 @@
   "description": "Combining value via earnings yield with short-term reversal-adjusted momentum should capture mispricing correction where cheap stocks with recent relative strength outperform, falsified if forward Sharpe is not statistically distinguishable from zero after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.075079,
-  "forward_sharpe": -0.9212692264250714,
+  "forward_days": 31,
+  "forward_return": -0.128625,
+  "forward_sharpe": -1.7308496191547431,
   "slug": "expr-value-momentum-hybrid-top-1000-40f857",
   "spec": {
     "costs_bps": 10,

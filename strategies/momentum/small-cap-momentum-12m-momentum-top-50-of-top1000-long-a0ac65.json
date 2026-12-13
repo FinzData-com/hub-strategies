@@ -1,0 +1,25 @@
+{
+  "description": "Momentum effect is stronger in less-analyzed small caps due to slower information diffusion; falsified if forward Sharpe not > large-cap momentum benchmark.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-momentum-12m-momentum-top-50-of-top1000-long-a0ac65",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 252,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2011-01-01",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Small-Cap Momentum \u00b7 12m momentum \u00b7 top 50 of top1000 long",
+  "universe": "top1000"
+}

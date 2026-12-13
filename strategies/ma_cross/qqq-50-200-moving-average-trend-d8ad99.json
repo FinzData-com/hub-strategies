@@ -2,9 +2,9 @@
   "description": "Time-series trend following: holding QQQ only while its 50-day average is above its 200-day average should cut drawdowns in bear markets at a small cost in bull markets. Falsified if drawdowns are not smaller than buy-and-hold or the Sharpe ratio is lower.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 40,
-  "forward_return": -0.10324496028560715,
-  "forward_sharpe": -1.6518960476738778,
+  "forward_days": 42,
+  "forward_return": -0.12124286475299606,
+  "forward_sharpe": -1.8895075080028754,
   "slug": "qqq-50-200-moving-average-trend-d8ad99",
   "spec": {
     "costs_bps": 10,

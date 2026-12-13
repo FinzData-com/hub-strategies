@@ -1,0 +1,27 @@
+{
+  "description": "Faster EMA crossover reduces lag vs SMA while filtering noise; falsified if forward Sharpe not > 0.5 on /ES continuous contract.",
+  "dsr": 0.0,
+  "family": "ma_cross",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "dual-ma-crossover-20-100-ema-s-p-500-futures-long-99a40e",
+  "spec": {
+    "costs_bps": 5,
+    "end": "2024-12-31",
+    "rebalance": "D",
+    "side": "long",
+    "signal": {
+      "fast": 20,
+      "slow": 100,
+      "type": "ma_cross"
+    },
+    "start": "2015-01-01",
+    "top_n": 1,
+    "universe": [
+      "/ES"
+    ]
+  },
+  "title": "Dual MA Crossover \u00b7 20/100 EMA \u00b7 S&P 500 futures long",
+  "universe": "custom"
+}

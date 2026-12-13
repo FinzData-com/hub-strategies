@@ -2,9 +2,9 @@
   "description": "Each asset's own past 12-month return predicts its next month (time-series momentum, documented across 58 futures markets by AQR researchers). Approximation: long-only on 16 ETFs, holding every asset whose 12-month return is positive, cash otherwise. Falsified if it fails to beat buy-and-hold on risk-adjusted terms.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.069634877002971,
-  "forward_sharpe": -1.7536175603736743,
+  "forward_days": 42,
+  "forward_return": -0.09478774885397556,
+  "forward_sharpe": -2.2964426529675173,
   "slug": "time-series-momentum-12-month-16-asset-etfs-after-moskowitz-1018a6",
   "spec": {
     "costs_bps": 10,

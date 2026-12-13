@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) with 12-month momentum skipping the most recent month selects firms with sustainable competitive advantages and delayed market recognition; falsified if forward Sharpe is not positive or underperforms pure momentum by >0.2 Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.05437976961201052,
-  "forward_sharpe": -1.1078926423943678,
+  "forward_days": 37,
+  "forward_return": -0.09573407685280433,
+  "forward_sharpe": -1.9905157080026417,
   "slug": "value-momentum-combo-12m-skip-1m-top-50-top500-long-only-0ee458",
   "spec": {
     "costs_bps": 10,

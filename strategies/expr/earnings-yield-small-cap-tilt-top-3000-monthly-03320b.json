@@ -2,9 +2,9 @@
   "description": "High earnings yield combined with smaller market capitalization captures the value and size premiums because cheap small firms carry higher risk and slower information diffusion; falsified if the long-short spread is indistinguishable from zero after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": 0.02113612825006017,
-  "forward_sharpe": 3.0974974339938055,
+  "forward_days": 47,
+  "forward_return": 0.015871239452797115,
+  "forward_sharpe": 2.1671186630646053,
   "slug": "earnings-yield-small-cap-tilt-top-3000-monthly-03320b",
   "spec": {
     "costs_bps": 10,

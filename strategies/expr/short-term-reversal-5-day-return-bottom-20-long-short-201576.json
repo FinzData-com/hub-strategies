@@ -1,0 +1,24 @@
+{
+  "description": "Short-term liquidity provision earns premium by buying recent losers and selling winners; falsified if forward Sharpe <= 0 after 20 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5-day-return-bottom-20-long-short-201576",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long_short",
+    "signal": {
+      "expr": "-ret(5)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top1000"
+  },
+  "title": "Short-Term Reversal \u00b7 5-day return \u00b7 bottom 20 long_short",
+  "universe": "top1000"
+}

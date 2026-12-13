@@ -2,9 +2,9 @@
   "description": "Short-horizon reversal: last month's worst sectors tend to recover as liquidity-driven selling fades. Holds the 3 sector ETFs with the weakest 21-day return. Falsified if it does not beat equal-weight sectors.",
   "dsr": 0.071,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": 0.015052299446749684,
-  "forward_sharpe": 0.4932830096764439,
+  "forward_days": 42,
+  "forward_return": -0.026137935370300514,
+  "forward_sharpe": -0.46534446116060013,
   "slug": "short-term-reversal-sectors-bottom-3-of-9-last-month-after-l-a21255",
   "spec": {
     "costs_bps": 10,

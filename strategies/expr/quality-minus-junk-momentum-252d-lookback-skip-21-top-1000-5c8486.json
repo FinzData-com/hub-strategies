@@ -1,0 +1,24 @@
+{
+  "description": "High-ROE, low-leverage firms sustain momentum longer due to durable competitive advantages; falsified if forward Sharpe \u2264 0.2 after 15 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-minus-junk-momentum-252d-lookback-skip-21-top-1000-5c8486",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(roe) - rank(leverage) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Quality-minus-junk momentum \u00b7 252d lookback \u00b7 skip 21 \u00b7 top 1000",
+  "universe": "top1000"
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Industry-level momentum captures sector rotation and slow information diffusion across peers; falsified if forward Sharpe <= 0.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "industry-momentum-6m-industry-return-top-3-industries-long-4d1092",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "demean(ret(126))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 3,
+    "universe": "top500"
+  },
+  "title": "Industry Momentum \u00b7 6m industry return \u00b7 top 3 industries long",
+  "universe": "top500"
+}

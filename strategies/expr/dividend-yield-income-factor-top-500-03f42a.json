@@ -2,9 +2,9 @@
   "description": "Dividend yield reflects payout policy and value tilt, with higher yields compensating for risk, falsified if forward returns are indistinguishable from market after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.025904079968115612,
-  "forward_sharpe": -1.1258356912805343,
+  "forward_days": 26,
+  "forward_return": -0.058670309849163216,
+  "forward_sharpe": -2.486220274511404,
   "slug": "dividend-yield-income-factor-top-500-03f42a",
   "spec": {
     "costs_bps": 10,

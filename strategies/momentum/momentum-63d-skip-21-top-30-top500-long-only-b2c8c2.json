@@ -2,9 +2,9 @@
   "description": "Short term momentum with a skip should exploit underreaction to news while avoiding short term reversal; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 19,
-  "forward_return": 0.04015649812328559,
-  "forward_sharpe": 1.4327917877012553,
+  "forward_days": 21,
+  "forward_return": 0.009970044752418028,
+  "forward_sharpe": 0.48953467659184036,
   "slug": "momentum-63d-skip-21-top-30-top500-long-only-b2c8c2",
   "spec": {
     "costs_bps": 20,

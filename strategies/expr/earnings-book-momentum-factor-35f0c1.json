@@ -2,9 +2,9 @@
   "description": "Companies with both high earnings yield and high book-to-market ratios are likely undervalued and will generate superior risk\u2011adjusted returns; if these firms do not outperform the market, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": -0.018264746469017656,
-  "forward_sharpe": -0.4089811545793086,
+  "forward_days": 36,
+  "forward_return": -0.04376248499845592,
+  "forward_sharpe": -1.1148124478722812,
   "slug": "earnings-book-momentum-factor-35f0c1",
   "spec": {
     "costs_bps": 5,

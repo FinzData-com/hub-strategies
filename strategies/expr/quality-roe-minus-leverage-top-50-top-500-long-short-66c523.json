@@ -2,9 +2,9 @@
   "description": "Markets underreact to the persistence of profitability and overpay for leveraged growth, so high-ROE low-leverage firms should be rewarded; falsified if the quality-minus-junk spread is absent or negative over the sample window.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": -0.0019409172992506107,
-  "forward_sharpe": -0.13987457333430514,
+  "forward_days": 36,
+  "forward_return": 0.007408189838165491,
+  "forward_sharpe": 0.6756684350347482,
   "slug": "quality-roe-minus-leverage-top-50-top-500-long-short-66c523",
   "spec": {
     "costs_bps": 10,

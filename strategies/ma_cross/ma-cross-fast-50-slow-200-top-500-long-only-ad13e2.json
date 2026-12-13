@@ -2,9 +2,9 @@
   "description": "Trend following via 50/200 day moving average cross captures persistent price trends from institutional flows, falsified if the strategy has a forward Sharpe below zero over the entire out-of-sample period.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 27,
-  "forward_return": -0.10779017534581836,
-  "forward_sharpe": -1.0597101204149761,
+  "forward_days": 29,
+  "forward_return": -0.149089552529442,
+  "forward_sharpe": -1.5719910546526925,
   "slug": "ma-cross-fast-50-slow-200-top-500-long-only-ad13e2",
   "spec": {
     "costs_bps": 10,

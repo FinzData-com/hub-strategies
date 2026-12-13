@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum capture the 'quality at reasonable price' effect where profitable firms' trends persist due to slow information diffusion; falsified if ROE-momentum combo underperforms momentum alone after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": 0.026253664893039375,
-  "forward_sharpe": 0.740095853287987,
+  "forward_days": 53,
+  "forward_return": 0.013340210663481455,
+  "forward_sharpe": 0.4167957783560094,
   "slug": "quality-momentum-12m-skip-1m-top-30-top-1000-long-only-3aeca0",
   "spec": {
     "costs_bps": 15,

@@ -1,0 +1,24 @@
+{
+  "description": "Low-volatility stocks with positive momentum outperform due to constrained investor leverage and lottery demand; falsified if forward Sharpe \u2264 0.3 after 8 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-vol-anomaly-momentum-63d-lookback-top-500-9882e5",
+  "spec": {
+    "costs_bps": 8,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "expr": "-rank(vol(252)) + rank(ret(63))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Low-vol anomaly momentum \u00b7 63d lookback \u00b7 top 500",
+  "universe": "top500"
+}

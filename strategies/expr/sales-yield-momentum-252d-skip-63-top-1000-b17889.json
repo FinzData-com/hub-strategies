@@ -1,0 +1,24 @@
+{
+  "description": "Revenue-based valuation combined with annual momentum captures sustainable growth overlooked by earnings-focused analysts; falsified if forward Sharpe \u2264 0 after 12 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "sales-yield-momentum-252d-skip-63-top-1000-b17889",
+  "spec": {
+    "costs_bps": 12,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "rank(sales_yield) + rank(ret(252) - ret(63))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Sales yield momentum \u00b7 252d skip 63 \u00b7 top 1000",
+  "universe": "top1000"
+}

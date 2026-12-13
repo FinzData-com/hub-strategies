@@ -2,9 +2,9 @@
   "description": "Momentum after controlling for size avoids microcap bias and should persist due to underreaction; falsified if size-demeaned momentum shows non-positive forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": 0.030183662834597058,
-  "forward_sharpe": 5.412556792279903,
+  "forward_days": 13,
+  "forward_return": -0.020715508715210995,
+  "forward_sharpe": -1.855178345206383,
   "slug": "log-market-cap-demeaned-momentum-63d-skip-21-1c8649",
   "spec": {
     "costs_bps": 20,

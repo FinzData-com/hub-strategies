@@ -1,0 +1,24 @@
+{
+  "description": "Value stocks with momentum benefit from both mean-reversion and trend-following forces; falsified if forward Sharpe \u2264 0.2 after 12 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "book-to-market-momentum-126d-skip-21-top-1000-2c0fc4",
+  "spec": {
+    "costs_bps": 12,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(book_to_market) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Book-to-market momentum \u00b7 126d skip 21 \u00b7 top 1000",
+  "universe": "top1000"
+}

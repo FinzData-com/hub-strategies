@@ -1,0 +1,24 @@
+{
+  "description": "High-dividend stocks with momentum attract yield-seeking capital creating persistent flows; falsified if forward Sharpe \u2264 0.05 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "dividend-yield-momentum-252d-skip-21-top-500-3ffe67",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "rank(dividend_yield) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Dividend yield momentum \u00b7 252d skip 21 \u00b7 top 500",
+  "universe": "top500"
+}

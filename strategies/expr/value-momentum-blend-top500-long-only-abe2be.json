@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and momentum (12m minus 1m return) captures complementary risk premia; if the blended rank portfolio fails to outperform either standalone factor after transaction costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.05437976961201052,
-  "forward_sharpe": -1.1078926423943678,
+  "forward_days": 37,
+  "forward_return": -0.09573407685280433,
+  "forward_sharpe": -1.9905157080026417,
   "slug": "value-momentum-blend-top500-long-only-abe2be",
   "spec": {
     "costs_bps": 10,

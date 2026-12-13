@@ -2,8 +2,8 @@
   "description": "Assets with both positive absolute 12m returns and strong 6m relative strength capture trend persistence across time horizons; if forward returns match single-horizon momentum, the dual filter adds no value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.013474838402050993,
   "forward_sharpe": 0.0,
   "slug": "dual-momentum-12m-absolute-6m-relative-top-1000-bc41cd",
   "spec": {

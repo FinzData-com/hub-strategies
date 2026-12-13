@@ -2,9 +2,9 @@
   "description": "High profitability and low leverage stocks that also exhibit recent price momentum should outperform because quality improves persistence of cash flows while momentum captures underreaction, falsified if the combined rank shows no forward Sharpe advantage versus random selection.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": 0.01641962400311625,
-  "forward_sharpe": 0.984556174012502,
+  "forward_days": 47,
+  "forward_return": -0.01221169813641676,
+  "forward_sharpe": -0.5336561252215055,
   "slug": "expr-quality-momentum-rank-53021f",
   "spec": {
     "costs_bps": 10,

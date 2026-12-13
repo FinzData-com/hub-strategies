@@ -2,9 +2,9 @@
   "description": "Dual momentum (time-series + cross-sectional) captures both absolute trend and relative strength, reducing crash risk; falsified if long-short forward Sharpe is not positive or lower than long-only relative momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": -0.0005701042548045265,
-  "forward_sharpe": 0.02615821718096264,
+  "forward_days": 10,
+  "forward_return": -0.0075890110397477395,
+  "forward_sharpe": -0.8506106649489427,
   "slug": "us-dual-momentum-12m-absolute-12m-relative-top-500-long-shor-337b1c",
   "spec": {
     "costs_bps": 25,

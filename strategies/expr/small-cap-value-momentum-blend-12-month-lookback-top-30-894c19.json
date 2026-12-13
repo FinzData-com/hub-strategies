@@ -2,8 +2,8 @@
   "description": "Combining value and momentum factors exploits distinct behavioral biases (anchoring on fundamentals vs. underreaction to price trends); if the blended portfolio fails to outperform either pure factor after costs, the diversification benefit is illusory.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.02982015810888805,
   "forward_sharpe": 0.0,
   "slug": "small-cap-value-momentum-blend-12-month-lookback-top-30-894c19",
   "spec": {

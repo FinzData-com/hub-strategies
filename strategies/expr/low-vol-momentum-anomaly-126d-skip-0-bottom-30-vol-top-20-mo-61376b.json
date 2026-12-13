@@ -2,9 +2,9 @@
   "description": "Low-volatility stocks with strong momentum outperform due to lottery-demand avoidance and constrained investor preferences; falsified if forward Sharpe is negative after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": -0.030467707077574957,
+  "forward_sharpe": -29.17550436507641,
   "slug": "low-vol-momentum-anomaly-126d-skip-0-bottom-30-vol-top-20-mo-61376b",
   "spec": {
     "costs_bps": 10,

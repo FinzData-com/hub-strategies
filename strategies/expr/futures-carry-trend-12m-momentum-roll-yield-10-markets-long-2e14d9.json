@@ -2,9 +2,9 @@
   "description": "Combining cross-sectional momentum with carry (roll yield) captures both trend and risk premia; if combined Sharpe does not exceed either standalone strategy, the carry-trend diversification fails.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 3,
-  "forward_return": 0.010290220248699189,
-  "forward_sharpe": 56.04103913635472,
+  "forward_days": 5,
+  "forward_return": 0.010818123644325661,
+  "forward_sharpe": 14.57606172587432,
   "slug": "futures-carry-trend-12m-momentum-roll-yield-10-markets-long-2e14d9",
   "spec": {
     "costs_bps": 5,

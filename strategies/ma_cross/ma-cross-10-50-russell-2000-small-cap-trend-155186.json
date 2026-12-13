@@ -2,9 +2,9 @@
   "description": "Shorter moving average cross should capture faster mean reversion in small caps, falsified if forward Sharpe is negative.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 23,
-  "forward_return": -0.058248999999999995,
-  "forward_sharpe": -2.545455700738343,
+  "forward_days": 25,
+  "forward_return": -0.059567999999999954,
+  "forward_sharpe": -2.495280326047933,
   "slug": "ma-cross-10-50-russell-2000-small-cap-trend-155186",
   "spec": {
     "costs_bps": 5,

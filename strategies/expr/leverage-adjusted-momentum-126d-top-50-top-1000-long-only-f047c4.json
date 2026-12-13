@@ -2,9 +2,9 @@
   "description": "Low-leverage firms with strong momentum have more sustainable trends; if high-leverage momentum outperforms, the financial risk filter is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": 0.032447668113942285,
-  "forward_sharpe": 1.1557524218331192,
+  "forward_days": 48,
+  "forward_return": -0.014087731068325726,
+  "forward_sharpe": -0.3154238122293951,
   "slug": "leverage-adjusted-momentum-126d-top-50-top-1000-long-only-f047c4",
   "spec": {
     "costs_bps": 10,

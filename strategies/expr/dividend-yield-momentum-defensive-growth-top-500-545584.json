@@ -2,8 +2,8 @@
   "description": "High dividend yield with positive momentum signals sustainable payouts and improving fundamentals; if the strategy crashes in rate-hike regimes, the yield component is a value trap.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.008324451261697008,
   "forward_sharpe": 0.0,
   "slug": "dividend-yield-momentum-defensive-growth-top-500-545584",
   "spec": {

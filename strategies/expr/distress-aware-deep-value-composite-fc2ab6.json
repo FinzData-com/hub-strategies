@@ -2,9 +2,9 @@
   "description": "Cheap assets and high earnings yields should identify firms whose distress is overdiscounted; falsified if the composite does not outperform a random equal-weight portfolio after costs or if its return spread reverses.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.0019034701117732755,
-  "forward_sharpe": -0.15351459589897642,
+  "forward_days": 47,
+  "forward_return": -0.03566024586406791,
+  "forward_sharpe": -2.3497645765197275,
   "slug": "distress-aware-deep-value-composite-fc2ab6",
   "spec": {
     "costs_bps": 15,

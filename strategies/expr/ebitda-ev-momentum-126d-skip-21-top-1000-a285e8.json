@@ -1,0 +1,24 @@
+{
+  "description": "Cash-flow-based valuation with intermediate momentum identifies financially healthy firms with persistent trends; falsified if forward Sharpe \u2264 0.1 after 15 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "ebitda-ev-momentum-126d-skip-21-top-1000-a285e8",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ebitda_ev) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "EBITDA/EV momentum \u00b7 126d skip 21 \u00b7 top 1000",
+  "universe": "top1000"
+}

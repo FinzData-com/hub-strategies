@@ -2,9 +2,9 @@
   "description": "Sales yield captures value in low coverage firms where earnings are noisy, and should persist due to mispricing, falsified if forward Sharpe is negative and statistically significant.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.03570353081077127,
-  "forward_sharpe": -1.445368233849537,
+  "forward_days": 26,
+  "forward_return": -0.05557474410545393,
+  "forward_sharpe": -2.1601649447152167,
   "slug": "sales-yield-value-factor-top-500-f1ad5f",
   "spec": {
     "costs_bps": 10,

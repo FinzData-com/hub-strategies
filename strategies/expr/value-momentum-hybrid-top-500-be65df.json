@@ -2,9 +2,9 @@
   "description": "Combining book-to-market value with medium-term momentum reduces the drawdown of pure momentum strategies; falsified if the combined Sharpe is lower than pure momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": -0.04464980369646654,
-  "forward_sharpe": -0.6023552875256482,
+  "forward_days": 36,
+  "forward_return": -0.07999543991791858,
+  "forward_sharpe": -1.2070642107135794,
   "slug": "value-momentum-hybrid-top-500-be65df",
   "spec": {
     "costs_bps": 5,

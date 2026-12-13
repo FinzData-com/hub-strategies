@@ -2,9 +2,9 @@
   "description": "Trend following should work in small caps due to slower information diffusion, and the hypothesis is falsified if the forward Sharpe is zero or negative after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 23,
-  "forward_return": -0.0027818194380885286,
-  "forward_sharpe": -5.153107602743651,
+  "forward_days": 25,
+  "forward_return": -0.0027708043143236383,
+  "forward_sharpe": -4.899374130524185,
   "slug": "ma-cross-small-cap-50-200-on-top-3000-cdbf5d",
   "spec": {
     "costs_bps": 30,

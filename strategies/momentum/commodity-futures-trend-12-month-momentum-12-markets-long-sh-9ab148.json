@@ -2,9 +2,9 @@
   "description": "Diversified commodity futures momentum captures persistent supply/demand cycles and hedging pressure; falsified if forward Sharpe is not positive after 10 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.014013949517565738,
+  "forward_sharpe": 4.344372943482695,
   "slug": "commodity-futures-trend-12-month-momentum-12-markets-long-sh-9ab148",
   "spec": {
     "costs_bps": 10,

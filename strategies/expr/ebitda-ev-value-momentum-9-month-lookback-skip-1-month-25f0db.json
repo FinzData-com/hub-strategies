@@ -2,8 +2,8 @@
   "description": "EBITDA/EV captures operating cash flow yield better than P/E; pairing with 9m momentum targets turning points. If forward Sharpe is negative, the valuation metric is noisy for momentum timing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.02096956730694699,
   "forward_sharpe": 0.0,
   "slug": "ebitda-ev-value-momentum-9-month-lookback-skip-1-month-25f0db",
   "spec": {

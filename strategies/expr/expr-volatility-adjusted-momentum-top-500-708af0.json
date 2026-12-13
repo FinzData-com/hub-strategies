@@ -2,9 +2,9 @@
   "description": "Momentum scaled by realized volatility should improve risk-adjusted returns by avoiding high noise stocks, falsified if volatility scaling does not increase the information ratio versus raw momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": -0.06956347013613295,
-  "forward_sharpe": -1.4239039179485595,
+  "forward_days": 29,
+  "forward_return": -0.09368161953081822,
+  "forward_sharpe": -1.923505625561614,
   "slug": "expr-volatility-adjusted-momentum-top-500-708af0",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Shorter term 20/50 MA cross should capture faster mean reversion in small caps where information diffuses quickly; falsified if forward Sharpe <=0.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 31,
-  "forward_return": -0.07993499999999998,
-  "forward_sharpe": -2.306449607542093,
+  "forward_days": 33,
+  "forward_return": -0.08712200000000003,
+  "forward_sharpe": -2.4442289348081663,
   "slug": "ma-cross-20-50-momentum-filter-4df655",
   "spec": {
     "costs_bps": 10,

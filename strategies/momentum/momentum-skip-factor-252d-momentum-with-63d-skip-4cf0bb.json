@@ -2,9 +2,9 @@
   "description": "Skipping recent returns removes short-term reversal contamination and should improve momentum persistence, and the strategy is falsified if forward Sharpe is lower than a no-skip 252d momentum benchmark.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 18,
-  "forward_return": 0.002106322512540393,
-  "forward_sharpe": 0.3285299401579284,
+  "forward_days": 20,
+  "forward_return": -0.04044749752342158,
+  "forward_sharpe": -0.6982465697894116,
   "slug": "momentum-skip-factor-252d-momentum-with-63d-skip-4cf0bb",
   "spec": {
     "costs_bps": 20,

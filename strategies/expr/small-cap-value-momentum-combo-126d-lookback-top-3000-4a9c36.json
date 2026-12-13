@@ -1,0 +1,24 @@
+{
+  "description": "Combining value and momentum factors in small caps exploits limits-to-arbitrage where mispricing persists longer; falsified if forward Sharpe \u2264 0 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-value-momentum-combo-126d-lookback-top-3000-4a9c36",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-03",
+    "top_n": 50,
+    "universe": "top3000"
+  },
+  "title": "Small-cap value momentum combo \u00b7 126d lookback \u00b7 top 3000",
+  "universe": "top3000"
+}

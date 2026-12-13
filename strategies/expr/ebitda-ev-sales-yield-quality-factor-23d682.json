@@ -2,9 +2,9 @@
   "description": "Firms with high EBITDA/EV and high sales yield are undervalued cash generators and should outperform; falsified if the long portfolio underperforms the broad market on a risk-adjusted basis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": 0.0009864121968723438,
-  "forward_sharpe": 0.15738140512481447,
+  "forward_days": 31,
+  "forward_return": -0.02547352264617264,
+  "forward_sharpe": -0.7036878356976827,
   "slug": "ebitda-ev-sales-yield-quality-factor-23d682",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Short-term reversal: last week's losers tend to bounce as liquidity providers are paid for absorbing order-flow imbalances. Falsified if returns vanish after realistic trading costs or in the forward record.",
   "dsr": 0.0703,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.030162941154711298,
-  "forward_sharpe": -0.6271845935390612,
+  "forward_days": 44,
+  "forward_return": -0.024793537366251006,
+  "forward_sharpe": -0.4774126491734852,
   "slug": "1-week-reversal-top-20-top-500-long-short-b2934b",
   "spec": {
     "costs_bps": 10,

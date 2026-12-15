@@ -1,4 +1,4 @@
-# Momentum (107 strategies)
+# Momentum (108 strategies)
 
 Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titman 1993 and successors).
 
@@ -43,7 +43,7 @@ Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titm
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-short-c7ab0a) | momentum | top1000 | 0.51 | 55 | 0.37 |
 | [Momentum 252d skip 0 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-0-top-20-top-1000-long-short-88a9ae) | momentum | top1000 | 0.51 | 55 | 1.19 |
 | [Momentum 252d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-21-top-20-top-1000-long-short-73eeb3) | momentum | top1000 | 0.48 | 55 | 0.73 |
-| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 30 | -5.86 |
+| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 31 | -5.83 |
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-only-bf15d4) | momentum | top1000 | 0.46 | 55 | 0.82 |
 | [Momentum 63d skip 21 · top 20 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-21-top-20-top-500-long-short-619b48) | momentum | top500 | 0.45 | 44 | -1.55 |
 | [Momentum 126d skip 0 · top 50 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-0-top-50-top-1000-long-short-d1ef18) | momentum | top1000 | 0.45 | 55 | 0.78 |
@@ -71,6 +71,7 @@ Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titm
 | [Factor Momentum · 12M · 5 Style ETFs · Long/Short](https://data.finzdata.com/s/factor-momentum-12m-5-style-etfs-long-short-0e5487) | momentum | custom | 0.00 | 5 | 4.49 |
 | [Factor momentum 252d skip 0 top 100 top500 long only](https://data.finzdata.com/s/factor-momentum-252d-skip-0-top-100-top500-long-only-3ad36b) | momentum | top500 | 0.00 | 13 | 1.36 |
 | [Factor Momentum 252d Skip 63 Long Short](https://data.finzdata.com/s/factor-momentum-252d-skip-63-long-short-bea594) | momentum | top1000 | 0.00 | 23 | 0.12 |
+| [Global equity index momentum · 12m skip 1m · 12 indices · long_short](https://data.finzdata.com/s/global-equity-index-momentum-12m-skip-1m-12-indices-long-sho-540ecd) | momentum | custom | 0.00 | 0 | 0.00 |
 | [Global Equity Index Momentum · 12m Skip 1m · 15 Indices · Long-Short](https://data.finzdata.com/s/global-equity-index-momentum-12m-skip-1m-15-indices-long-sho-2ea663) | momentum | custom | 0.00 | 6 | -5.25 |
 | [Intermediate 189-day momentum with one-week skip](https://data.finzdata.com/s/intermediate-189-day-momentum-with-one-week-skip-4419c5) | momentum | top3000 | 0.00 | 47 | -4.37 |
 | [Intermediate Momentum · 9m skip 1m · Top 1000 · long only](https://data.finzdata.com/s/intermediate-momentum-9m-skip-1m-top-1000-long-only-6dbef7) | momentum | top1000 | 0.00 | 10 | -2.89 |

@@ -1,0 +1,24 @@
+{
+  "description": "High earnings yield stocks with strong momentum represent undervalued improvers; falsified if the strategy's forward alpha versus value-only and momentum-only benchmarks is statistically indistinguishable from zero.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-yield-momentum-126d-skip-21-top-30-long-only-ae4f42",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) * rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Earnings yield momentum \u00b7 126d skip 21 \u00b7 top 30 \u00b7 long only",
+  "universe": "top1000"
+}

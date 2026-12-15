@@ -1,0 +1,24 @@
+{
+  "description": "Short-term reversal provides liquidity provision premium that diversifies momentum crash risk; falsified if long-short blend does not improve forward Sharpe by >0.2 versus long-only momentum.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-momentum-blend-21d-reversal-126d-momentu-2be651",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long_short",
+    "signal": {
+      "expr": "0.7 * rank(ret(126) - ret(21)) - 0.3 * rank(ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "Short-term reversal + momentum blend \u00b7 21d reversal + 126d momentum \u00b7 top 40 \u00b7 long_short",
+  "universe": "top1000"
+}

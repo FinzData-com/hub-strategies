@@ -1,0 +1,24 @@
+{
+  "description": "High ROE firms sustain momentum longer due to competitive moats and earnings consistency; falsified if quality-momentum combo does not outperform pure momentum on risk-adjusted forward returns.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-momentum-roe-12m-skip-1m-top-40-long-only-bd542f",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(roe) * rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "Quality momentum \u00b7 ROE + 12m skip 1m \u00b7 top 40 \u00b7 long only",
+  "universe": "top1000"
+}

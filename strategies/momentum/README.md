@@ -1,4 +1,4 @@
-# Momentum (108 strategies)
+# Momentum (109 strategies)
 
 Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titman 1993 and successors).
 
@@ -43,7 +43,7 @@ Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titm
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-short-c7ab0a) | momentum | top1000 | 0.51 | 55 | 0.37 |
 | [Momentum 252d skip 0 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-0-top-20-top-1000-long-short-88a9ae) | momentum | top1000 | 0.51 | 55 | 1.19 |
 | [Momentum 252d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-21-top-20-top-1000-long-short-73eeb3) | momentum | top1000 | 0.48 | 55 | 0.73 |
-| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 31 | -5.83 |
+| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 32 | -5.51 |
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-only-bf15d4) | momentum | top1000 | 0.46 | 55 | 0.82 |
 | [Momentum 63d skip 21 · top 20 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-21-top-20-top-500-long-short-619b48) | momentum | top500 | 0.45 | 44 | -1.55 |
 | [Momentum 126d skip 0 · top 50 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-0-top-50-top-1000-long-short-d1ef18) | momentum | top1000 | 0.45 | 55 | 0.78 |
@@ -106,6 +106,7 @@ Cross-sectional momentum: hold the strongest recent performers (Jegadeesh & Titm
 | [Small Cap Momentum Top 3000 Long Only](https://data.finzdata.com/s/small-cap-momentum-top-3000-long-only-390f86) | momentum | top3000 | 0.00 | 46 | -4.08 |
 | [Small Cap Momentum Top 3000 Monthly](https://data.finzdata.com/s/small-cap-momentum-top-3000-monthly-76d76b) | momentum | top3000 | 0.00 | 47 | -3.48 |
 | [US Earnings Momentum · 63d Post-Earnings Drift · Top 20](https://data.finzdata.com/s/us-earnings-momentum-63d-post-earnings-drift-top-20-4a6a8f) | momentum | top500 | 0.00 | 7 | -6.73 |
+| [US Equity Seasonal Momentum · Nov-Apr 6M Momentum · Top 500](https://data.finzdata.com/s/us-equity-seasonal-momentum-nov-apr-6m-momentum-top-500-638ae3) | momentum | top500 | 0.00 | 0 | 0.00 |
 | [US Equity Short-Term Reversal · 5D Losers · Top 1000 Liquid](https://data.finzdata.com/s/us-equity-short-term-reversal-5d-losers-top-1000-liquid-fcc7aa) | momentum | top1000 | 0.00 | 0 | 0.00 |
 | [US Equity Small-Cap Momentum · 9M Momentum · Microcap Universe](https://data.finzdata.com/s/us-equity-small-cap-momentum-9m-momentum-microcap-universe-72ba7c) | momentum | top3000 | 0.00 | 0 | 0.00 |
 | [US Seasonal Momentum · Nov-Apr 6m Momentum · Top 500 · Long Only](https://data.finzdata.com/s/us-seasonal-momentum-nov-apr-6m-momentum-top-500-long-only-f22bad) | momentum | top500 | 0.00 | 15 | 1.35 |

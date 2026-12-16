@@ -92,8 +92,8 @@
   {
     "dsr": 0.8173,
     "family": "ma_cross",
-    "forward_days": 31,
-    "forward_sharpe": 2.898275349237888,
+    "forward_days": 32,
+    "forward_sharpe": 2.8511457798689497,
     "slug": "bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71",
     "title": "Bitcoin trend \u00b7 20/100 moving average (after Liu & Tsyvinski 2021)",
     "universe": "custom",
@@ -182,8 +182,8 @@
   {
     "dsr": 0.7622,
     "family": "ma_cross",
-    "forward_days": 31,
-    "forward_sharpe": -6.472072070264124,
+    "forward_days": 32,
+    "forward_sharpe": -6.352773560843548,
     "slug": "bitcoin-trend-50-200-moving-average-2f29cd",
     "title": "Bitcoin trend \u00b7 50/200 moving average",
     "universe": "custom",
@@ -402,7 +402,7 @@
   {
     "dsr": 0.6192,
     "family": "ma_cross",
-    "forward_days": 31,
+    "forward_days": 32,
     "forward_sharpe": 0.0,
     "slug": "ether-trend-20-100-moving-average-c7c9b2",
     "title": "Ether trend \u00b7 20/100 moving average",
@@ -442,7 +442,7 @@
   {
     "dsr": 0.5966,
     "family": "expr",
-    "forward_days": 31,
+    "forward_days": 32,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7",
     "title": "Bitcoin vs Ether dual momentum \u00b7 4-week \u00b7 cash when both fall",
@@ -522,7 +522,7 @@
   {
     "dsr": 0.5371,
     "family": "expr",
-    "forward_days": 31,
+    "forward_days": 32,
     "forward_sharpe": 0.0,
     "slug": "crypto-time-series-momentum-4-week-10-large-coins-4aa4d7",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 10 large coins",
@@ -582,8 +582,8 @@
   {
     "dsr": 0.4627,
     "family": "momentum",
-    "forward_days": 31,
-    "forward_sharpe": -5.828292566370798,
+    "forward_days": 32,
+    "forward_sharpe": -5.511415589929381,
     "slug": "crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a",
     "title": "Crypto large-cap momentum \u00b7 3-week \u00b7 top 3 of 10 (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1582,8 +1582,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 60,
-    "forward_sharpe": -4.8616374049706925,
+    "forward_days": 61,
+    "forward_sharpe": -4.817817149602794,
     "slug": "bitcoin-50-200-moving-average-trend-2a424b",
     "title": "Bitcoin 50/200 moving-average trend",
     "universe": "custom",
@@ -1592,7 +1592,7 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 18,
+    "forward_days": 19,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9",
     "title": "Bitcoin Mean Reversion \u00b7 RSI(14) < 30 / > 70 \u00b7 daily \u00b7 long_short",
@@ -1602,7 +1602,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 5,
+    "forward_days": 6,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-trend-50-200-ema-cross-long-only-c0b7c8",
     "title": "Bitcoin Trend \u00b7 50/200 EMA Cross \u00b7 Long Only",
@@ -1822,8 +1822,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 60,
-    "forward_sharpe": -5.693091888500278,
+    "forward_days": 61,
+    "forward_sharpe": -5.682875320069645,
     "slug": "crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2",
     "title": "Crypto cross-sectional momentum \u00b7 4-week \u00b7 top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1832,8 +1832,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 60,
-    "forward_sharpe": -4.251263050731314,
+    "forward_days": 61,
+    "forward_sharpe": -4.161560177757462,
     "slug": "crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da",
     "title": "Crypto low volatility \u00b7 3 lowest-volatility of 15 coins",
     "universe": "custom",
@@ -1842,8 +1842,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 60,
-    "forward_sharpe": -2.643041060034086,
+    "forward_days": 61,
+    "forward_sharpe": -2.620683952020411,
     "slug": "crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 15 coins, cash otherwise",
     "universe": "custom",
@@ -2302,7 +2302,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 13,
+    "forward_days": 14,
     "forward_sharpe": 0.0,
     "slug": "dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d",
     "title": "Dual MA Trend \u00b7 20/100 EMA \u00b7 Bitcoin \u00b7 long only",
@@ -3282,8 +3282,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 60,
-    "forward_sharpe": -4.3484905625025005,
+    "forward_days": 61,
+    "forward_sharpe": -4.309979722399537,
     "slug": "ethereum-50-200-moving-average-trend-86a176",
     "title": "Ethereum 50/200 moving-average trend",
     "universe": "custom",
@@ -3292,7 +3292,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 4,
+    "forward_days": 5,
     "forward_sharpe": 0.0,
     "slug": "ethereum-trend-50-200-ema-crossover-daily-e123dc",
     "title": "Ethereum trend \u00b7 50/200 EMA crossover \u00b7 daily",
@@ -7894,10 +7894,50 @@
     "family": "expr",
     "forward_days": 0,
     "forward_sharpe": 0.0,
+    "slug": "us-equity-dividend-yield-momentum-6m-skip-1m-top-500-2d0623",
+    "title": "US Equity Dividend Yield + Momentum \u00b7 6M Skip 1M \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-dividend-yield-momentum-6m-skip-1m-top-500-2d0623"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-dual-momentum-12m-time-series-6m-cross-sectional-t-69cfa6",
+    "title": "US Equity Dual Momentum \u00b7 12M Time-Series + 6M Cross-Sectional \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-dual-momentum-12m-time-series-6m-cross-sectional-t-69cfa6"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
     "slug": "us-equity-earnings-momentum-63d-post-earnings-drift-top-500-c5914c",
     "title": "US Equity Earnings Momentum \u00b7 63D Post-Earnings Drift \u00b7 Top 500",
     "universe": "top500",
     "url": "https://data.finzdata.com/s/us-equity-earnings-momentum-63d-post-earnings-drift-top-500-c5914c"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-ebitda-ev-value-12m-momentum-confirmation-top-1000-c4a8a1",
+    "title": "US Equity EBITDA/EV Value \u00b7 12M Momentum Confirmation \u00b7 Top 1000",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/us-equity-ebitda-ev-value-12m-momentum-confirmation-top-1000-c4a8a1"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-low-leverage-momentum-12m-skip-1m-top-500-9e5190",
+    "title": "US Equity Low-Leverage Momentum \u00b7 12M Skip 1M \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-low-leverage-momentum-12m-skip-1m-top-500-9e5190"
   },
   {
     "dsr": 0.0,
@@ -7914,10 +7954,50 @@
     "family": "expr",
     "forward_days": 0,
     "forward_sharpe": 0.0,
+    "slug": "us-equity-quality-momentum-roe-6m-momentum-top-1000-7e524c",
+    "title": "US Equity Quality-Momentum \u00b7 ROE + 6M Momentum \u00b7 Top 1000",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/us-equity-quality-momentum-roe-6m-momentum-top-1000-7e524c"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
     "slug": "us-equity-quality-momentum-roe-6m-momentum-top-1000-a3db2b",
     "title": "US Equity Quality-Momentum \u00b7 ROE + 6M Momentum \u00b7 Top 1000",
     "universe": "top1000",
     "url": "https://data.finzdata.com/s/us-equity-quality-momentum-roe-6m-momentum-top-1000-a3db2b"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-residual-momentum-12m-momentum-orthogonal-to-size-4fa586",
+    "title": "US Equity Residual Momentum \u00b7 12M Momentum Orthogonal to Size/Value \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-residual-momentum-12m-momentum-orthogonal-to-size-4fa586"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-sales-yield-momentum-9m-skip-1m-top-3000-424150",
+    "title": "US Equity Sales Yield Momentum \u00b7 9M Skip 1M \u00b7 Top 3000",
+    "universe": "top3000",
+    "url": "https://data.finzdata.com/s/us-equity-sales-yield-momentum-9m-skip-1m-top-3000-424150"
+  },
+  {
+    "dsr": 0.0,
+    "family": "momentum",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-seasonal-momentum-nov-apr-6m-momentum-top-500-638ae3",
+    "title": "US Equity Seasonal Momentum \u00b7 Nov-Apr 6M Momentum \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-seasonal-momentum-nov-apr-6m-momentum-top-500-638ae3"
   },
   {
     "dsr": 0.0,
@@ -7938,6 +8018,26 @@
     "title": "US Equity Small-Cap Momentum \u00b7 9M Momentum \u00b7 Microcap Universe",
     "universe": "top3000",
     "url": "https://data.finzdata.com/s/us-equity-small-cap-momentum-9m-momentum-microcap-universe-72ba7c"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-small-cap-momentum-9m-skip-1m-top-1000-abf437",
+    "title": "US Equity Small-Cap Momentum \u00b7 9M Skip 1M \u00b7 Top 1000",
+    "universe": "top1000",
+    "url": "https://data.finzdata.com/s/us-equity-small-cap-momentum-9m-skip-1m-top-1000-abf437"
+  },
+  {
+    "dsr": 0.0,
+    "family": "expr",
+    "forward_days": 0,
+    "forward_sharpe": 0.0,
+    "slug": "us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-16e714",
+    "title": "US Equity Value-Momentum Blend \u00b7 12M Momentum + Earnings Yield \u00b7 Top 500",
+    "universe": "top500",
+    "url": "https://data.finzdata.com/s/us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-16e714"
   },
   {
     "dsr": 0.0,

@@ -1,6 +1,6 @@
 # FinzData Hub strategies
 
-[![Strategies](https://img.shields.io/badge/strategies-905-0B1B3F)](https://data.finzdata.com/strategies) [![Hub](https://img.shields.io/badge/Hub-data.finzdata.com-9DB0CC)](https://data.finzdata.com/hub) [![MCP](https://img.shields.io/badge/MCP-api.finzdata.com%2Fmcp-52667F)](https://api.finzdata.com/mcp) [![PyPI](https://img.shields.io/pypi/v/finzdata?label=pip%20install%20finzdata)](https://pypi.org/project/finzdata/)
+[![Strategies](https://img.shields.io/badge/strategies-915-0B1B3F)](https://data.finzdata.com/strategies) [![Hub](https://img.shields.io/badge/Hub-data.finzdata.com-9DB0CC)](https://data.finzdata.com/hub) [![MCP](https://img.shields.io/badge/MCP-api.finzdata.com%2Fmcp-52667F)](https://api.finzdata.com/mcp) [![PyPI](https://img.shields.io/pypi/v/finzdata?label=pip%20install%20finzdata)](https://pypi.org/project/finzdata/)
 
 Every public strategy on the [FinzData Hub](https://data.finzdata.com/hub), as plain JSON you can read, rerun and fork. Each one is a complete backtest specification run on FinzData's point-in-time, survivorship-free data: US stocks including the 7,000+ tickers that stopped trading, ETFs, futures ETFs and crypto, and SEC fundamentals as they were known on each date. Nothing here is hand-entered: every number was computed by the FinzData backtest engine, and this repository is regenerated from the Hub every night.
 
@@ -22,9 +22,9 @@ strategies/<family>/   one JSON file per strategy (spec, result summary, forward
 
 | Family | Strategies | Folder |
 |---|---|---|
-| `expr` | 659 | [strategies/expr/](strategies/expr/) |
+| `expr` | 668 | [strategies/expr/](strategies/expr/) |
 | `ma_cross` | 126 | [strategies/ma_cross/](strategies/ma_cross/) |
-| `momentum` | 108 | [strategies/momentum/](strategies/momentum/) |
+| `momentum` | 109 | [strategies/momentum/](strategies/momentum/) |
 | `factor` | 12 | [strategies/factor/](strategies/factor/) |
 
 ## Rerun or fork a strategy
@@ -55,7 +55,7 @@ From an AI agent (Claude, ChatGPT, Cursor, Gemini) connected to the MCP server `
 
 Metrics: **CAGR** compound annual return; **Sharpe** annualised return over volatility; **max drawdown** worst peak-to-trough fall; **DSR** deflated Sharpe ratio; **forward days / forward Sharpe** the out-of-sample record since publication.
 
-## All strategies (905), ranked by deflated Sharpe
+## All strategies (915), ranked by deflated Sharpe
 
 | Strategy | Family | Universe | DSR | Forward days | Forward Sharpe |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [Momentum 63d skip 0 · top 50 · Top 500 · long only](https://data.finzdata.com/s/momentum-63d-skip-0-top-50-top-500-long-only-2c6bdf) | momentum | top500 | 0.86 | 44 | -0.43 |
 | [Momentum 126d skip 0 · top 20 · Top 500 · long only](https://data.finzdata.com/s/momentum-126d-skip-0-top-20-top-500-long-only-e238d9) | momentum | top500 | 0.85 | 44 | -0.06 |
 | [Momentum 63d skip 0 · top 20 · Top 500 · long only](https://data.finzdata.com/s/momentum-63d-skip-0-top-20-top-500-long-only-817559) | momentum | top500 | 0.83 | 44 | -0.05 |
-| [Bitcoin trend · 20/100 moving average (after Liu & Tsyvinski 2021)](https://data.finzdata.com/s/bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71) | ma_cross | custom | 0.82 | 31 | 2.90 |
+| [Bitcoin trend · 20/100 moving average (after Liu & Tsyvinski 2021)](https://data.finzdata.com/s/bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71) | ma_cross | custom | 0.82 | 32 | 2.85 |
 | [/ES 50/200 moving-average trend](https://data.finzdata.com/s/es-50-200-moving-average-trend-f5bad3) | ma_cross | custom | 0.81 | 24 | -2.78 |
 | [/NQ 50/200 moving-average trend](https://data.finzdata.com/s/nq-50-200-moving-average-trend-92aa46) | ma_cross | custom | 0.81 | 22 | -1.64 |
 | [Momentum 126d skip 21 · top 20 · Top 500 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-500-long-only-f5c653) | momentum | top500 | 0.80 | 44 | 0.60 |
@@ -77,7 +77,7 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [Momentum 126d skip 21 · top 50 · Top 500 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-50-top-500-long-only-b9576c) | momentum | top500 | 0.77 | 42 | -0.81 |
 | [Momentum 252d skip 21 · top 50 · Top 500 · long only](https://data.finzdata.com/s/momentum-252d-skip-21-top-50-top-500-long-only-4ee068) | momentum | top500 | 0.77 | 44 | -0.06 |
 | [Momentum 252d skip 0 · top 50 · Top 1000 · long only](https://data.finzdata.com/s/momentum-252d-skip-0-top-50-top-1000-long-only-1561e2) | momentum | top1000 | 0.76 | 55 | 1.17 |
-| [Bitcoin trend · 50/200 moving average](https://data.finzdata.com/s/bitcoin-trend-50-200-moving-average-2f29cd) | ma_cross | custom | 0.76 | 31 | -6.47 |
+| [Bitcoin trend · 50/200 moving average](https://data.finzdata.com/s/bitcoin-trend-50-200-moving-average-2f29cd) | ma_cross | custom | 0.76 | 32 | -6.35 |
 | [Momentum 252d skip 0 · top 50 · Top 500 · long only](https://data.finzdata.com/s/momentum-252d-skip-0-top-50-top-500-long-only-8f69cb) | momentum | top500 | 0.76 | 44 | -0.13 |
 | [Momentum 252d skip 0 · top 20 · Top 500 · long only](https://data.finzdata.com/s/momentum-252d-skip-0-top-20-top-500-long-only-598236) | momentum | top500 | 0.74 | 44 | 0.10 |
 | [Momentum 63d skip 0 · top 20 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-0-top-20-top-500-long-short-0dc2d1) | momentum | top500 | 0.73 | 44 | 1.95 |
@@ -99,11 +99,11 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [Momentum 126d skip 21 · top 50 · Top 500 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-50-top-500-long-short-8f5dca) | momentum | top500 | 0.63 | 44 | -0.42 |
 | [Momentum 252d skip 21 · top 50 · Top 500 · long/short](https://data.finzdata.com/s/momentum-252d-skip-21-top-50-top-500-long-short-56ccf4) | momentum | top500 | 0.63 | 44 | -0.65 |
 | [Momentum 63d skip 21 · top 20 · Top 500 · long only](https://data.finzdata.com/s/momentum-63d-skip-21-top-20-top-500-long-only-913866) | momentum | top500 | 0.62 | 44 | -0.45 |
-| [Ether trend · 20/100 moving average](https://data.finzdata.com/s/ether-trend-20-100-moving-average-c7c9b2) | ma_cross | custom | 0.62 | 31 | 0.00 |
+| [Ether trend · 20/100 moving average](https://data.finzdata.com/s/ether-trend-20-100-moving-average-c7c9b2) | ma_cross | custom | 0.62 | 32 | 0.00 |
 | [Momentum 126d skip 0 · top 50 · Top 500 · long/short](https://data.finzdata.com/s/momentum-126d-skip-0-top-50-top-500-long-short-521287) | momentum | top500 | 0.62 | 44 | 0.14 |
 | [Momentum 252d skip 0 · top 50 · Top 500 · long/short](https://data.finzdata.com/s/momentum-252d-skip-0-top-50-top-500-long-short-c2512d) | momentum | top500 | 0.61 | 44 | -0.52 |
 | [Futures trend · 12-month time-series momentum · 26 markets (after Moskowitz, Ooi & Pedersen 2012)](https://data.finzdata.com/s/futures-trend-12-month-time-series-momentum-26-markets-after-d80d07) | expr | custom | 0.60 | 23 | -6.48 |
-| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 31 | 0.00 |
+| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 32 | 0.00 |
 | [Momentum 126d skip 21 · top 50 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-50-top-1000-long-short-520ed0) | momentum | top1000 | 0.59 | 55 | 0.62 |
 | [AI Trading Championship 2nd: Claude Fable quality-momentum blend](https://data.finzdata.com/s/ai-trading-championship-2nd-claude-fable-quality-momentum-bl-4c837e) | expr | top500 | 0.59 | 43 | -1.04 |
 | [Momentum 63d skip 0 · top 50 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-0-top-50-top-500-long-short-35e1eb) | momentum | top500 | 0.58 | 44 | 0.82 |
@@ -111,13 +111,13 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [AI Trading Championship 2nd (11 models): Meta Muse Glimmer quality-value blend](https://data.finzdata.com/s/ai-trading-championship-2nd-11-models-meta-muse-glimmer-qual-f84ed1) | expr | top500 | 0.56 | 43 | -0.69 |
 | [Momentum 252d skip 21 · top 20 · Top 1000 · long only](https://data.finzdata.com/s/momentum-252d-skip-21-top-20-top-1000-long-only-0743b3) | momentum | top1000 | 0.55 | 55 | 1.13 |
 | [AI Trading Championship 3rd: GPT-OSS-20B short-term momentum + value](https://data.finzdata.com/s/ai-trading-championship-3rd-gpt-oss-20b-short-term-momentum-321dcf) | expr | top500 | 0.54 | 43 | -0.61 |
-| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 31 | 0.00 |
+| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 32 | 0.00 |
 | [Stock-bond futures dual momentum · /ES vs /ZN (after Antonacci 2014)](https://data.finzdata.com/s/stock-bond-futures-dual-momentum-es-vs-zn-after-antonacci-20-24e28f) | momentum | custom | 0.51 | 22 | -3.36 |
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-short-c7ab0a) | momentum | top1000 | 0.51 | 55 | 0.37 |
 | [Momentum 252d skip 0 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-0-top-20-top-1000-long-short-88a9ae) | momentum | top1000 | 0.51 | 55 | 1.19 |
 | [Round 2: HLE-Core-v2 Vol-Scaled Quality Momentum & Low-Beta](https://data.finzdata.com/s/round-2-hle-core-v2-vol-scaled-quality-momentum-low-beta-dafd61) | expr | top500 | 0.50 | 12 | -3.24 |
 | [Momentum 252d skip 21 · top 20 · Top 1000 · long/short](https://data.finzdata.com/s/momentum-252d-skip-21-top-20-top-1000-long-short-73eeb3) | momentum | top1000 | 0.48 | 55 | 0.73 |
-| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 31 | -5.83 |
+| [Crypto large-cap momentum · 3-week · top 3 of 10 (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a) | momentum | custom | 0.46 | 32 | -5.51 |
 | [Momentum 126d skip 21 · top 20 · Top 1000 · long only](https://data.finzdata.com/s/momentum-126d-skip-21-top-20-top-1000-long-only-bf15d4) | momentum | top1000 | 0.46 | 55 | 0.82 |
 | [Trend quality · top 50 · Top 1000 · long only](https://data.finzdata.com/s/trend-quality-top-50-top-1000-long-only-a59e09) | expr | top1000 | 0.45 | 55 | 0.53 |
 | [Momentum 63d skip 21 · top 20 · Top 500 · long/short](https://data.finzdata.com/s/momentum-63d-skip-21-top-20-top-500-long-short-619b48) | momentum | top500 | 0.45 | 44 | -1.55 |
@@ -217,9 +217,9 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [52-week high proximity · top 50 · Top 1000 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-1000-long-only-757c7a) | expr | top1000 | 0.00 | 47 | -2.21 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-24b3d3) | expr | top500 | 0.00 | 36 | -1.60 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-6e5c41) | expr | top500 | 0.00 | 36 | -1.20 |
-| [Bitcoin 50/200 moving-average trend](https://data.finzdata.com/s/bitcoin-50-200-moving-average-trend-2a424b) | ma_cross | custom | 0.00 | 60 | -4.86 |
-| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 18 | 0.00 |
-| [Bitcoin Trend · 50/200 EMA Cross · Long Only](https://data.finzdata.com/s/bitcoin-trend-50-200-ema-cross-long-only-c0b7c8) | ma_cross | custom | 0.00 | 5 | 0.00 |
+| [Bitcoin 50/200 moving-average trend](https://data.finzdata.com/s/bitcoin-50-200-moving-average-trend-2a424b) | ma_cross | custom | 0.00 | 61 | -4.82 |
+| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 19 | 0.00 |
+| [Bitcoin Trend · 50/200 EMA Cross · Long Only](https://data.finzdata.com/s/bitcoin-trend-50-200-ema-cross-long-only-c0b7c8) | ma_cross | custom | 0.00 | 6 | 0.00 |
 | [Book to Market and Sales Yield Combined Value](https://data.finzdata.com/s/book-to-market-and-sales-yield-combined-value-89731a) | expr | top3000 | 0.00 | 30 | -3.45 |
 | [Book-to-Market + Earnings Yield Factor](https://data.finzdata.com/s/book-to-market-earnings-yield-factor-16bb9d) | expr | top500 | 0.00 | 35 | -1.14 |
 | [Book-to-market momentum · 126d skip 21 · top 1000](https://data.finzdata.com/s/book-to-market-momentum-126d-skip-21-top-1000-2c0fc4) | expr | top1000 | 0.00 | 0 | 0.00 |
@@ -241,9 +241,9 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [Composite factor · value + quality + momentum · top 50 · long only](https://data.finzdata.com/s/composite-factor-value-quality-momentum-top-50-long-only-2d5d56) | expr | top1000 | 0.00 | 5 | -12.34 |
 | [Composite Factor Zscore Quality Value](https://data.finzdata.com/s/composite-factor-zscore-quality-value-1f686d) | expr | top1000 | 0.00 | 41 | 2.73 |
 | [Composite value quality size · top1000 · long short](https://data.finzdata.com/s/composite-value-quality-size-top1000-long-short-ca2b75) | expr | top1000 | 0.00 | 46 | 2.32 |
-| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 60 | -5.69 |
-| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 60 | -4.25 |
-| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 60 | -2.64 |
+| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 61 | -5.68 |
+| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 61 | -4.16 |
+| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 61 | -2.62 |
 | [Currency momentum · euro, yen, dollar index (after Menkhoff, Sarno, Schmeling & Schrimpf 2012)](https://data.finzdata.com/s/currency-momentum-euro-yen-dollar-index-after-menkhoff-sarno-571084) | expr | custom | 0.00 | 42 | 4.64 |
 | [Dist from High Momentum Top 1000 Long Only](https://data.finzdata.com/s/dist-from-high-momentum-top-1000-long-only-327a0d) | expr | top1000 | 0.00 | 47 | 1.26 |
 | [Dist High Reversal With Volume Filter](https://data.finzdata.com/s/dist-high-reversal-with-volume-filter-60dc10) | expr | top500 | 0.00 | 31 | -1.39 |
@@ -289,7 +289,7 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [Dividend yield value · top1000 · long only](https://data.finzdata.com/s/dividend-yield-value-top1000-long-only-c29628) | expr | top1000 | 0.00 | 46 | -1.75 |
 | [Dividend Yield & Volatility Rank Factor](https://data.finzdata.com/s/dividend-yield-volatility-rank-factor-3a9157) | expr | top500 | 0.00 | 35 | -1.41 |
 | [Dual MA Crossover · 20/100 EMA · S&P 500 futures long](https://data.finzdata.com/s/dual-ma-crossover-20-100-ema-s-p-500-futures-long-99a40e) | ma_cross | custom | 0.00 | 0 | 0.00 |
-| [Dual MA Trend · 20/100 EMA · Bitcoin · long only](https://data.finzdata.com/s/dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d) | ma_cross | custom | 0.00 | 13 | 0.00 |
+| [Dual MA Trend · 20/100 EMA · Bitcoin · long only](https://data.finzdata.com/s/dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d) | ma_cross | custom | 0.00 | 14 | 0.00 |
 | [Dual Momentum 12M/1M · Asset Class Proxy · Top 20 · Top 1000 · Long Only](https://data.finzdata.com/s/dual-momentum-12m-1m-asset-class-proxy-top-20-top-1000-long-477495) | expr | top1000 | 0.00 | 47 | -0.38 |
 | [Dual Momentum · 12m/1m · Top 500 · Long Only](https://data.finzdata.com/s/dual-momentum-12m-1m-top-500-long-only-308173) | expr | top500 | 0.00 | 14 | 5.19 |
 | [Dual Momentum · 12m/1m · Top 500 · long only](https://data.finzdata.com/s/dual-momentum-12m-1m-top-500-long-only-6e1d2e) | expr | top500 | 0.00 | 5 | -4.13 |
@@ -387,8 +387,8 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [EFA 20/100 moving-average trend](https://data.finzdata.com/s/efa-20-100-moving-average-trend-b1d363) | ma_cross | custom | 0.00 | 42 | 0.00 |
 | [EFA 50/200 moving-average trend](https://data.finzdata.com/s/efa-50-200-moving-average-trend-c52fff) | ma_cross | custom | 0.00 | 42 | -0.68 |
 | [Enterprise value yield · top500 · long only](https://data.finzdata.com/s/enterprise-value-yield-top500-long-only-fe3d27) | expr | top500 | 0.00 | 35 | 0.19 |
-| [Ethereum 50/200 moving-average trend](https://data.finzdata.com/s/ethereum-50-200-moving-average-trend-86a176) | ma_cross | custom | 0.00 | 60 | -4.35 |
-| [Ethereum trend · 50/200 EMA crossover · daily](https://data.finzdata.com/s/ethereum-trend-50-200-ema-crossover-daily-e123dc) | ma_cross | custom | 0.00 | 4 | 0.00 |
+| [Ethereum 50/200 moving-average trend](https://data.finzdata.com/s/ethereum-50-200-moving-average-trend-86a176) | ma_cross | custom | 0.00 | 61 | -4.31 |
+| [Ethereum trend · 50/200 EMA crossover · daily](https://data.finzdata.com/s/ethereum-trend-50-200-ema-crossover-daily-e123dc) | ma_cross | custom | 0.00 | 5 | 0.00 |
 | [EV value EBITDA/EV · top 50 · Top 1000 · long only](https://data.finzdata.com/s/ev-value-ebitda-ev-top-50-top-1000-long-only-a01eff) | expr | top1000 | 0.00 | 47 | -2.77 |
 | [expr book to market momentum reversal long short](https://data.finzdata.com/s/expr-book-to-market-momentum-reversal-long-short-59e27b) | expr | top1000 | 0.00 | 47 | 1.09 |
 | [Expr Dividend Yield Mean Reversion Top 3000](https://data.finzdata.com/s/expr-dividend-yield-mean-reversion-top-3000-b664bb) | expr | top3000 | 0.00 | 38 | -0.62 |
@@ -848,11 +848,21 @@ Metrics: **CAGR** compound annual return; **Sharpe** annualised return over vola
 | [US Earnings Momentum · 3m Price Momentum + Earnings Yield Change · Top 1000 · Long Only](https://data.finzdata.com/s/us-earnings-momentum-3m-price-momentum-earnings-yield-change-255c24) | expr | top1000 | 0.00 | 15 | 1.46 |
 | [US Earnings Momentum · 63d Post-Earnings Drift · Top 20](https://data.finzdata.com/s/us-earnings-momentum-63d-post-earnings-drift-top-20-4a6a8f) | momentum | top500 | 0.00 | 7 | -6.73 |
 | [US EBITDA/EV Value with Sales Yield](https://data.finzdata.com/s/us-ebitda-ev-value-with-sales-yield-9a22d5) | expr | top1000 | 0.00 | 17 | -3.35 |
+| [US Equity Dividend Yield + Momentum · 6M Skip 1M · Top 500](https://data.finzdata.com/s/us-equity-dividend-yield-momentum-6m-skip-1m-top-500-2d0623) | expr | top500 | 0.00 | 0 | 0.00 |
+| [US Equity Dual Momentum · 12M Time-Series + 6M Cross-Sectional · Top 500](https://data.finzdata.com/s/us-equity-dual-momentum-12m-time-series-6m-cross-sectional-t-69cfa6) | expr | top500 | 0.00 | 0 | 0.00 |
 | [US Equity Earnings Momentum · 63D Post-Earnings Drift · Top 500](https://data.finzdata.com/s/us-equity-earnings-momentum-63d-post-earnings-drift-top-500-c5914c) | expr | top500 | 0.00 | 0 | 0.00 |
+| [US Equity EBITDA/EV Value · 12M Momentum Confirmation · Top 1000](https://data.finzdata.com/s/us-equity-ebitda-ev-value-12m-momentum-confirmation-top-1000-c4a8a1) | expr | top1000 | 0.00 | 0 | 0.00 |
+| [US Equity Low-Leverage Momentum · 12M Skip 1M · Top 500](https://data.finzdata.com/s/us-equity-low-leverage-momentum-12m-skip-1m-top-500-9e5190) | expr | top500 | 0.00 | 0 | 0.00 |
 | [US Equity Low-Leverage Momentum · Delevered 12M Winners · Top 500](https://data.finzdata.com/s/us-equity-low-leverage-momentum-delevered-12m-winners-top-50-d16a73) | expr | top500 | 0.00 | 0 | 0.00 |
+| [US Equity Quality-Momentum · ROE + 6M Momentum · Top 1000](https://data.finzdata.com/s/us-equity-quality-momentum-roe-6m-momentum-top-1000-7e524c) | expr | top1000 | 0.00 | 0 | 0.00 |
 | [US Equity Quality-Momentum · ROE + 6M Momentum · Top 1000](https://data.finzdata.com/s/us-equity-quality-momentum-roe-6m-momentum-top-1000-a3db2b) | expr | top1000 | 0.00 | 0 | 0.00 |
+| [US Equity Residual Momentum · 12M Momentum Orthogonal to Size/Value · Top 500](https://data.finzdata.com/s/us-equity-residual-momentum-12m-momentum-orthogonal-to-size-4fa586) | expr | top500 | 0.00 | 0 | 0.00 |
+| [US Equity Sales Yield Momentum · 9M Skip 1M · Top 3000](https://data.finzdata.com/s/us-equity-sales-yield-momentum-9m-skip-1m-top-3000-424150) | expr | top3000 | 0.00 | 0 | 0.00 |
+| [US Equity Seasonal Momentum · Nov-Apr 6M Momentum · Top 500](https://data.finzdata.com/s/us-equity-seasonal-momentum-nov-apr-6m-momentum-top-500-638ae3) | momentum | top500 | 0.00 | 0 | 0.00 |
 | [US Equity Short-Term Reversal · 5D Losers · Top 1000 Liquid](https://data.finzdata.com/s/us-equity-short-term-reversal-5d-losers-top-1000-liquid-fcc7aa) | momentum | top1000 | 0.00 | 0 | 0.00 |
 | [US Equity Small-Cap Momentum · 9M Momentum · Microcap Universe](https://data.finzdata.com/s/us-equity-small-cap-momentum-9m-momentum-microcap-universe-72ba7c) | momentum | top3000 | 0.00 | 0 | 0.00 |
+| [US Equity Small-Cap Momentum · 9M Skip 1M · Top 1000](https://data.finzdata.com/s/us-equity-small-cap-momentum-9m-skip-1m-top-1000-abf437) | expr | top1000 | 0.00 | 0 | 0.00 |
+| [US Equity Value-Momentum Blend · 12M Momentum + Earnings Yield · Top 500](https://data.finzdata.com/s/us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-16e714) | expr | top500 | 0.00 | 0 | 0.00 |
 | [US Equity Value-Momentum Blend · 12M Momentum + Earnings Yield · Top 500](https://data.finzdata.com/s/us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-9849cb) | expr | top500 | 0.00 | 1 | 0.00 |
 | [US Large Cap 20/100 MA Cross Trend Filter](https://data.finzdata.com/s/us-large-cap-20-100-ma-cross-trend-filter-06d027) | ma_cross | top500 | 0.00 | 23 | -2.10 |
 | [US Low Leverage Quality · book-to-market minus leverage](https://data.finzdata.com/s/us-low-leverage-quality-book-to-market-minus-leverage-ad26f9) | expr | top500 | 0.00 | 17 | -8.86 |

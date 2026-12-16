@@ -1,0 +1,25 @@
+{
+  "description": "The Halloween effect (stronger returns Nov-Apr) combined with momentum captures seasonal institutional rebalancing and tax-loss selling flows; strategy only trades Nov-Apr, holds cash May-Oct. Falsified if forward Sharpe during active months is not >1.0 or if annualized return including cash months is negative.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-equity-seasonal-momentum-nov-apr-6m-momentum-top-500-638ae3",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "lookback": 126,
+      "skip": 21,
+      "type": "momentum"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "US Equity Seasonal Momentum \u00b7 Nov-Apr 6M Momentum \u00b7 Top 500",
+  "universe": "top500"
+}

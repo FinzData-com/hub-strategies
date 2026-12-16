@@ -1,0 +1,24 @@
+{
+  "description": "EBITDA/EV is a cleaner valuation metric than book-to-market (less accounting distortion); combining with 12-month momentum confirmation avoids value traps. Falsified if forward Sharpe is not >0.7 or if the strategy loads significantly on the value factor (HML t-stat > 2) indicating it's just a value strategy.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-equity-ebitda-ev-value-12m-momentum-confirmation-top-1000-c4a8a1",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ebitda_ev) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "US Equity EBITDA/EV Value \u00b7 12M Momentum Confirmation \u00b7 Top 1000",
+  "universe": "top1000"
+}

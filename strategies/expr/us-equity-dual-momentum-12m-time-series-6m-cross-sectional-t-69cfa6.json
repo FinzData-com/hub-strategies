@@ -1,0 +1,24 @@
+{
+  "description": "Dual momentum requires both positive absolute 12-month trend (time-series) and top cross-sectional 6-month rank; this filters out momentum stocks in downtrends and reduces crash risk. Falsified if the time-series filter reduces returns more than it reduces drawdown (Calmar ratio not improved) or forward Sharpe < 0.6.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-equity-dual-momentum-12m-time-series-6m-cross-sectional-t-69cfa6",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(ret(252) > 0, rank(ret(126) - ret(21)), -999)",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "US Equity Dual Momentum \u00b7 12M Time-Series + 6M Cross-Sectional \u00b7 Top 500",
+  "universe": "top500"
+}

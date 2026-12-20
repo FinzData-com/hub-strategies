@@ -2,9 +2,9 @@
   "description": "Momentum is more sustainable in companies with low leverage as they are less prone to credit shocks; falsified if leverage rank negatively correlates with returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 36,
-  "forward_return": -0.0992107092518435,
-  "forward_sharpe": -1.1851735656200952,
+  "forward_days": 40,
+  "forward_return": -0.07934072076380505,
+  "forward_sharpe": -0.8267017591653208,
   "slug": "low-leverage-momentum-top-500-286635",
   "spec": {
     "costs_bps": 5,

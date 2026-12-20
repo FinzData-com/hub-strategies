@@ -2,8 +2,8 @@
   "description": "Momentum is stronger in smaller, less-analyzed stocks due to slower information diffusion and higher limits to arbitrage; restricting to smaller half of top 1000 should capture this premium. Falsified if forward Sharpe is not higher than large-cap momentum (top 500) after costs, or if turnover exceeds 300% annually.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": 0.0272634068830655,
   "forward_sharpe": 0.0,
   "slug": "us-equity-small-cap-momentum-9m-skip-1m-top-1000-abf437",
   "spec": {

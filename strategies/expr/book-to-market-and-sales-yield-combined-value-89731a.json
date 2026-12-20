@@ -2,9 +2,9 @@
   "description": "Value premium persists because investors overpay for growth and underreact to distress, so combining book-to-market with sales yield should capture mispricing, falsified if forward Sharpe remains negative over full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.03352299999999997,
-  "forward_sharpe": -3.45360825944502,
+  "forward_days": 34,
+  "forward_return": -0.09328800000000004,
+  "forward_sharpe": -2.895016195824598,
   "slug": "book-to-market-and-sales-yield-combined-value-89731a",
   "spec": {
     "costs_bps": 10,

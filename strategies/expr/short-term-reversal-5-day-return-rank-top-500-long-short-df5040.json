@@ -1,0 +1,24 @@
+{
+  "description": "Liquidity provision and overreaction drive short-term mean reversion; falsified if forward Sharpe is not positive after 30 bps costs at weekly rebalance.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5-day-return-rank-top-500-long-short-df5040",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "W",
+    "side": "long_short",
+    "signal": {
+      "expr": "-rank(ret(5))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 50,
+    "universe": "top500"
+  },
+  "title": "Short-Term Reversal \u00b7 5-day return rank \u00b7 Top 500 \u00b7 long_short",
+  "universe": "top500"
+}

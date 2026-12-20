@@ -2,9 +2,9 @@
   "description": "Long\u2011term 50/200 moving\u2011average crossovers capture sustained trends and should outperform; failure to do so falsifies hypothesis.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 36,
-  "forward_return": -0.19103751676486402,
-  "forward_sharpe": -1.277024189497358,
+  "forward_days": 40,
+  "forward_return": -0.10952139901159053,
+  "forward_sharpe": -0.45775735858512084,
   "slug": "50-200-ma-cross-trend-dcbabb",
   "spec": {
     "costs_bps": 5,

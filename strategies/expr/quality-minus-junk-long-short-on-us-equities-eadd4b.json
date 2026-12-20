@@ -2,9 +2,9 @@
   "description": "Higher profitability and lower leverage should earn a risk premium because quality firms are less sensitive to macro shocks and have lower distress costs; the hypothesis is falsified if long quality minus short junk shows non-positive forward Sharpe after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": -0.010994124490126489,
-  "forward_sharpe": -2.1579067477868232,
+  "forward_days": 17,
+  "forward_return": -0.03365680543079708,
+  "forward_sharpe": -5.0171288631572155,
   "slug": "quality-minus-junk-long-short-on-us-equities-eadd4b",
   "spec": {
     "costs_bps": 20,

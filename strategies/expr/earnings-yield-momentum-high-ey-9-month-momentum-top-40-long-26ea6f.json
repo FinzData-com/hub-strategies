@@ -1,0 +1,24 @@
+{
+  "description": "High earnings yield stocks with momentum represent undervalued quality with improving fundamentals; if forward Sharpe is not positive, the hypothesis is falsified.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-yield-momentum-high-ey-9-month-momentum-top-40-long-26ea6f",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(earnings_yield) + rank(ret(189) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "Earnings yield momentum \u00b7 high EY + 9-month momentum \u00b7 top 40 \u00b7 long only",
+  "universe": "top1000"
+}

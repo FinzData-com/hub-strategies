@@ -2,9 +2,9 @@
   "description": "Leverage-constrained and lottery-seeking investors systematically overbid high-volatility names, leaving low-volatility stocks cheap per unit of risk; falsified if the lowest-vol ranks underperform the highest-vol ranks after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": -0.4094601546517147,
-  "forward_sharpe": -4.593685543454161,
+  "forward_days": 51,
+  "forward_return": -0.005386689105388975,
+  "forward_sharpe": 0.586855324496974,
   "slug": "low-volatility-63d-top-50-top-3000-long-only-da44ea",
   "spec": {
     "costs_bps": 15,

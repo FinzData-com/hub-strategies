@@ -2,9 +2,9 @@
   "description": "Very short term MA cross benefits from intraday momentum spillover, and filtering by positive 63d momentum reduces whipsaw; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 31,
-  "forward_return": -0.08731921847777202,
-  "forward_sharpe": -2.4142637184039026,
+  "forward_days": 35,
+  "forward_return": -0.020973897534712682,
+  "forward_sharpe": -0.3667885858928973,
   "slug": "ma-cross-10-30-momentum-filtered-e60b07",
   "spec": {
     "costs_bps": 20,

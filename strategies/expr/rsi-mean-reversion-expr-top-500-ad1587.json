@@ -2,9 +2,9 @@
   "description": "Extreme overbought RSI levels revert in large caps due to short-term overreaction; falsified if the contrarian long-short signal has non-positive forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": -0.0063173487315891785,
-  "forward_sharpe": -0.07578436168361208,
+  "forward_days": 35,
+  "forward_return": 0.0023509316867103003,
+  "forward_sharpe": 0.19106788528457436,
   "slug": "rsi-mean-reversion-expr-top-500-ad1587",
   "spec": {
     "costs_bps": 10,

@@ -1,0 +1,27 @@
+{
+  "description": "Synthetic QA connectivity test. Falsified if it trails its benchmark.",
+  "dsr": 0.4103,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "cv-qa-finzdata-fork-nova-finzdata-20261218t005020z-gijg4nbx-adcaad",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2026-12-14",
+    "rebalance": "W",
+    "side": "long",
+    "signal": {
+      "expr": "where(((close) > (sma(50))), rank(ret(126)), log(0))",
+      "type": "expr"
+    },
+    "start": "2026-01-02",
+    "top_n": 2,
+    "universe": [
+      "AAPL",
+      "MSFT"
+    ]
+  },
+  "title": "CV QA finzdata fork nova-finzdata-20261218T005020Z-gijg4nbx",
+  "universe": "custom"
+}

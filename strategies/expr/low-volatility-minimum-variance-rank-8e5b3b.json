@@ -2,9 +2,9 @@
   "description": "Low realized volatility stocks provide higher risk-adjusted returns due to leverage constraints and lottery preference, so ranking by inverse volatility should outperform; falsified if forward Sharpe is not greater than market.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 46,
+  "forward_return": -0.018326999999999982,
+  "forward_sharpe": -1.841898819017604,
   "slug": "low-volatility-minimum-variance-rank-8e5b3b",
   "spec": {
     "costs_bps": 10,

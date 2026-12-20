@@ -2,9 +2,9 @@
   "description": "Combining value (earnings yield) with 12-month momentum exploits complementary risk premia\u2014value captures discount-rate news, momentum captures cash-flow news\u2014yielding lower drawdowns; falsified if max drawdown > 35% or forward Sharpe < 0.3.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 22,
-  "forward_return": -0.031333227425217935,
-  "forward_sharpe": -2.2428031396035295,
+  "forward_days": 26,
+  "forward_return": 0.013465905374213882,
+  "forward_sharpe": 0.8070297919468945,
   "slug": "value-momentum-blend-12m-momentum-earnings-yield-top-1000-lo-3e459c",
   "spec": {
     "costs_bps": 25,

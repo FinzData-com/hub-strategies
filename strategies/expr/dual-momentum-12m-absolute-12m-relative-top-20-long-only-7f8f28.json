@@ -2,9 +2,9 @@
   "description": "Combining absolute (time-series) and relative (cross-sectional) momentum filters out assets in structural downtrends; falsified if dual momentum does not reduce tail risk (CVaR) versus relative momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.13744875549449653,
+  "forward_sharpe": 135.8497162613467,
   "slug": "dual-momentum-12m-absolute-12m-relative-top-20-long-only-7f8f28",
   "spec": {
     "costs_bps": 15,

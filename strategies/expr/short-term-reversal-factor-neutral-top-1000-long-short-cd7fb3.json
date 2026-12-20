@@ -2,9 +2,9 @@
   "description": "Monthly reversal (lag 1-month return) orthogonalized to size and value captures liquidity provision premium; falsified if forward Sharpe < 0.15 after factor neutralization.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": -0.03429505362401064,
-  "forward_sharpe": -2.3796909084142843,
+  "forward_days": 51,
+  "forward_return": -0.0965169849196107,
+  "forward_sharpe": -4.7311482101129485,
   "slug": "short-term-reversal-factor-neutral-top-1000-long-short-cd7fb3",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong momentum outperform due to persistent profitability and investor underreaction; falsified if forward Sharpe < 0.25 or max drawdown > 35%.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": -0.06981231078078842,
-  "forward_sharpe": -3.351184567309125,
+  "forward_days": 50,
+  "forward_return": -0.10205024058686751,
+  "forward_sharpe": -1.9974477001900577,
   "slug": "quality-momentum-top-1000-long-only-7d1e3c",
   "spec": {
     "costs_bps": 10,

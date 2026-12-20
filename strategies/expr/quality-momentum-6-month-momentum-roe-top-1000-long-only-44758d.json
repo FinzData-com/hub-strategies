@@ -1,0 +1,24 @@
+{
+  "description": "High ROE firms with strong intermediate momentum benefit from persistent profitability and investor underreaction; falsified if forward Sharpe remains negative after 20 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-momentum-6-month-momentum-roe-top-1000-long-only-44758d",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(126) - ret(21)) + rank(roe)",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Quality-Momentum \u00b7 6-month momentum + ROE \u00b7 Top 1000 \u00b7 long only",
+  "universe": "top1000"
+}

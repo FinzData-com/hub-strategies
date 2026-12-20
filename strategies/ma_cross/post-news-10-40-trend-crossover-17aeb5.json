@@ -2,9 +2,9 @@
   "description": "A 10/40-day crossover should capture delayed market reactions to earnings and analyst news; falsified if crossover portfolios do not outperform buy-and-hold or if their advantage disappears after one week.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 47,
-  "forward_return": 0.04769747525862411,
-  "forward_sharpe": 2.394523367257476,
+  "forward_days": 51,
+  "forward_return": -0.04154330028895503,
+  "forward_sharpe": -0.5638516901853251,
   "slug": "post-news-10-40-trend-crossover-17aeb5",
   "spec": {
     "costs_bps": 20,

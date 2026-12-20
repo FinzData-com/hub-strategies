@@ -2,9 +2,9 @@
   "description": "High EBITDA-to-EV identifies cheap operating cash flow and high ROE identifies efficient capital use; falsified if the forward spread is non-positive or if the profitability leg adds no diversification.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": 0.026204260189335082,
-  "forward_sharpe": 1.5039935241041058,
+  "forward_days": 51,
+  "forward_return": 0.05547018651763058,
+  "forward_sharpe": 2.0171630850778297,
   "slug": "factor-ebitda-ev-roe-monthly-top-1000-l-s-f9f693",
   "spec": {
     "costs_bps": 15,

@@ -1,0 +1,24 @@
+{
+  "description": "Risk-adjusted momentum (momentum divided by trailing volatility) isolates compensation for systematic risk vs. behavioral effects; falsified if risk-adjusted version underperforms raw momentum in forward period.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-vol-momentum-9m-momentum-12m-vol-top-25-long-82afc9",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "(ret(189) - ret(21)) / vol(252)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 25,
+    "universe": "top500"
+  },
+  "title": "Low-Vol Momentum \u00b7 9m momentum / 12m vol \u00b7 top 25 long",
+  "universe": "top500"
+}

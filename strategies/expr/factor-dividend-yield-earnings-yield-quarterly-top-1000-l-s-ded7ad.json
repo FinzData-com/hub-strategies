@@ -2,9 +2,9 @@
   "description": "Dividend commitments can reveal cash-flow confidence and disciplined allocation, while earnings yield captures undervaluation; falsified if the forward spread is non-positive or payout strength adds no benefit.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": 0.061137937911830864,
-  "forward_sharpe": 1.8124558439136604,
+  "forward_days": 51,
+  "forward_return": 0.018175210757653604,
+  "forward_sharpe": 0.5698194602967857,
   "slug": "factor-dividend-yield-earnings-yield-quarterly-top-1000-l-s-ded7ad",
   "spec": {
     "costs_bps": 15,

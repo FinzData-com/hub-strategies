@@ -2,9 +2,9 @@
   "description": "Oversold large-cap stocks (RSI<30) outperform over the next month due to mean reversion; if annualized Sharpe remains below 0.5 after costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 36,
-  "forward_return": -0.019680675636749245,
-  "forward_sharpe": -0.12919693472166816,
+  "forward_days": 40,
+  "forward_return": -0.07767484772707356,
+  "forward_sharpe": -0.9241420084547554,
   "slug": "rsi-mean-reversion-top500-long-only-37855a",
   "spec": {
     "costs_bps": 15,

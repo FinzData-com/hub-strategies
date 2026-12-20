@@ -2,9 +2,9 @@
   "description": "Volume weighted moving average cross should capture persistent supply demand imbalance in liquid stocks; falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 20,
-  "forward_return": -0.038414967921627574,
-  "forward_sharpe": -1.6547348937737556,
+  "forward_days": 24,
+  "forward_return": -0.055446750517865295,
+  "forward_sharpe": -2.164410002884903,
   "slug": "ma-cross-20-100-volume-weighted-close-trend-fe91cc",
   "spec": {
     "costs_bps": 10,

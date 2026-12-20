@@ -1,0 +1,24 @@
+{
+  "description": "Post-earnings announcement drift reflects slow information diffusion; falsified if standardized unexpected earnings (SUE) shows zero forward alpha after 2015.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "earnings-momentum-4-qtr-earnings-surprise-top-25-long-2d2fc7",
+  "spec": {
+    "costs_bps": 25,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "zscore(earnings_yield - lag(earnings_yield, 63))",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 25,
+    "universe": "top500"
+  },
+  "title": "Earnings Momentum \u00b7 4-qtr earnings surprise \u00b7 top 25 long",
+  "universe": "top500"
+}

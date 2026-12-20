@@ -2,9 +2,9 @@
   "description": "High ROE firms exhibit more persistent momentum because profitable firms sustain competitive advantages; falsified if forward Sharpe is not higher than the unfiltered 126d skip 21 momentum strategy (currently 0.899).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": -0.033899430712239664,
-  "forward_sharpe": -17.324896170628428,
+  "forward_days": 10,
+  "forward_return": -0.03922020566240625,
+  "forward_sharpe": -7.7087088275146085,
   "slug": "quality-momentum-126d-skip-21-roe-filter-top-500-long-only-0b1d65",
   "spec": {
     "costs_bps": 20,

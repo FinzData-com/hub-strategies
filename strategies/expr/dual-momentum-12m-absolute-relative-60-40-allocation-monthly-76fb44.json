@@ -2,9 +2,9 @@
   "description": "Dual momentum combines absolute trend-following with relative strength; reduces drawdowns by moving to cash when both signals negative. Falsified if risk-adjusted returns do not exceed buy-and-hold 60/40 after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": -0.03130086788048181,
-  "forward_sharpe": -7.111687196174937,
+  "forward_days": 11,
+  "forward_return": -0.0009478795289783459,
+  "forward_sharpe": 0.032847578103814175,
   "slug": "dual-momentum-12m-absolute-relative-60-40-allocation-monthly-76fb44",
   "spec": {
     "costs_bps": 5,

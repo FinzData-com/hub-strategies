@@ -1,0 +1,24 @@
+{
+  "description": "High ROE firms with strong intermediate momentum benefit from persistent profitability and investor underreaction; falsified if forward Sharpe < 0.2 after 2018 when quality factor weakened.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-momentum-6m-momentum-roe-top-30-long-977baf",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(126) - ret(21)) + rank(roe)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Quality-Momentum \u00b7 6m momentum + ROE \u00b7 top 30 long",
+  "universe": "top500"
+}

@@ -2,9 +2,9 @@
   "description": "High dividend yield with momentum captures quality income compounders; if dual sort adds no alpha over high yield alone, the dividend-momentum synergy is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 35,
-  "forward_return": -0.0990248849987222,
-  "forward_sharpe": -3.719285459644513,
+  "forward_days": 39,
+  "forward_return": -0.1050364969332992,
+  "forward_sharpe": -3.3529395940611275,
   "slug": "dividend-yield-momentum-top-500-long-only-690adf",
   "spec": {
     "costs_bps": 10,

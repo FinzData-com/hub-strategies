@@ -2,9 +2,9 @@
   "description": "Risk adjusted momentum should select higher Sharpe opportunities and persist, falsified if forward Sharpe does not exceed raw momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.07213000000000003,
-  "forward_sharpe": -2.1151077853255056,
+  "forward_days": 30,
+  "forward_return": -0.06602200000000003,
+  "forward_sharpe": -1.8765793461652338,
   "slug": "volatility-adjusted-momentum-rank-ret126-vol126-5d0b91",
   "spec": {
     "costs_bps": 10,

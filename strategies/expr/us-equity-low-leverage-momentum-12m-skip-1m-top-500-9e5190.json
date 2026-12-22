@@ -2,9 +2,9 @@
   "description": "Low-leverage firms have less distress risk and more operational flexibility; combining with 12-month momentum should reduce crash risk during market stress when high-leverage momentum stocks reverse violently. Falsified if maximum drawdown exceeds 25% or Sortino ratio is not meaningfully higher than standard momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.04343800632667216,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.0536214036715541,
+  "forward_sharpe": 17.730582410855625,
   "slug": "us-equity-low-leverage-momentum-12m-skip-1m-top-500-9e5190",
   "spec": {
     "costs_bps": 20,

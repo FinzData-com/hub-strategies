@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with strong 12-month momentum skipping 1 month combine income and momentum premia; falsified if forward Sharpe <= 0 or higher turnover than non-dividend momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.12743903219990493,
-  "forward_sharpe": -2.6210097454482115,
+  "forward_days": 52,
+  "forward_return": -0.11358390073723923,
+  "forward_sharpe": -2.2472454646986266,
   "slug": "dividend-yield-momentum-12m-skip-1m-top-50-top-1000-long-onl-88d492",
   "spec": {
     "costs_bps": 10,

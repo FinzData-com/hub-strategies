@@ -2,9 +2,9 @@
   "description": "Intermediate moving-average crossovers balance signal responsiveness against whipsaw risk; the strategy is falsified if frequent false signals degrade net performance below a passive benchmark.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.06788852547967505,
-  "forward_sharpe": -2.9860942866466744,
+  "forward_days": 52,
+  "forward_return": -0.06903904220738444,
+  "forward_sharpe": -3.010229285923395,
   "slug": "intermediate-trend-crossover-20-100-top-1000-long-short-25675f",
   "spec": {
     "costs_bps": 10,

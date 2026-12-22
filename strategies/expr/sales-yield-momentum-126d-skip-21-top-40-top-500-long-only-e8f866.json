@@ -2,9 +2,9 @@
   "description": "High sales yield (revenue/price) combined with 6-month momentum skipping 1 month identifies undervalued trending stocks less prone to accounting manipulation; falsified if forward Sharpe does not beat sales yield or momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.0616547459467921,
-  "forward_sharpe": -1.5071342920087207,
+  "forward_days": 39,
+  "forward_return": -0.047729518702973484,
+  "forward_sharpe": -1.096834315028515,
   "slug": "sales-yield-momentum-126d-skip-21-top-40-top-500-long-only-e8f866",
   "spec": {
     "costs_bps": 10,

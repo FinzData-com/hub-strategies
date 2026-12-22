@@ -2,9 +2,9 @@
   "description": "Combining a 15\u2011fast/45\u2011slow MA cross with a filter for high 252\u2011day return and low 21\u2011day volatility should capture strong, low\u2011risk trends; if returns are negative, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 39,
-  "forward_return": -0.13268384318995197,
-  "forward_sharpe": -1.5350593238651673,
+  "forward_days": 40,
+  "forward_return": -0.11252235540241684,
+  "forward_sharpe": -1.2169378626445175,
   "slug": "high-return-low-vol-ma-cross-28771e",
   "spec": {
     "costs_bps": 5,

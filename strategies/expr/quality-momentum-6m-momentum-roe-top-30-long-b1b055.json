@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable trends less prone to reversal; falsified if forward Sharpe <= 0 indicating quality filter degrades momentum returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": -0.010178505105333135,
-  "forward_sharpe": -3.7522215844522413,
+  "forward_days": 5,
+  "forward_return": 0.0017626419502558832,
+  "forward_sharpe": 0.5871892338002149,
   "slug": "quality-momentum-6m-momentum-roe-top-30-long-b1b055",
   "spec": {
     "costs_bps": 20,

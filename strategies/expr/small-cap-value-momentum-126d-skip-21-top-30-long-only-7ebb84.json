@@ -2,9 +2,9 @@
   "description": "Combining value and momentum factors in small-cap stocks exploits limits-to-arbitrage where mispricing persists longer due to lower institutional coverage and higher transaction costs; falsified if forward Sharpe does not exceed the standalone momentum 126d skip 21 top 20 strategy (currently 1.19) by at least 0.2 after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": -0.013278104161917326,
-  "forward_sharpe": -0.918740692665698,
+  "forward_days": 12,
+  "forward_return": 0.007237583914571966,
+  "forward_sharpe": 0.6629838953111012,
   "slug": "small-cap-value-momentum-126d-skip-21-top-30-long-only-7ebb84",
   "spec": {
     "costs_bps": 30,

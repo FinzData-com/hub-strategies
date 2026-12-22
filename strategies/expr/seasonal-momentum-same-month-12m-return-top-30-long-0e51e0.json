@@ -2,9 +2,9 @@
   "description": "Returns in the same calendar month exhibit persistence due to institutional window-dressing and tax-loss selling cycles; falsified if forward Sharpe not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.12250461852744832,
-  "forward_sharpe": 18.13536172901677,
+  "forward_days": 5,
+  "forward_return": 0.12786113861412862,
+  "forward_sharpe": 14.755978218447927,
   "slug": "seasonal-momentum-same-month-12m-return-top-30-long-0e51e0",
   "spec": {
     "costs_bps": 20,

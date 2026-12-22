@@ -2,9 +2,9 @@
   "description": "A medium-slow crossover filters noise while retaining persistent trend exposure; falsified if the forward long-short spread is non-positive or slower confirmation does not improve turnover-adjusted performance.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 40,
-  "forward_return": -0.055625762155244174,
-  "forward_sharpe": -2.423998594526909,
+  "forward_days": 41,
+  "forward_return": -0.053467579978508706,
+  "forward_sharpe": -2.2911120802101324,
   "slug": "ma-cross-40-160-monthly-top-500-long-short-2debfa",
   "spec": {
     "costs_bps": 15,

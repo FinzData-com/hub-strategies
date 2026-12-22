@@ -2,9 +2,9 @@
   "description": "Dividend paying stocks with momentum exhibit lower volatility and higher risk-adjusted returns; falsified if dividend yield rank is uncorrelated with returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.13759555859522743,
-  "forward_sharpe": -3.6405440651986622,
+  "forward_days": 52,
+  "forward_return": -0.12800099551430655,
+  "forward_sharpe": -3.2860012049649283,
   "slug": "dividend-yield-momentum-top-1000-4e9063",
   "spec": {
     "costs_bps": 5,

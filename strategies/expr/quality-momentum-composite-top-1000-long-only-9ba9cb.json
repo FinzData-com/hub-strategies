@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable growth persistence; if the composite rank does not yield higher risk-adjusted returns than momentum alone net of costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 49,
-  "forward_return": -0.10451721382830292,
-  "forward_sharpe": -1.4839110208382393,
+  "forward_days": 50,
+  "forward_return": -0.0961537697111352,
+  "forward_sharpe": -1.3255068454568817,
   "slug": "quality-momentum-composite-top-1000-long-only-9ba9cb",
   "spec": {
     "costs_bps": 10,

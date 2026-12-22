@@ -2,9 +2,9 @@
   "description": "High book equity relative to market value predicts higher returns: the classic value premium. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 48,
-  "forward_return": -0.03127885537209141,
-  "forward_sharpe": -0.7994437192155505,
+  "forward_days": 49,
+  "forward_return": -0.03221400247867956,
+  "forward_sharpe": -0.8181041250045633,
   "slug": "value-book-to-market-top-50-of-the-top-500-after-fama-french-5fa648",
   "spec": {
     "costs_bps": 10,

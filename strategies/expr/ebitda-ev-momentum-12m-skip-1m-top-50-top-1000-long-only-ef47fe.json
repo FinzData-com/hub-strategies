@@ -2,9 +2,9 @@
   "description": "Enterprise value multiples combined with momentum capture value in capital-intensive industries where earnings are distorted; falsified if forward Sharpe ratio is not significantly different from zero after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.09022624607726215,
-  "forward_sharpe": -1.5082698603771918,
+  "forward_days": 51,
+  "forward_return": -0.07853439559342845,
+  "forward_sharpe": -1.2616553836857907,
   "slug": "ebitda-ev-momentum-12m-skip-1m-top-50-top-1000-long-only-ef47fe",
   "spec": {
     "costs_bps": 10,

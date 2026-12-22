@@ -2,9 +2,9 @@
   "description": "Momentum is more sustainable in companies with low leverage due to lower bankruptcy risk during volatility; falsified if leverage has no correlation with momentum persistence.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.03888387830338913,
-  "forward_sharpe": -1.486748065979393,
+  "forward_days": 51,
+  "forward_return": -0.025597764891082453,
+  "forward_sharpe": -0.907873430087647,
   "slug": "low-leverage-momentum-top-3000-7a7285",
   "spec": {
     "costs_bps": 10,

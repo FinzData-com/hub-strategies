@@ -2,9 +2,9 @@
   "description": "Enterprise value to EBITDA and leverage interact through financial distress risk; the strategy is falsified if leverage destroys the EBITDA yield premium in joint rankings.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.06164406956647328,
-  "forward_sharpe": -1.9806667371637021,
+  "forward_days": 52,
+  "forward_return": -0.04953112602945864,
+  "forward_sharpe": -1.516739296699048,
   "slug": "cheap-low-leverage-screen-top-1000-long-only-5784e7",
   "spec": {
     "costs_bps": 15,

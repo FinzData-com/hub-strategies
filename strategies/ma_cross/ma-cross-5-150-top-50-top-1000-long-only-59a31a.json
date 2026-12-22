@@ -2,9 +2,9 @@
   "description": "A slow average filters multi-month trend noise while a fast average times entries, capturing drift that passive holders forgo; falsified if the crossover rule fails to separate from the universe after costs over the full sample.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.12790345497675604,
-  "forward_sharpe": -1.7695842543170084,
+  "forward_days": 52,
+  "forward_return": -0.11357395056885045,
+  "forward_sharpe": -1.5082220190247437,
   "slug": "ma-cross-5-150-top-50-top-1000-long-only-59a31a",
   "spec": {
     "costs_bps": 20,

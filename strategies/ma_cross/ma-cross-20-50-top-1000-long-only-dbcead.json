@@ -2,9 +2,9 @@
   "description": "Faster MA cross (20/50) captures intermediate trend changes with less lag than 50/200; if increased turnover from faster signals erodes all alpha vs slower cross after costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.05237772591533041,
-  "forward_sharpe": -2.212124860932394,
+  "forward_days": 52,
+  "forward_return": -0.04566639062460798,
+  "forward_sharpe": -1.872518430000531,
   "slug": "ma-cross-20-50-top-1000-long-only-dbcead",
   "spec": {
     "costs_bps": 5,

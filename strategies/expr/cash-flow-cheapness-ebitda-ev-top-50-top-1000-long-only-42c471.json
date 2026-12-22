@@ -2,9 +2,9 @@
   "description": "Cash-flow-based valuation is harder to manipulate than accrual-based earnings, so cheap EBITDA/EV firms are systematically mispriced; falsified if the ebitda_ev spread collapses once book_to_market is included, meaning it merely proxies generic value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.05084873850143523,
-  "forward_sharpe": -1.6639463269747836,
+  "forward_days": 51,
+  "forward_return": -0.03280602265755428,
+  "forward_sharpe": -0.9782325969230955,
   "slug": "cash-flow-cheapness-ebitda-ev-top-50-top-1000-long-only-42c471",
   "spec": {
     "costs_bps": 20,

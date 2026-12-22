@@ -2,9 +2,9 @@
   "description": "Using 50/200-day moving average cross as a trend filter for top 500 universe reduces whipsaws in sideways markets; falsified if forward Sharpe <= 0 or underperforms buy-and-hold on risk-adjusted basis.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 40,
-  "forward_return": -0.04891399733426138,
-  "forward_sharpe": -2.7488576628060337,
+  "forward_days": 41,
+  "forward_return": -0.04302690711134427,
+  "forward_sharpe": -2.3416256211080375,
   "slug": "ma-cross-50-200-trend-filter-top-500-long-only-c1f3c4",
   "spec": {
     "costs_bps": 5,

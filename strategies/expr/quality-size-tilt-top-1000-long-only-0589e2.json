@@ -2,9 +2,9 @@
   "description": "High return on equity paired with small market capitalization reflects limited analyst coverage and neglected firm risk; the strategy is falsified if quality and size do not jointly predict cross-sectional returns after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.03955460594495164,
-  "forward_sharpe": -0.9096271410661302,
+  "forward_days": 52,
+  "forward_return": -0.025393444865558057,
+  "forward_sharpe": -0.5279655507707507,
   "slug": "quality-size-tilt-top-1000-long-only-0589e2",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Smaller stocks (low log_mcap) with strong 6-month momentum outperform due to neglected firm effect; fails if forward Sharpe < 0.3 or max drawdown > 35%.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.06429726260411084,
-  "forward_sharpe": -1.4957341545638334,
+  "forward_days": 51,
+  "forward_return": -0.04957503692521803,
+  "forward_sharpe": -1.0875985823792143,
   "slug": "small-cap-momentum-top-3000-long-only-aebca2",
   "spec": {
     "costs_bps": 20,

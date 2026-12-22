@@ -2,9 +2,9 @@
   "description": "Value entry timed by oversold RSI improves risk adjusted returns because mean reversion tempers value traps; falsified if RSI filtered earnings yield underperforms unfiltered value in forward period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 22,
-  "forward_return": -0.012046156764665472,
-  "forward_sharpe": -0.8324344697563958,
+  "forward_days": 23,
+  "forward_return": -0.00973482973587636,
+  "forward_sharpe": -0.6412979915078505,
   "slug": "us-small-cap-earnings-yield-with-rsi-filter-55a44b",
   "spec": {
     "costs_bps": 25,

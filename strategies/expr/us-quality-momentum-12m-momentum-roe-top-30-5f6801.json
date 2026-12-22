@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong momentum represent profitable growth persistence; if the strategy does not outperform a momentum-only control with similar turnover, the quality screen adds no economic value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": 0.026102658418324598,
-  "forward_sharpe": 1.6278797589838825,
+  "forward_days": 13,
+  "forward_return": 0.03327107268254226,
+  "forward_sharpe": 1.938296463946917,
   "slug": "us-quality-momentum-12m-momentum-roe-top-30-5f6801",
   "spec": {
     "costs_bps": 20,

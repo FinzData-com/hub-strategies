@@ -2,9 +2,9 @@
   "description": "High profitability and low leverage should earn a risk-adjusted premium because quality firms are less sensitive to distress and value firms are mean-reverting, and the effect would be falsified by a persistently negative forward Sharpe over multiple years.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": -0.025002931265644124,
-  "forward_sharpe": -0.2234250587956674,
+  "forward_days": 28,
+  "forward_return": -0.017547830608530823,
+  "forward_sharpe": -0.08037517630492565,
   "slug": "us-quality-value-composite-factor-long-only-a8a3ad",
   "spec": {
     "costs_bps": 10,

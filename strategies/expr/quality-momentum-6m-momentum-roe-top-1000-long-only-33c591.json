@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum benefit from persistent profitability and investor underreaction; falsified if the quality screen adds no alpha over pure momentum after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 16,
-  "forward_return": -0.002910192839787551,
-  "forward_sharpe": -0.17078553568429744,
+  "forward_days": 17,
+  "forward_return": 0.009690457475570957,
+  "forward_sharpe": 0.8907984968141182,
   "slug": "quality-momentum-6m-momentum-roe-top-1000-long-only-33c591",
   "spec": {
     "costs_bps": 20,

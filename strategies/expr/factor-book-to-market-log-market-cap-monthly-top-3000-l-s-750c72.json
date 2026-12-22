@@ -2,9 +2,9 @@
   "description": "Small firms with cheap book equity may earn a size premium, but the signal must avoid severe distress; falsified if the forward spread is non-positive or disappears after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.038231866877946,
-  "forward_sharpe": -1.2842004385682335,
+  "forward_days": 52,
+  "forward_return": -0.036669448778894664,
+  "forward_sharpe": -1.2149508450498112,
   "slug": "factor-book-to-market-log-market-cap-monthly-top-3000-l-s-750c72",
   "spec": {
     "costs_bps": 20,

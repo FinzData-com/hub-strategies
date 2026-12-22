@@ -2,9 +2,9 @@
   "description": "Shorter-term 20/50 MA cross captures intermediate trends with faster turnover; higher frequency reduces lag but increases whipsaw risk. Falsified if higher turnover costs erode all alpha versus 50/200 cross or if forward Sharpe remains zero after 12 months live tracking.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 48,
-  "forward_return": -0.024554903036462128,
-  "forward_sharpe": -2.563570213652441,
+  "forward_days": 49,
+  "forward_return": -0.021100448969109786,
+  "forward_sharpe": -2.1367221838781822,
   "slug": "ma-cross-20-50-top-1000-long-only-18f823",
   "spec": {
     "costs_bps": 5,

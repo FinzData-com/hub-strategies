@@ -2,9 +2,9 @@
   "description": "High ROE firms sustain momentum longer due to competitive moats and earnings consistency; falsified if quality-momentum combo does not outperform pure momentum on risk-adjusted forward returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 3,
-  "forward_return": 0.06051480821060373,
-  "forward_sharpe": 119.72592772293015,
+  "forward_days": 4,
+  "forward_return": 0.06901320897978325,
+  "forward_sharpe": 27.75955880310196,
   "slug": "quality-momentum-roe-12m-skip-1m-top-40-long-only-bd542f",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "A 20-day moving average crossing above 200-day indicates bullish trend; applied to top 500 stocks, it should generate positive returns; if it fails, hypothesis falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 39,
-  "forward_return": -0.13267694063926938,
-  "forward_sharpe": -1.1822982837375275,
+  "forward_days": 40,
+  "forward_return": -0.11684085183435677,
+  "forward_sharpe": -0.9756193842406163,
   "slug": "ma-cross-20-200-on-top-500-2e8b7b",
   "spec": {
     "costs_bps": 5,

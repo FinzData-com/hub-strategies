@@ -2,9 +2,9 @@
   "description": "High dividend yield signals both undervaluation and management confidence in future cash flows; falsified if yield-ranked portfolios fail to beat the equal-weighted universe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.08241082044298498,
-  "forward_sharpe": -2.846664000991786,
+  "forward_days": 51,
+  "forward_return": -0.07526016601755525,
+  "forward_sharpe": -2.5306770895734876,
   "slug": "dividend-yield-value-top1000-long-only-c29628",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Momentum in factor exposures persists because investor underreaction to fundamental news is slow, so a 252 day lookback with skip should capture trend, falsified if forward Sharpe is negative after costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 27,
-  "forward_return": 0.05861836101668283,
-  "forward_sharpe": 2.4304976459208705,
+  "forward_days": 28,
+  "forward_return": 0.054993148097855826,
+  "forward_sharpe": 2.2439972974222835,
   "slug": "factor-momentum-252d-skip-63-long-short-bea594",
   "spec": {
     "costs_bps": 20,

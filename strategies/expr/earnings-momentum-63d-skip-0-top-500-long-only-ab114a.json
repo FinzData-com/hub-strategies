@@ -2,9 +2,9 @@
   "description": "Stocks with accelerating earnings momentum (sales yield improvement) combined with price momentum reflect fundamental inflection points that markets underreact to; falsified if forward Sharpe \u2264 0.15 after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": -0.018673436476236982,
-  "forward_sharpe": -2.946900784852164,
+  "forward_days": 10,
+  "forward_return": 0.00047771378959904354,
+  "forward_sharpe": 0.15791911198325292,
   "slug": "earnings-momentum-63d-skip-0-top-500-long-only-ab114a",
   "spec": {
     "costs_bps": 20,

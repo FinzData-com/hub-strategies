@@ -2,9 +2,9 @@
   "description": "High ROE stocks with positive momentum exhibit stronger persistence due to fundamental backing; falsified if ROE rank does not improve the forward Sharpe ratio.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.09479581171034057,
-  "forward_sharpe": -1.8882933375864561,
+  "forward_days": 52,
+  "forward_return": -0.08439028763419498,
+  "forward_sharpe": -1.6276394529909324,
   "slug": "quality-momentum-top-1000-e3a4ec",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with momentum represent quality income trends; if the combo fails to beat high yield or momentum alone net of costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.1396365309408788,
-  "forward_sharpe": -3.738755600592484,
+  "forward_days": 52,
+  "forward_return": -0.1286724305944309,
+  "forward_sharpe": -3.327764411523071,
   "slug": "dividend-yield-momentum-top1000-long-only-5a4a55",
   "spec": {
     "costs_bps": 10,

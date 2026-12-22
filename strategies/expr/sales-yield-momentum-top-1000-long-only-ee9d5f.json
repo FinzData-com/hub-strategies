@@ -2,9 +2,9 @@
   "description": "High sales yield (low price-to-sales) with strong 9-month momentum captures value-momentum interaction; fails if information ratio vs benchmark < 0.4 forward.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.08316209586617351,
-  "forward_sharpe": -1.219762937592967,
+  "forward_days": 51,
+  "forward_return": -0.06732246260254138,
+  "forward_sharpe": -0.9256540660154945,
   "slug": "sales-yield-momentum-top-1000-long-only-ee9d5f",
   "spec": {
     "costs_bps": 12,

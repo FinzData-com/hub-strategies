@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with momentum benefit from both income demand and price trend persistence, especially in low-rate environments; falsified if the strategy does not outperform a high-dividend benchmark on a risk-adjusted basis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.11954857197729718,
-  "forward_sharpe": -2.174266078939777,
+  "forward_days": 51,
+  "forward_return": -0.10487968826600491,
+  "forward_sharpe": -1.830264026712687,
   "slug": "dividend-yield-momentum-12m-skip-1m-top-40-top-1000-long-onl-c3ea05",
   "spec": {
     "costs_bps": 10,

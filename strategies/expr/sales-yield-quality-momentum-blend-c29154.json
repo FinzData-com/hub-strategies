@@ -2,9 +2,9 @@
   "description": "Combining sales yield with recent return momentum selects profitable growers with trend confirmation, falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.07932901268670178,
-  "forward_sharpe": -2.4453212774905344,
+  "forward_days": 52,
+  "forward_return": -0.06613341729090316,
+  "forward_sharpe": -1.941848920594515,
   "slug": "sales-yield-quality-momentum-blend-c29154",
   "spec": {
     "costs_bps": 10,

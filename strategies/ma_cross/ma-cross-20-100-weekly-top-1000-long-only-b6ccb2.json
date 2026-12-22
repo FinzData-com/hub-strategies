@@ -2,9 +2,9 @@
   "description": "Medium-term trend following (20/100 SMA cross) captures persistent trends while filtering noise; weekly rebalance reduces whipsaws vs daily. Falsified if forward Sharpe < 0.2 or max drawdown > 30%.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.15662174917077765,
-  "forward_sharpe": -1.7156620737967965,
+  "forward_days": 52,
+  "forward_return": -0.1451370453157419,
+  "forward_sharpe": -1.5384452723951698,
   "slug": "ma-cross-20-100-weekly-top-1000-long-only-b6ccb2",
   "spec": {
     "costs_bps": 10,

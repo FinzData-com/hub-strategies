@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong momentum benefit from persistent competitive advantages and investor underreaction to quality improvements; falsified if forward Sharpe does not exceed 0.5 after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.01095015885623507,
-  "forward_sharpe": 1.247539310349854,
+  "forward_days": 8,
+  "forward_return": 0.020416997617156207,
+  "forward_sharpe": 2.0225426280845107,
   "slug": "quality-momentum-roe-252d-skip-21-top-50-long-only-126491",
   "spec": {
     "costs_bps": 15,

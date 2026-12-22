@@ -2,9 +2,9 @@
   "description": "Low EBITDA EV stocks with larger market cap are less prone to illiquidity and earn value premium, falsified if forward Sharpe does not exceed zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.04083345059056254,
-  "forward_sharpe": -0.27323451298758644,
+  "forward_days": 52,
+  "forward_return": -0.04267714808346501,
+  "forward_sharpe": -0.29263252804202905,
   "slug": "ebitda-ev-value-with-size-tilt-89d2f4",
   "spec": {
     "costs_bps": 10,

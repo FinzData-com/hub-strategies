@@ -2,9 +2,9 @@
   "description": "Combining value via book to market with short term momentum captures mispricing correction and behavioral anchoring, falsified if the composite underperforms a random rank signal in forward tracking.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.1147315931976336,
-  "forward_sharpe": -2.745543845999145,
+  "forward_days": 53,
+  "forward_return": -0.10591960537916933,
+  "forward_sharpe": -2.467808413124626,
   "slug": "value-momentum-composite-with-book-to-market-3b365a",
   "spec": {
     "costs_bps": 10,

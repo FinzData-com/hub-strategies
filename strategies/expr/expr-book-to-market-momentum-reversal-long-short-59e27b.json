@@ -2,9 +2,9 @@
   "description": "Value stocks that have recently underperformed may experience mean reversion while overvalued momentum stocks fade, generating long short alpha; falsified if long short forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.01241524285983786,
-  "forward_sharpe": -0.3540934734846834,
+  "forward_days": 52,
+  "forward_return": -0.01135119326274936,
+  "forward_sharpe": -0.3141420272744565,
   "slug": "expr-book-to-market-momentum-reversal-long-short-59e27b",
   "spec": {
     "costs_bps": 15,

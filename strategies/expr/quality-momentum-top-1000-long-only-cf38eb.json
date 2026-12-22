@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong 12-month momentum outperform due to persistent profitability trends; falsified if forward Sharpe < 0.15 net of 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.10395480338854723,
-  "forward_sharpe": -1.628288194557282,
+  "forward_days": 51,
+  "forward_return": -0.096837895313029,
+  "forward_sharpe": -1.4799873203170866,
   "slug": "quality-momentum-top-1000-long-only-cf38eb",
   "spec": {
     "costs_bps": 15,

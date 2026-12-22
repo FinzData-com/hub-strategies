@@ -2,9 +2,9 @@
   "description": "Microcap value-momentum combination exploits limits to arbitrage in neglected stocks; if top 100 by log_mcap * book_to_market * momentum rank fails to outperform large-cap momentum after 30bps costs, the size-dependent anomaly is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.07389861200975145,
-  "forward_sharpe": -1.6638578056753237,
+  "forward_days": 52,
+  "forward_return": -0.06388481023054382,
+  "forward_sharpe": -1.389085034545072,
   "slug": "small-cap-value-momentum-monthly-top-3000-7c9242",
   "spec": {
     "costs_bps": 30,

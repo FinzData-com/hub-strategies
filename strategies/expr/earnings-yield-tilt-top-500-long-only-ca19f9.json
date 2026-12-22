@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks outperform due to systematic undervaluation of distressed or boring firms and compensation for fundamental risk, a premium that should persist out-of-sample; falsified if forward Sharpe is not positive and statistically significant.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": -0.02149504247577705,
-  "forward_sharpe": -3.0158081675004733,
+  "forward_days": 9,
+  "forward_return": -0.010708696038014387,
+  "forward_sharpe": -1.2788757717655916,
   "slug": "earnings-yield-tilt-top-500-long-only-ca19f9",
   "spec": {
     "costs_bps": 15,

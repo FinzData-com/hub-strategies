@@ -2,7 +2,7 @@
   "description": "Low-volatility stocks with momentum outperform due to lottery aversion and constrained leverage; if forward Sharpe is not positive, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "low-volatility-momentum-6-month-momentum-bottom-20-vol-top-5-21764c",

@@ -2,9 +2,9 @@
   "description": "High earnings yields may compensate for operating risk that volatility proxies, while avoiding volatile firms should reduce crash exposure; falsified if the forward spread is non-positive or volatility adjustment adds no improvement.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": 0.0610021069902158,
-  "forward_sharpe": 0.9958028000404929,
+  "forward_days": 52,
+  "forward_return": 0.04731827934936783,
+  "forward_sharpe": 0.8032545705425691,
   "slug": "factor-earnings-yield-252d-volatility-monthly-top-1000-l-s-f7920e",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Sales yield (revenue/price) identifies unprofitable but growing firms where momentum reflects revenue traction; less manipulated than earnings, falsified if strategy underperforms earnings yield momentum during earnings manipulation cycles.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.06069601369180655,
-  "forward_sharpe": -1.6472645578448901,
+  "forward_days": 52,
+  "forward_return": -0.04509591670479529,
+  "forward_sharpe": -1.1474294013164368,
   "slug": "sales-yield-momentum-12m-skip-1m-top-40-top1000-long-only-54b519",
   "spec": {
     "costs_bps": 15,

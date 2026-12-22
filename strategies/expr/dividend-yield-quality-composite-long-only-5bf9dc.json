@@ -2,9 +2,9 @@
   "description": "Dividend paying firms with stable earnings should deliver premium returns due to lower agency costs and cash flow visibility; falsified if the composite does not produce positive forward Sharpe relative to market cap weighted benchmark.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 17,
-  "forward_return": -0.0030171700378780475,
-  "forward_sharpe": -0.11768523282079699,
+  "forward_days": 18,
+  "forward_return": 0.0050707854235476635,
+  "forward_sharpe": 0.4537476073124368,
   "slug": "dividend-yield-quality-composite-long-only-5bf9dc",
   "spec": {
     "costs_bps": 15,

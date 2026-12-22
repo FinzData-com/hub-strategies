@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12m momentum skipping 1m reflect persistent competitive advantages; if forward Sharpe does not exceed 0.3, quality does not enhance momentum profitability.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.09429015710590183,
-  "forward_sharpe": -1.8004938331513265,
+  "forward_days": 52,
+  "forward_return": -0.08583139599757172,
+  "forward_sharpe": -1.5950194162836118,
   "slug": "quality-momentum-top-1000-long-only-da6f93",
   "spec": {
     "costs_bps": 10,

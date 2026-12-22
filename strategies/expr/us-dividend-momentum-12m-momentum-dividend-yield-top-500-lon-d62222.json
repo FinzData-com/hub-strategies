@@ -2,9 +2,9 @@
   "description": "High dividend yield combined with momentum captures 'quality income' stocks with persistent cash flows; falsified if forward Sharpe is lower than momentum alone or if max drawdown exceeds 30%.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 14,
-  "forward_return": -0.045516519127410615,
-  "forward_sharpe": -3.6282532801543823,
+  "forward_days": 15,
+  "forward_return": -0.030512962377489683,
+  "forward_sharpe": -2.1555013593721246,
   "slug": "us-dividend-momentum-12m-momentum-dividend-yield-top-500-lon-d62222",
   "spec": {
     "costs_bps": 15,

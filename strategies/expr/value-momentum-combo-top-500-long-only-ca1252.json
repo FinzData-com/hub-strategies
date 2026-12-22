@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and 12-month momentum minus 1-month reversal captures both risk-premium and behavioral mispricing; falsified if forward Sharpe is not positive after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.08237927371685783,
-  "forward_sharpe": -1.548314693145262,
+  "forward_days": 39,
+  "forward_return": -0.06930506842005746,
+  "forward_sharpe": -1.2382832933266534,
   "slug": "value-momentum-combo-top-500-long-only-ca1252",
   "spec": {
     "costs_bps": 10,

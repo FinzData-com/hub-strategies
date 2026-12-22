@@ -2,9 +2,9 @@
   "description": "Combining 12-month absolute momentum (trend) with 1-month relative momentum (strength) captures both time-series and cross-sectional momentum premia; selecting stocks with positive 12m return and highest 1m momentum should outperform pure cross-sectional momentum; falsified if forward Sharpe is not higher than the best 126d skip 21 strategy (currently -3.36).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 18,
-  "forward_return": 0.08233867228708958,
-  "forward_sharpe": 3.542713697611552,
+  "forward_days": 19,
+  "forward_return": 0.10168500695460136,
+  "forward_sharpe": 4.148584746659188,
   "slug": "dual-momentum-12m-1m-top-500-long-only-308173",
   "spec": {
     "costs_bps": 20,

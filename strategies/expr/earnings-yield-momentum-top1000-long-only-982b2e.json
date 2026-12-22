@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum represent undervalued trends; if the combination fails to beat momentum-only strategies net of transaction costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.10530796373574358,
-  "forward_sharpe": -1.0766057528730961,
+  "forward_days": 45,
+  "forward_return": -0.09456612975729684,
+  "forward_sharpe": -0.9221321404440859,
   "slug": "earnings-yield-momentum-top1000-long-only-982b2e",
   "spec": {
     "costs_bps": 10,

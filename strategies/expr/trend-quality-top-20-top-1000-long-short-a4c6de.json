@@ -2,9 +2,9 @@
   "description": "Momentum earned with low volatility is more persistent than momentum from a few violent moves, so ranking on 12-month return minus volatility should beat raw momentum. Falsified if it underperforms plain momentum.",
   "dsr": 0.1641,
   "family": "expr",
-  "forward_days": 59,
-  "forward_return": 0.1721357313716967,
-  "forward_sharpe": 1.4787851092860729,
+  "forward_days": 60,
+  "forward_return": 0.14983462574858897,
+  "forward_sharpe": 1.3150560131226552,
   "slug": "trend-quality-top-20-top-1000-long-short-a4c6de",
   "spec": {
     "costs_bps": 10,

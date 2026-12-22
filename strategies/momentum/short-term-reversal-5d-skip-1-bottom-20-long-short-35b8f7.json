@@ -2,9 +2,9 @@
   "description": "Short-term reversal in liquid large-cap stocks captures liquidity provision and overreaction to noise; falsified if forward Sharpe is below 0.4 after 15 bps costs or if the strategy fails to generate positive returns in >55% of months.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 9,
-  "forward_return": -0.14508287999138736,
-  "forward_sharpe": -12.06218271589166,
+  "forward_days": 10,
+  "forward_return": -0.1456895787985122,
+  "forward_sharpe": -11.142931314582677,
   "slug": "short-term-reversal-5d-skip-1-bottom-20-long-short-35b8f7",
   "spec": {
     "costs_bps": 15,

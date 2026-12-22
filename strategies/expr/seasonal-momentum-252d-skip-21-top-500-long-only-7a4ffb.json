@@ -2,9 +2,9 @@
   "description": "Stocks exhibit persistent seasonal patterns in returns (e.g., retail in Q4), so momentum computed using only same-month returns from prior years (252-day lookback skipping most recent month) should capture this seasonality and outperform standard momentum; falsified if forward Sharpe is not higher than the best existing 252d-skip-21 momentum strategy (currently 1.68).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": 0.1304131474274266,
-  "forward_sharpe": 3.5986198494008117,
+  "forward_days": 21,
+  "forward_return": 0.13571768314049604,
+  "forward_sharpe": 3.63744642873222,
   "slug": "seasonal-momentum-252d-skip-21-top-500-long-only-7a4ffb",
   "spec": {
     "costs_bps": 20,

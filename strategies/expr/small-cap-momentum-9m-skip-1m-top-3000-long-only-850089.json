@@ -2,9 +2,9 @@
   "description": "Momentum is stronger in smaller, less efficient stocks; if top 3000 universe with market cap filter does not outperform top 500 momentum after costs, the size-momentum interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": 0.10105135207507399,
-  "forward_sharpe": 8.29362926585573,
+  "forward_days": 11,
+  "forward_return": 0.12386257304956283,
+  "forward_sharpe": 9.466938635267022,
   "slug": "small-cap-momentum-9m-skip-1m-top-3000-long-only-850089",
   "spec": {
     "costs_bps": 25,

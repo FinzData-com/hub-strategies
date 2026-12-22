@@ -2,9 +2,9 @@
   "description": "High earnings yields can reveal underpriced cash generation, while ROE and leverage distinguish productive firms from distressed ones; falsified if the forward long-short spread is non-positive or the quality terms add no improvement.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": 0.012400644722911469,
-  "forward_sharpe": 1.096037832867853,
+  "forward_days": 52,
+  "forward_return": 0.006094646271510351,
+  "forward_sharpe": 0.5347221850180187,
   "slug": "factor-earnings-yield-roe-leverage-monthly-top-1000-l-s-310740",
   "spec": {
     "costs_bps": 15,

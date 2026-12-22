@@ -2,9 +2,9 @@
   "description": "Buying top 500 stocks only when price crosses above 200-day SMA and 50-day SMA is above 200-day SMA captures persistent trends while avoiding bear markets; falsified if trend filter does not reduce max drawdown vs buy-and-hold.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 37,
-  "forward_return": -0.04858069514083374,
-  "forward_sharpe": -2.957379231495871,
+  "forward_days": 38,
+  "forward_return": -0.04245402002610188,
+  "forward_sharpe": -2.494032734013678,
   "slug": "ma-cross-50-200-trend-filter-top-500-long-only-f068e1",
   "spec": {
     "costs_bps": 5,

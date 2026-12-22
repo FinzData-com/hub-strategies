@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield that also show strong price momentum represent 'cheap winners' where fundamental improvement is confirmed by price action, reducing value trap risk; falsified if the long-short portfolio sorted on the interaction of earnings yield and 12-month momentum does not generate a positive forward Sharpe after 25 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": 0.009461663269559217,
-  "forward_sharpe": 1.1813699963109847,
+  "forward_days": 14,
+  "forward_return": -0.010533285243734203,
+  "forward_sharpe": -0.9640928358025675,
   "slug": "earnings-yield-momentum-252d-skip-21-top-1000-long-short-e3e959",
   "spec": {
     "costs_bps": 25,

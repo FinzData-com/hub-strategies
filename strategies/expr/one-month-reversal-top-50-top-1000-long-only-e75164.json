@@ -2,9 +2,9 @@
   "description": "Monthly losers bounce as liquidity-driven selling pressure unwinds and providers are compensated for bearing inventory risk; falsified if the reversal spread disappears at weekly turnover or once costs are doubled, showing it was never economically real.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.2443313441955981,
-  "forward_sharpe": -1.4585332637534576,
+  "forward_days": 51,
+  "forward_return": -0.23309555209207522,
+  "forward_sharpe": -1.341945180013885,
   "slug": "one-month-reversal-top-50-top-1000-long-only-e75164",
   "spec": {
     "costs_bps": 20,

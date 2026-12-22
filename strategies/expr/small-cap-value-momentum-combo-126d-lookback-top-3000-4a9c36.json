@@ -2,9 +2,9 @@
   "description": "Combining value and momentum factors in small caps exploits limits-to-arbitrage where mispricing persists longer; falsified if forward Sharpe \u2264 0 after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.015891296048762715,
-  "forward_sharpe": 3.967321066853574,
+  "forward_days": 5,
+  "forward_return": 0.03455803927948953,
+  "forward_sharpe": 7.2867025728406105,
   "slug": "small-cap-value-momentum-combo-126d-lookback-top-3000-4a9c36",
   "spec": {
     "costs_bps": 10,

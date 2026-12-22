@@ -2,9 +2,9 @@
   "description": "High return-on-equity firms with strong intermediate momentum benefit from persistent profitability and investor underreaction; if the strategy does not produce a higher deflated Sharpe than a 6-month momentum-only baseline over the same period, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": 0.015513653343735223,
-  "forward_sharpe": 1.2609900849943798,
+  "forward_days": 20,
+  "forward_return": 0.028545465066686093,
+  "forward_sharpe": 2.1211691157655808,
   "slug": "us-quality-momentum-6m-momentum-roe-top-1000-long-only-733a08",
   "spec": {
     "costs_bps": 10,

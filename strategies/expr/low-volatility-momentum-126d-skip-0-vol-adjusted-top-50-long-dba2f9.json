@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum targeting low-volatility stocks exploits the low-vol anomaly combined with trend-following, reducing drawdowns during market stress; falsified if maximum drawdown exceeds 25% or forward Sharpe is below 0.8 after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": -0.016277397736283783,
-  "forward_sharpe": -6.5980480923531,
+  "forward_days": 10,
+  "forward_return": -0.01243154003301894,
+  "forward_sharpe": -4.375916115559163,
   "slug": "low-volatility-momentum-126d-skip-0-vol-adjusted-top-50-long-dba2f9",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "High dividend yield with momentum captures 'quality income' stocks where payouts are supported by improving fundamentals; dividend yield acts as a quality/value screen on momentum. Falsified if dividend yield component adds no alpha beyond momentum alone (span test fails) or if forward Sharpe < 0.6.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.008141575088237873,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.019293903786647082,
+  "forward_sharpe": 73.8053719518047,
   "slug": "us-equity-dividend-yield-momentum-6m-skip-1m-top-500-2d0623",
   "spec": {
     "costs_bps": 20,

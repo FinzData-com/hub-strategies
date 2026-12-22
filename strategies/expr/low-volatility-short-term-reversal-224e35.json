@@ -2,9 +2,9 @@
   "description": "Low-volatility recent losers should rebound because temporary price pressure, rather than fundamental deterioration, caused their decline; falsified if they do not outperform recent winners after costs or if the effect disappears out of sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.024827009011971102,
-  "forward_sharpe": -1.5274470315437536,
+  "forward_days": 52,
+  "forward_return": -0.018245131592712682,
+  "forward_sharpe": -1.0743458509839894,
   "slug": "low-volatility-short-term-reversal-224e35",
   "spec": {
     "costs_bps": 20,

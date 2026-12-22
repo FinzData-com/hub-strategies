@@ -2,9 +2,9 @@
   "description": "Stocks with rising earnings yield (falling P/E) and positive price momentum reflect improving fundamentals not yet priced; falsified if forward Sharpe does not exceed price momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 14,
-  "forward_return": 0.014790477344847508,
-  "forward_sharpe": 0.8712563422200852,
+  "forward_days": 15,
+  "forward_return": 0.01795184625136348,
+  "forward_sharpe": 0.981134393791053,
   "slug": "us-earnings-momentum-12m-price-momentum-earnings-yield-chang-309066",
   "spec": {
     "costs_bps": 20,

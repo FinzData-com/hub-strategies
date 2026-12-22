@@ -2,9 +2,9 @@
   "description": "Residual momentum (momentum orthogonal to size, value, and market factors) isolates pure price trend from factor exposures; should produce more stable returns with lower factor correlation. Falsified if factor regression shows significant loading on MKT, SMB, or HML (|t-stat| > 2) or if forward Sharpe < 0.5.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.04368953311648105,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.05386320765052344,
+  "forward_sharpe": 17.672418520902344,
   "slug": "us-equity-residual-momentum-12m-momentum-orthogonal-to-size-4fa586",
   "spec": {
     "costs_bps": 20,

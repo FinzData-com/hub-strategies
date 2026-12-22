@@ -2,7 +2,7 @@
   "description": "Small-cap value stocks exhibit stronger momentum due to limited analyst coverage and higher information asymmetry; if forward Sharpe is not positive, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "small-cap-value-momentum-12-month-lookback-top-30-long-only-b49a4d",

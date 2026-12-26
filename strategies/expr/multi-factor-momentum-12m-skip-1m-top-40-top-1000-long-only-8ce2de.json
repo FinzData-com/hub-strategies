@@ -2,9 +2,9 @@
   "description": "A composite of value, quality, and low volatility with momentum captures multiple independent risk premia that are not fully arbitraged; falsified if the multi-factor approach does not improve risk-adjusted returns over single-factor momentum in forward tests.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.06696415381615406,
-  "forward_sharpe": -1.6449593139476095,
+  "forward_days": 53,
+  "forward_return": -0.054291240641563654,
+  "forward_sharpe": -1.2683955817131751,
   "slug": "multi-factor-momentum-12m-skip-1m-top-40-top-1000-long-only-8ce2de",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "EBITDA-to-enterprise-value captures operating profitability independent of capital structure and accounting noise; falsified if the metric does not predict cross-sectional return differences.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": 0.003789409560818635,
-  "forward_sharpe": 0.2180211580110516,
+  "forward_days": 42,
+  "forward_return": 0.017273814950997446,
+  "forward_sharpe": 0.5533785655955761,
   "slug": "enterprise-value-yield-top500-long-only-fe3d27",
   "spec": {
     "costs_bps": 10,

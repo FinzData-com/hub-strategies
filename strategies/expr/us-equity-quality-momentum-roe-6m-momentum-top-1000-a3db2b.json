@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable growth persistence; if the strategy underperforms a simple momentum sort after 20 bps costs, the quality screen adds no economic value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 5,
-  "forward_return": 0.019249590155077323,
-  "forward_sharpe": 4.966401150046209,
+  "forward_days": 7,
+  "forward_return": 0.022119791007390033,
+  "forward_sharpe": 4.836270557397509,
   "slug": "us-equity-quality-momentum-roe-6m-momentum-top-1000-a3db2b",
   "spec": {
     "costs_bps": 20,

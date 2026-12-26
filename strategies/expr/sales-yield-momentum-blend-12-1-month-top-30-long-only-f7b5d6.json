@@ -1,0 +1,24 @@
+{
+  "description": "Sales yield is less manipulated than earnings; combining with momentum should capture quality revenue growth; if the blend underperforms momentum alone, sales yield provides no incremental signal.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "sales-yield-momentum-blend-12-1-month-top-30-long-only-f7b5d6",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(sales_yield) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Sales yield momentum blend \u00b7 12-1 month \u00b7 top 30 \u00b7 long only",
+  "universe": "top500"
+}

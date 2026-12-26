@@ -2,9 +2,9 @@
   "description": "Golden cross (50>200 SMA) signals regime change to bull market; if trend-following MA cross underperforms buy-and-hold after whipsaw costs, the regime detection hypothesis is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.06346287028122155,
-  "forward_sharpe": -1.715646608231317,
+  "forward_days": 53,
+  "forward_return": -0.05976167268297583,
+  "forward_sharpe": -1.5736146766072372,
   "slug": "ma-cross-50-200-day-top-1000-long-only-62b07a",
   "spec": {
     "costs_bps": 5,

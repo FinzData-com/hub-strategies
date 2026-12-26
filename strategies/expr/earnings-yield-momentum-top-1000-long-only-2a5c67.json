@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong price momentum represent undervalued trends; falsified if forward returns do not exceed market by >2% annually after 12 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.09434878191928542,
-  "forward_sharpe": -1.9758160582181978,
+  "forward_days": 53,
+  "forward_return": -0.082270434808559,
+  "forward_sharpe": -1.649107470569869,
   "slug": "earnings-yield-momentum-top-1000-long-only-2a5c67",
   "spec": {
     "costs_bps": 12,

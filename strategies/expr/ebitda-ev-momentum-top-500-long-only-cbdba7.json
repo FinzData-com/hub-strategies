@@ -2,9 +2,9 @@
   "description": "EBITDA/EV is a cleaner valuation metric than P/E; combining it with momentum captures value in capital-intensive industries where earnings are distorted by depreciation. Falsified if EBITDA/EV momentum underperforms earnings yield momentum in sectors with high depreciation.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.047311381613280856,
-  "forward_sharpe": -0.6755205764848967,
+  "forward_days": 43,
+  "forward_return": -0.03863021107218456,
+  "forward_sharpe": -0.5036265393357097,
   "slug": "ebitda-ev-momentum-top-500-long-only-cbdba7",
   "spec": {
     "costs_bps": 10,

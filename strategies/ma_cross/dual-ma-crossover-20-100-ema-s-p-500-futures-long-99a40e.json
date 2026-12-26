@@ -2,7 +2,7 @@
   "description": "Faster EMA crossover reduces lag vs SMA while filtering noise; falsified if forward Sharpe not > 0.5 on /ES continuous contract.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 5,
+  "forward_days": 8,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "dual-ma-crossover-20-100-ema-s-p-500-futures-long-99a40e",

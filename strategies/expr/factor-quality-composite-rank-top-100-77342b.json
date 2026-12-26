@@ -2,9 +2,9 @@
   "description": "High profitability and low leverage stocks earn higher risk-adjusted returns due to quality premium and distress avoidance, so a composite quality rank should outperform random selection; falsified if forward Sharpe is not positive after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": -0.058057333536786215,
-  "forward_sharpe": -2.0385297994199116,
+  "forward_days": 49,
+  "forward_return": -0.05620718456114426,
+  "forward_sharpe": -1.9255548792943873,
   "slug": "factor-quality-composite-rank-top-100-77342b",
   "spec": {
     "costs_bps": 10,

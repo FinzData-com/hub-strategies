@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and momentum (12m-1m return) exploits complementary risk premia; falsified if forward Sharpe < 0.3 or underperforms pure momentum by >20% risk-adjusted.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.06891333541969558,
-  "forward_sharpe": -1.2144578819434322,
+  "forward_days": 42,
+  "forward_return": -0.06357132387603848,
+  "forward_sharpe": -1.072050928953206,
   "slug": "value-momentum-combo-top-500-long-only-52edf7",
   "spec": {
     "costs_bps": 10,

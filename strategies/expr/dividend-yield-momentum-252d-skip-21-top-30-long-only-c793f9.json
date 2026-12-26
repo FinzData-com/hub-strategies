@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks with persistent momentum reflect sustainable payout policies and investor preference for income; falsified if forward Sharpe does not exceed 0.3 after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": -0.05199450535189121,
-  "forward_sharpe": -4.709496817199451,
+  "forward_days": 10,
+  "forward_return": -0.03198556057589985,
+  "forward_sharpe": -2.3461293630091693,
   "slug": "dividend-yield-momentum-252d-skip-21-top-30-long-only-c793f9",
   "spec": {
     "costs_bps": 10,

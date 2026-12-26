@@ -2,9 +2,9 @@
   "description": "Low realized volatility stocks earn higher risk-adjusted returns due to leverage constraints and lottery preferences; falsified if forward Sharpe is not significantly positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.01659582535121329,
-  "forward_sharpe": -1.4277348129988583,
+  "forward_days": 53,
+  "forward_return": -0.015370569923371602,
+  "forward_sharpe": -1.2918211978866545,
   "slug": "low-volatility-anomaly-top-1000-long-only-7f99e3",
   "spec": {
     "costs_bps": 10,

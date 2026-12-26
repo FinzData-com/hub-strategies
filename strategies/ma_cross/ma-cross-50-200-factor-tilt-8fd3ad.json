@@ -2,9 +2,9 @@
   "description": "Golden cross signals capture regime shifts from bear to bull with persistence due to institutional rebalancing; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 46,
-  "forward_return": -0.12278100000000003,
-  "forward_sharpe": -1.6461117627643655,
+  "forward_days": 48,
+  "forward_return": -0.12370199999999998,
+  "forward_sharpe": -1.625260044295427,
   "slug": "ma-cross-50-200-factor-tilt-8fd3ad",
   "spec": {
     "costs_bps": 15,

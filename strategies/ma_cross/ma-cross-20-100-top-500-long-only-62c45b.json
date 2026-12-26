@@ -2,9 +2,9 @@
   "description": "20/100-day SMA crossover captures medium-term trend following with reduced whipsaws vs faster crosses; falsified if forward Sharpe < 0.2 vs buy-and-hold.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 41,
-  "forward_return": -0.029233028510816106,
-  "forward_sharpe": -2.9955855319806703,
+  "forward_days": 43,
+  "forward_return": -0.027003109832535066,
+  "forward_sharpe": -2.680781401200233,
   "slug": "ma-cross-20-100-top-500-long-only-62c45b",
   "spec": {
     "costs_bps": 5,

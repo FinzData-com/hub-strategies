@@ -2,9 +2,9 @@
   "description": "Investors overextrapolate recent news and shun unglamorous firms, so stocks cheap on both earnings yield and book-to-market stay underpriced until fundamentals catch up; falsified if the composite-value long leg shows no spread versus the equal-weight universe after costs over the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.07455236421894396,
-  "forward_sharpe": -2.0851585769272147,
+  "forward_days": 54,
+  "forward_return": -0.06560455097194462,
+  "forward_sharpe": -1.7689351169406993,
   "slug": "value-composite-ey-btm-top-50-top-1000-long-only-4edfa6",
   "spec": {
     "costs_bps": 20,

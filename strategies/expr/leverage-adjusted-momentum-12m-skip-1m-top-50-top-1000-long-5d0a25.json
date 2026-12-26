@@ -2,9 +2,9 @@
   "description": "Low leverage firms with strong momentum have more sustainable trends due to lower financial distress risk; falsified if high-leverage momentum stocks outperform low-leverage ones in forward testing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.06789846559867407,
-  "forward_sharpe": -0.9241120401874372,
+  "forward_days": 53,
+  "forward_return": -0.08792735128698215,
+  "forward_sharpe": -1.2085386582324018,
   "slug": "leverage-adjusted-momentum-12m-skip-1m-top-50-top-1000-long-5d0a25",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Revenue over market value is harder to flatter than earnings and still predicts returns. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 49,
-  "forward_return": 0.06843687516172281,
-  "forward_sharpe": 0.8492329935677168,
+  "forward_days": 51,
+  "forward_return": 0.08925878008044985,
+  "forward_sharpe": 0.9850178743845692,
   "slug": "value-sales-yield-top-50-of-the-top-500-after-barbee-mukherj-48be28",
   "spec": {
     "costs_bps": 10,

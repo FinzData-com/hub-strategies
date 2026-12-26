@@ -2,9 +2,9 @@
   "description": "Cross-country equity index momentum exploits slow diffusion of global macro information; falsified if strategy fails to generate positive forward returns after 5 bps costs during 2020-2024 out-of-sample period.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 4,
-  "forward_return": 0.0021775662603034096,
-  "forward_sharpe": 3.5190848471742053,
+  "forward_days": 7,
+  "forward_return": 0.0025549838037755013,
+  "forward_sharpe": 2.6657128708140876,
   "slug": "global-equity-index-momentum-12m-skip-1m-12-indices-long-sho-540ecd",
   "spec": {
     "costs_bps": 5,

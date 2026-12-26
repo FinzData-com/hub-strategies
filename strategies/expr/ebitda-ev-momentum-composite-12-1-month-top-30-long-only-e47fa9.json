@@ -1,0 +1,24 @@
+{
+  "description": "EBITDA/EV captures operating cash flow yield; combined with momentum it targets profitable improvers; if the composite rank fails to outperform momentum after costs, the valuation metric adds no alpha.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "ebitda-ev-momentum-composite-12-1-month-top-30-long-only-e47fa9",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ebitda_ev) + rank(ret(252) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "EBITDA/EV momentum composite \u00b7 12-1 month \u00b7 top 30 \u00b7 long only",
+  "universe": "top500"
+}

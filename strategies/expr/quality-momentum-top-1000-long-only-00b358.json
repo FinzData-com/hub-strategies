@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable growth persistence; if ranking by ROE * momentum yields no excess return vs momentum alone after transaction costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.08583139599757172,
-  "forward_sharpe": -1.5952137459296902,
+  "forward_days": 54,
+  "forward_return": -0.09750250036596952,
+  "forward_sharpe": -1.799099886581516,
   "slug": "quality-momentum-top-1000-long-only-00b358",
   "spec": {
     "costs_bps": 10,

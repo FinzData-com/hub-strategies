@@ -2,9 +2,9 @@
   "description": "Stocks with high book-to-market and high return on equity are undervalued quality firms that earn excess returns as mispricing corrects; the effect is falsified if the composite rank fails to outperform equal-weight universe over the test period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.07524362187825451,
-  "forward_sharpe": -1.7025648880949888,
+  "forward_days": 54,
+  "forward_return": -0.06384259314255403,
+  "forward_sharpe": -1.382637343054816,
   "slug": "value-quality-composite-top-3000-monthly-b4dc9e",
   "spec": {
     "costs_bps": 10,

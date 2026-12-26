@@ -2,9 +2,9 @@
   "description": "Investors anchor to the 52-week high and underreact when price approaches it, so proximity to the high should predict continued drift; falsified if nearness to the high carries no incremental information once standard 12-1 momentum is controlled for.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.11502148046960059,
-  "forward_sharpe": -0.48194609093515317,
+  "forward_days": 42,
+  "forward_return": -0.16126586288135247,
+  "forward_sharpe": -0.8403373326726078,
   "slug": "52-week-high-anchoring-top-50-top-500-long-only-0c8e81",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum scaled by trailing volatility) isolates smoother trends and reduces crash risk; falsified if forward Sharpe is not higher than raw momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 18,
-  "forward_return": 0.06006852559172304,
-  "forward_sharpe": 2.9388796360973295,
+  "forward_days": 20,
+  "forward_return": 0.060048971681592844,
+  "forward_sharpe": 2.777756484398638,
   "slug": "low-volatility-momentum-12m-momentum-1yr-vol-top-500-long-on-bf1610",
   "spec": {
     "costs_bps": 20,

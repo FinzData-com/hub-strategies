@@ -2,9 +2,9 @@
   "description": "The 'Sell in May' effect implies higher risk premia in winter months; if momentum returns are not significantly higher in Nov-Apr vs May-Oct, the seasonal pattern is a data-mining artifact.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 12,
-  "forward_return": 0.014266424993446103,
-  "forward_sharpe": 1.197514411615147,
+  "forward_days": 14,
+  "forward_return": 0.024931242465330072,
+  "forward_sharpe": 1.7699482499787074,
   "slug": "us-seasonal-momentum-nov-apr-momentum-top-30-37c37b",
   "spec": {
     "costs_bps": 20,

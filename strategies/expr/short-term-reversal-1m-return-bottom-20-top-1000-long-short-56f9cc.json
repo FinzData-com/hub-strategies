@@ -2,9 +2,9 @@
   "description": "Liquidity provision earns a premium by buying recent losers and selling recent winners; falsified if forward Sharpe is not positive after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 18,
-  "forward_return": 0.01627357371732674,
-  "forward_sharpe": 0.7399499020897912,
+  "forward_days": 20,
+  "forward_return": 0.0470989179701482,
+  "forward_sharpe": 1.5799888738575119,
   "slug": "short-term-reversal-1m-return-bottom-20-top-1000-long-short-56f9cc",
   "spec": {
     "costs_bps": 20,

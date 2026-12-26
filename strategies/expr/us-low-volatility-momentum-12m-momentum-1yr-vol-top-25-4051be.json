@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum scaled by trailing volatility) isolates compensation for systematic risk rather than lottery demand; if the forward Sharpe does not exceed raw momentum, the volatility adjustment is spurious.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": 0.006345063057341616,
-  "forward_sharpe": 0.5624711414482414,
+  "forward_days": 15,
+  "forward_return": 0.006327583544786908,
+  "forward_sharpe": 0.5222975965570645,
   "slug": "us-low-volatility-momentum-12m-momentum-1yr-vol-top-25-4051be",
   "spec": {
     "costs_bps": 20,

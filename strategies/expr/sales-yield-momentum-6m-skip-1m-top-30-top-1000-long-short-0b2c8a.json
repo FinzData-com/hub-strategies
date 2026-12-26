@@ -2,9 +2,9 @@
   "description": "High sales yield stocks with 6-month momentum (skipping 1 month) should identify profitable growth trends; falsified if long/short forward Sharpe < 0.3 after 18 months.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.05816056253722779,
-  "forward_sharpe": -1.4851695663036557,
+  "forward_days": 54,
+  "forward_return": -0.015408747091240738,
+  "forward_sharpe": -0.27059269664015173,
   "slug": "sales-yield-momentum-6m-skip-1m-top-30-top-1000-long-short-0b2c8a",
   "spec": {
     "costs_bps": 15,

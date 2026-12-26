@@ -2,9 +2,9 @@
   "description": "Sustainable dividend payers with strong profitability should outperform due to lower agency costs and investor preference for income; falsified if the long-short spread has negative forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.036778940718447894,
-  "forward_sharpe": -3.07342136113336,
+  "forward_days": 28,
+  "forward_return": -0.024611988861091172,
+  "forward_sharpe": -1.8084262183962119,
   "slug": "dividend-quality-factor-with-yield-and-roe-interaction-b4b756",
   "spec": {
     "costs_bps": 20,

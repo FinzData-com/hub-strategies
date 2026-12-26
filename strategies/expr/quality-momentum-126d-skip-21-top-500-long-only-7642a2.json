@@ -1,0 +1,24 @@
+{
+  "description": "Stocks with high profitability (ROE) and strong intermediate momentum outperform because quality screens reduce exposure to distressed firms that drive momentum crashes, falsified if forward Sharpe is not positive.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "quality-momentum-126d-skip-21-top-500-long-only-7642a2",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(roe) + rank(ret(126) - ret(21))",
+      "type": "expr"
+    },
+    "start": "2011-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "Quality Momentum \u00b7 126d skip 21 \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

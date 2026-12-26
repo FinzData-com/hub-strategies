@@ -2,9 +2,9 @@
   "description": "One-month reversal in highly liquid large caps exploits microstructure noise and overreaction; falsified if forward returns are not negative for past winners and positive for past losers after 10 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 52,
-  "forward_return": -0.00832667913681473,
-  "forward_sharpe": -0.09203803239537367,
+  "forward_days": 54,
+  "forward_return": -0.018310478631262783,
+  "forward_sharpe": -0.31482022670815213,
   "slug": "short-term-reversal-1m-liquid-stocks-top-100-top-1000-long-s-672d6c",
   "spec": {
     "costs_bps": 10,

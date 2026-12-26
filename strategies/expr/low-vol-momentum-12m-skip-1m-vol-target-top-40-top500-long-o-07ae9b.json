@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with strong momentum exhibit 'lottery ticket' avoidance and persistent trends; risk-adjusted returns should exceed high-vol momentum, falsified if vol-adjusted Sharpe matches or trails high-vol cohort.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.03745418736424955,
-  "forward_sharpe": -0.8836967224545809,
+  "forward_days": 43,
+  "forward_return": -0.030517270817698394,
+  "forward_sharpe": -0.6774168860093237,
   "slug": "low-vol-momentum-12m-skip-1m-vol-target-top-40-top500-long-o-07ae9b",
   "spec": {
     "costs_bps": 15,

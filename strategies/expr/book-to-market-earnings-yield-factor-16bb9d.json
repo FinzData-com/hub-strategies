@@ -2,9 +2,9 @@
   "description": "Combining book-to-market and earnings yield captures both balance sheet strength and profitability; if this factor underperforms, hypothesis falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.0316826108052739,
-  "forward_sharpe": -0.6722212800871655,
+  "forward_days": 42,
+  "forward_return": -0.024841706751648762,
+  "forward_sharpe": -0.48449236253885514,
   "slug": "book-to-market-earnings-yield-factor-16bb9d",
   "spec": {
     "costs_bps": 5,

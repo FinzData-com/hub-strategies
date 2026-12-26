@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with positive momentum exhibit the 'low vol anomaly' combined with trend following; if risk-adjusted returns do not exceed high vol momentum after costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.04259666364929526,
-  "forward_sharpe": -0.7309173773503196,
+  "forward_days": 43,
+  "forward_return": -0.03479592953277166,
+  "forward_sharpe": -0.5520644081214905,
   "slug": "low-vol-momentum-top500-long-only-2050a2",
   "spec": {
     "costs_bps": 10,

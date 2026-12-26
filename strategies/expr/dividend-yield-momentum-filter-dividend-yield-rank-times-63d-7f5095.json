@@ -2,9 +2,9 @@
   "description": "Dividend paying stocks with recent positive momentum should benefit from income and trend continuation, falsified if the interaction produces negative forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.10170781833153963,
-  "forward_sharpe": -1.8398652277631111,
+  "forward_days": 32,
+  "forward_return": -0.09979307986034147,
+  "forward_sharpe": -1.7372292261985804,
   "slug": "dividend-yield-momentum-filter-dividend-yield-rank-times-63d-7f5095",
   "spec": {
     "costs_bps": 10,

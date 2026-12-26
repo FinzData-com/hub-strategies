@@ -2,9 +2,9 @@
   "description": "Large market cap firms with momentum are expected to deliver higher returns due to liquidity and trend persistence; falsified if small\u2011cap momentum outperforms.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.10595102920520594,
-  "forward_sharpe": -0.47319794939194915,
+  "forward_days": 43,
+  "forward_return": -0.12523062448495248,
+  "forward_sharpe": -0.6237734066591204,
   "slug": "factor-log-market-cap-and-momentum-df6ec8",
   "spec": {
     "costs_bps": 10,

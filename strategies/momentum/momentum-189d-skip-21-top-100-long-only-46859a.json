@@ -2,9 +2,9 @@
   "description": "Intermediate horizon momentum should persist due to underreaction and herding, and skipping one month reduces whipsaw, falsified by consistently negative forward Sharpe.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 28,
-  "forward_return": 0.0023474794241380437,
-  "forward_sharpe": 0.440913163386455,
+  "forward_days": 30,
+  "forward_return": -0.011277765476626511,
+  "forward_sharpe": 0.28973691833113413,
   "slug": "momentum-189d-skip-21-top-100-long-only-46859a",
   "spec": {
     "costs_bps": 10,

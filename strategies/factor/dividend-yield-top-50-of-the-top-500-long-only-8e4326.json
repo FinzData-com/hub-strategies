@@ -2,9 +2,9 @@
   "description": "High trailing dividend yield marks cheap, cash-returning companies that outperform on a risk-adjusted basis. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "factor",
-  "forward_days": 49,
-  "forward_return": 0.0029897183097211677,
-  "forward_sharpe": 0.17533899233898492,
+  "forward_days": 51,
+  "forward_return": 0.015151500299461995,
+  "forward_sharpe": 0.4836786246017389,
   "slug": "dividend-yield-top-50-of-the-top-500-long-only-8e4326",
   "spec": {
     "costs_bps": 10,

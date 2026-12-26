@@ -2,9 +2,9 @@
   "description": "EBITDA/EV captures operating cash flow yield better than P/E; combined with momentum identifies quality compounders; falsified if long-short spread shows zero alpha vs Fama-French 5-factor.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 15,
-  "forward_return": -0.02707783888919335,
-  "forward_sharpe": -3.137801096238312,
+  "forward_days": 17,
+  "forward_return": -0.01142945895079217,
+  "forward_sharpe": -1.0943971020416097,
   "slug": "ebitda-ev-momentum-252d-skip-21-top-1000-long-short-f82fb1",
   "spec": {
     "costs_bps": 20,

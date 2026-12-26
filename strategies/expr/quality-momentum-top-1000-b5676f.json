@@ -2,9 +2,9 @@
   "description": "High ROE stocks with positive momentum exhibit stronger persistence than low ROE stocks; falsified if ROE filter does not improve the forward Sharpe ratio.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.08945416304899523,
-  "forward_sharpe": -1.7591389145595762,
+  "forward_days": 53,
+  "forward_return": -0.09346509255328739,
+  "forward_sharpe": -1.8126255916424354,
   "slug": "quality-momentum-top-1000-b5676f",
   "spec": {
     "costs_bps": 5,

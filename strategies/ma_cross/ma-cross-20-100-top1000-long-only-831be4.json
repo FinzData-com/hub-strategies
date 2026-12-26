@@ -2,9 +2,9 @@
   "description": "Longer-horizon trend filters reduce false signals and capture persistent macro-level price drifts; falsified if the slow crossover underperforms a passive benchmark net of trading costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.1538775447898274,
-  "forward_sharpe": -1.6756544502739992,
+  "forward_days": 53,
+  "forward_return": -0.15737117677289358,
+  "forward_sharpe": -1.6902966423107022,
   "slug": "ma-cross-20-100-top1000-long-only-831be4",
   "spec": {
     "costs_bps": 10,

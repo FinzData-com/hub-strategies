@@ -2,9 +2,9 @@
   "description": "Combining 12-month and 1-month momentum captures both trend persistence and short-term reversal avoidance; falsified if forward Sharpe is not higher than either single-horizon momentum strategy.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": 0.010893861252430082,
-  "forward_sharpe": 1.2423947245270632,
+  "forward_days": 12,
+  "forward_return": 0.007995040571847634,
+  "forward_sharpe": 0.8557798917738333,
   "slug": "dual-momentum-12m-1m-top-500-long-only-6e1d2e",
   "spec": {
     "costs_bps": 20,

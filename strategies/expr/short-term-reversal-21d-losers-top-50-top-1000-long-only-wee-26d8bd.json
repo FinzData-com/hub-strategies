@@ -2,9 +2,9 @@
   "description": "One-month losers bounce because liquidity-driven selling overshoots fundamentals and liquidity providers earn a compensation premium; falsified if recent losers continue to underperform recent winners after transaction costs over the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.1701102786643207,
-  "forward_sharpe": -0.8887210044561069,
+  "forward_days": 54,
+  "forward_return": -0.17469272574809325,
+  "forward_sharpe": -0.9079014468811677,
   "slug": "short-term-reversal-21d-losers-top-50-top-1000-long-only-wee-26d8bd",
   "spec": {
     "costs_bps": 20,

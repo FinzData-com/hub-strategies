@@ -2,9 +2,9 @@
   "description": "High sales yield (revenue/price) with 12m momentum identifies overlooked growth-at-reasonable-price; falsified if forward Sharpe < 0.2 in broader universe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.0607659712221259,
-  "forward_sharpe": -1.1609101953973444,
+  "forward_days": 54,
+  "forward_return": -0.06375726813558058,
+  "forward_sharpe": -1.2023854244635688,
   "slug": "sales-yield-momentum-top-3000-long-only-616045",
   "spec": {
     "costs_bps": 15,

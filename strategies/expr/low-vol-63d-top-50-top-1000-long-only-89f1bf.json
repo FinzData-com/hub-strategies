@@ -2,9 +2,9 @@
   "description": "Leverage-constrained and lottery-seeking investors systematically overbid high-volatility names, leaving a premium in stable low-vol stocks; falsified if the lowest-vol tercile lags the highest-vol tercile net of costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.011115224543657654,
-  "forward_sharpe": -2.450233313811361,
+  "forward_days": 54,
+  "forward_return": -0.013121518095454032,
+  "forward_sharpe": -2.8257572018604407,
   "slug": "low-vol-63d-top-50-top-1000-long-only-89f1bf",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Small-cap stocks earn a premium for bearing higher information asymmetry and illiquidity risk; falsified if the smallest capitalization decile underperforms the largest after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.02114382540166093,
-  "forward_sharpe": -0.8314097426092795,
+  "forward_days": 53,
+  "forward_return": -0.026432270666451596,
+  "forward_sharpe": -1.0252967018249357,
   "slug": "size-factor-top3000-long-short-31bf67",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong intermediate momentum outperform due to persistent profitability and investor underreaction to quality; falsified if forward Sharpe does not exceed momentum-only strategy with same parameters.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.1055611107588299,
-  "forward_sharpe": -2.460334575414686,
+  "forward_days": 52,
+  "forward_return": -0.10116334086131107,
+  "forward_sharpe": -2.292746836893737,
   "slug": "quality-momentum-126d-skip-21-top-30-top-1000-long-only-d0d7ba",
   "spec": {
     "costs_bps": 10,

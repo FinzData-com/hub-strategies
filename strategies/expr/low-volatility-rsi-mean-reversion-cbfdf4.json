@@ -2,9 +2,9 @@
   "description": "Low realized volatility stocks with oversold RSI should revert as mean reversion dominates short term noise; falsified if forward Sharpe is zero or negative after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": -0.03467500000000001,
-  "forward_sharpe": -1.4843400810196317,
+  "forward_days": 48,
+  "forward_return": -0.029367000000000032,
+  "forward_sharpe": -1.2121955733663023,
   "slug": "low-volatility-rsi-mean-reversion-cbfdf4",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Revenue-based valuation combined with annual momentum captures sustainable growth overlooked by earnings-focused analysts; falsified if forward Sharpe \u2264 0 after 12 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 5,
-  "forward_return": 0.06478815818016725,
-  "forward_sharpe": 12.7372470561043,
+  "forward_days": 7,
+  "forward_return": 0.06241504143961096,
+  "forward_sharpe": 9.107560010238467,
   "slug": "sales-yield-momentum-252d-skip-63-top-1000-b17889",
   "spec": {
     "costs_bps": 12,

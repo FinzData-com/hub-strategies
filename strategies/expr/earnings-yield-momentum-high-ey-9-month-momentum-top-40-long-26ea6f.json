@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with momentum represent undervalued quality with improving fundamentals; if forward Sharpe is not positive, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 3,
+  "forward_return": 0.007556649319962805,
+  "forward_sharpe": 18.759459747318964,
   "slug": "earnings-yield-momentum-high-ey-9-month-momentum-top-40-long-26ea6f",
   "spec": {
     "costs_bps": 15,

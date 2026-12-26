@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum scaled by trailing volatility) isolates trends with lower crash risk; if the volatility-scaled signal does not reduce maximum drawdown by at least 20% relative to raw 9-month momentum while maintaining comparable returns, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": 0.010907,
-  "forward_sharpe": 0.5445751934036809,
+  "forward_days": 22,
+  "forward_return": 0.021724000000000077,
+  "forward_sharpe": 0.8314166867121769,
   "slug": "us-low-volatility-momentum-9m-momentum-1y-vol-top-500-long-o-1c7508",
   "spec": {
     "costs_bps": 10,

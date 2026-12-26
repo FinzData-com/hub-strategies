@@ -2,9 +2,9 @@
   "description": "Low EBITDA/EV signals valuation attractiveness, and combined with momentum should produce excess returns; falsified if the strategy underperforms.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.0696493996417662,
-  "forward_sharpe": -0.8400662712339744,
+  "forward_days": 43,
+  "forward_return": -0.05490368823812786,
+  "forward_sharpe": -0.5948390938997481,
   "slug": "factor-ebitda-ev-and-momentum-f5c656",
   "spec": {
     "costs_bps": 10,

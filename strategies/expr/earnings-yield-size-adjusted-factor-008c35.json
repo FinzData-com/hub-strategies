@@ -2,9 +2,9 @@
   "description": "Earnings yield provides value signal independent of size, and adjusting for log market cap reduces microcap bias, so the adjusted rank should persist; falsified if forward Sharpe is zero or negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": -0.05350752842425344,
-  "forward_sharpe": -2.1012097642751173,
+  "forward_days": 49,
+  "forward_return": -0.051445479403951166,
+  "forward_sharpe": -1.970902695409945,
   "slug": "earnings-yield-size-adjusted-factor-008c35",
   "spec": {
     "costs_bps": 15,

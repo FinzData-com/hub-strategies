@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable growth persistence; if ROE-momentum interaction adds no alpha over momentum alone, the quality enhancement hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.09366395378458725,
-  "forward_sharpe": -1.7860558874084922,
+  "forward_days": 53,
+  "forward_return": -0.10523506062626675,
+  "forward_sharpe": -1.988431501358087,
   "slug": "quality-momentum-top-1000-long-only-352f87",
   "spec": {
     "costs_bps": 10,

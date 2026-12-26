@@ -2,7 +2,7 @@
   "description": "Synthetic QA connectivity test. Falsified if it trails its benchmark.",
   "dsr": 0.4103,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 3,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "cv-qa-finzdata-fork-nova-finzdata-20261218t005020z-gijg4nbx-adcaad",

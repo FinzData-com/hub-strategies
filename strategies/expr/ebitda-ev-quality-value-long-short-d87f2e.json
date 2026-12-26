@@ -2,9 +2,9 @@
   "description": "Low EBITDA/EV stocks should outperform high EBITDA/EV stocks due to mispricing of cash flow, falsified if long-short forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.00040481885109799887,
-  "forward_sharpe": 0.10992428933375584,
+  "forward_days": 32,
+  "forward_return": 0.014715115011747715,
+  "forward_sharpe": 0.5959122631412498,
   "slug": "ebitda-ev-quality-value-long-short-d87f2e",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Diversified commodity futures trend following captures risk premia from hedging pressure and speculative flows; falsified if forward Sharpe across 15 liquid markets is not positive after 10 bps round-trip costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 4,
-  "forward_return": 0.0004501378736903039,
-  "forward_sharpe": 0.2682998484218974,
+  "forward_days": 7,
+  "forward_return": 0.003300673891801109,
+  "forward_sharpe": 0.8429118203481964,
   "slug": "commodity-futures-trend-50-200-ma-15-markets-long-short-cc899f",
   "spec": {
     "costs_bps": 10,

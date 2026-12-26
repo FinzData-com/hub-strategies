@@ -2,9 +2,9 @@
   "description": "Momentum signals are more reliable when adjusted for volatility (Risk-Adjusted Momentum); falsified if raw momentum outperforms volatility-adjusted momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.10753522992649012,
-  "forward_sharpe": -1.3986108033816584,
+  "forward_days": 54,
+  "forward_return": -0.10787001949173602,
+  "forward_sharpe": -1.3773724820089754,
   "slug": "volatility-adjusted-momentum-top-1000-35cefa",
   "spec": {
     "costs_bps": 5,

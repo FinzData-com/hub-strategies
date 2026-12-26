@@ -2,9 +2,9 @@
   "description": "Carry (roll yield) predicts futures returns across asset classes as compensation for insurance risk; if a 12-month carry sort across 20 liquid futures fails positive forward Sharpe after 10 bps costs, the carry premium is absent post-publication.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 5,
-  "forward_return": -0.029175080264231767,
-  "forward_sharpe": -28.545519668559972,
+  "forward_days": 8,
+  "forward_return": -0.02206993362440901,
+  "forward_sharpe": -4.087857463555635,
   "slug": "global-futures-carry-12m-signal-20-liquid-markets-48bb63",
   "spec": {
     "costs_bps": 10,

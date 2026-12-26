@@ -2,9 +2,9 @@
   "description": "EBITDA/EV captures operating value better than book/market; if high EBITDA/EV portfolio fails to beat market after costs, the valuation metric lacks predictive power for returns.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.0404363982317969,
-  "forward_sharpe": -1.233043791999631,
+  "forward_days": 54,
+  "forward_return": -0.03260348187114248,
+  "forward_sharpe": -0.9517814514488465,
   "slug": "ebitda-ev-value-top-1000-quarterly-b0cd9b",
   "spec": {
     "costs_bps": 10,

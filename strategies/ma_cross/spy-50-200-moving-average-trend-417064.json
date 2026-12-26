@@ -2,9 +2,9 @@
   "description": "Time-series trend following: holding SPY only while its 50-day average is above its 200-day average should cut drawdowns in bear markets at a small cost in bull markets. Falsified if drawdowns are not smaller than buy-and-hold or the Sharpe ratio is lower.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 47,
-  "forward_return": -0.05484667782640984,
-  "forward_sharpe": -1.0989322704041318,
+  "forward_days": 50,
+  "forward_return": -0.04568574472137754,
+  "forward_sharpe": -0.8566677932320883,
   "slug": "spy-50-200-moving-average-trend-417064",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Stocks near 52-week highs with strong momentum reflect 'disposition effect' underreaction; if distance from high * momentum adds no alpha vs momentum alone, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 52,
-  "forward_return": -0.1837792226398558,
-  "forward_sharpe": -0.6196625843015717,
+  "forward_days": 54,
+  "forward_return": -0.24092876165113186,
+  "forward_sharpe": -0.9921716654924053,
   "slug": "dist-from-high-momentum-top-1000-long-only-327a0d",
   "spec": {
     "costs_bps": 10,

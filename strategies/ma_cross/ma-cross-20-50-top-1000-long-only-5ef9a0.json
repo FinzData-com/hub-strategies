@@ -2,9 +2,9 @@
   "description": "Medium-term trend (20/50 SMA cross) on broader universe captures intermediate momentum; if it underperforms buy-and-hold after costs, the crossover signal is falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 53,
-  "forward_return": -0.03275382251928349,
-  "forward_sharpe": -1.7451288267011993,
+  "forward_days": 55,
+  "forward_return": -0.0324250577097861,
+  "forward_sharpe": -1.6943959941373368,
   "slug": "ma-cross-20-50-top-1000-long-only-5ef9a0",
   "spec": {
     "costs_bps": 5,

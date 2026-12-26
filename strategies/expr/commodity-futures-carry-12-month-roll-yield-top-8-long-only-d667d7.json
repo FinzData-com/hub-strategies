@@ -2,9 +2,9 @@
   "description": "High roll yield commodities compensate for inventory risk and hedging pressure; if forward Sharpe is not positive, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.008415364264467762,
+  "forward_sharpe": 2.74097991252798,
   "slug": "commodity-futures-carry-12-month-roll-yield-top-8-long-only-d667d7",
   "spec": {
     "costs_bps": 10,

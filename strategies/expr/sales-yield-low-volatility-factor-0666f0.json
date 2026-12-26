@@ -2,9 +2,9 @@
   "description": "High sales yield indicates strong revenue generation, and low volatility signals stability; combined they should deliver superior returns; underperformance falsifies.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": 0.03168459885953068,
-  "forward_sharpe": 0.9820394585340313,
+  "forward_days": 42,
+  "forward_return": 0.04632519288822534,
+  "forward_sharpe": 1.3352866763947877,
   "slug": "sales-yield-low-volatility-factor-0666f0",
   "spec": {
     "costs_bps": 5,

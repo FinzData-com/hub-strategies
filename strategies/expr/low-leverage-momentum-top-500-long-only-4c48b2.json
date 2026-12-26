@@ -2,9 +2,9 @@
   "description": "Low leverage reduces distress risk in momentum winners; if filtering momentum by low leverage fails to improve risk-adjusted returns vs plain momentum, the financial constraint hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.12543414043894208,
-  "forward_sharpe": -0.230296869852651,
+  "forward_days": 41,
+  "forward_return": -0.1492485755653572,
+  "forward_sharpe": -0.37511844273589595,
   "slug": "low-leverage-momentum-top-500-long-only-4c48b2",
   "spec": {
     "costs_bps": 10,

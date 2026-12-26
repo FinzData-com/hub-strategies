@@ -2,9 +2,9 @@
   "description": "High sales yield small caps should earn premium from neglected profitability and limited analyst coverage; falsified if forward Sharpe is <=0.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": 0.008450186505599255,
-  "forward_sharpe": 0.44853907762163553,
+  "forward_days": 32,
+  "forward_return": 0.0049560782446336216,
+  "forward_sharpe": 0.29468060724937817,
   "slug": "size-adjusted-sales-yield-factor-207fff",
   "spec": {
     "costs_bps": 30,

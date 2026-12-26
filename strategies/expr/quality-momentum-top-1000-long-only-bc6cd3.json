@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect persistent competitive advantages; if ROE-momentum combo does not beat momentum alone net of costs, the quality persistence hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.0961537697111352,
-  "forward_sharpe": -1.3254587014952985,
+  "forward_days": 52,
+  "forward_return": -0.10769226182668112,
+  "forward_sharpe": -1.4831575897891462,
   "slug": "quality-momentum-top-1000-long-only-bc6cd3",
   "spec": {
     "costs_bps": 10,

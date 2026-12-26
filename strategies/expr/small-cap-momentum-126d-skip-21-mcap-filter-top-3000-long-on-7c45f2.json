@@ -2,9 +2,9 @@
   "description": "Small cap momentum earns a liquidity premium due to limits to arbitrage; falsified if forward Sharpe is not higher than the Top 500 126d skip 21 momentum strategy (currently 0.899).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": 0.028411501143347007,
-  "forward_sharpe": 2.496784781790271,
+  "forward_days": 14,
+  "forward_return": 0.024188453142732103,
+  "forward_sharpe": 1.942346184577826,
   "slug": "small-cap-momentum-126d-skip-21-mcap-filter-top-3000-long-on-7c45f2",
   "spec": {
     "costs_bps": 30,

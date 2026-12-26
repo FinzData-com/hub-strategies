@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (ret/vol) is more stable than raw momentum; falsified if raw momentum consistently outperforms on a Sharpe basis.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.07037096790457076,
-  "forward_sharpe": -1.0869004748652598,
+  "forward_days": 43,
+  "forward_return": -0.062354673146925,
+  "forward_sharpe": -0.9145184663444591,
   "slug": "volatility-adjusted-momentum-684cac",
   "spec": {
     "costs_bps": 5,

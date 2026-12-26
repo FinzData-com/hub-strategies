@@ -2,9 +2,9 @@
   "description": "Low-volatility stocks with positive momentum exploit the low-vol anomaly and trend persistence; if selecting low-vol momentum leaders fails to improve Sharpe over vanilla momentum after costs, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 39,
-  "forward_return": -0.04777696760553207,
-  "forward_sharpe": -0.8635870859134168,
+  "forward_days": 41,
+  "forward_return": -0.04001844158696577,
+  "forward_sharpe": -0.6762300536277654,
   "slug": "low-volatility-momentum-top-500-long-only-87b551",
   "spec": {
     "costs_bps": 10,

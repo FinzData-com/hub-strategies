@@ -2,9 +2,9 @@
   "description": "Shorter moving-average crossovers exploit medium-term price momentum and herding behavior in liquid large caps; falsified if daily rebalanced crossover returns are negative or not significantly different from buy-and-hold after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 52,
-  "forward_return": -0.1190891829909414,
-  "forward_sharpe": -2.0256860672197488,
+  "forward_days": 54,
+  "forward_return": -0.12295606791864744,
+  "forward_sharpe": -2.0600557606945524,
   "slug": "fast-trend-20-100-top-1000-daily-ea561f",
   "spec": {
     "costs_bps": 5,

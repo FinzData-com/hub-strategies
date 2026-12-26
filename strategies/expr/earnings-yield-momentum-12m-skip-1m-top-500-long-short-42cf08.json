@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum capture value recovery and analyst underreaction to earnings improvement. Falsified if long-short spread shows no significant alpha after controlling for Fama-French 5-factor model.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": -0.018189087971577922,
-  "forward_sharpe": -4.415591540199158,
+  "forward_days": 13,
+  "forward_return": -0.011687898121573337,
+  "forward_sharpe": -2.4396401150757656,
   "slug": "earnings-yield-momentum-12m-skip-1m-top-500-long-short-42cf08",
   "spec": {
     "costs_bps": 20,

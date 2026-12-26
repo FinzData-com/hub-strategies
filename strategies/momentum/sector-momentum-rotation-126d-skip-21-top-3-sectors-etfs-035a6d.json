@@ -2,9 +2,9 @@
   "description": "Sector-level momentum exploits slower information diffusion across industries and institutional rebalancing flows; falsified if forward Sharpe is below 0.6 or if turnover exceeds 300% annually after 10 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 10,
-  "forward_return": -0.03414199787009142,
-  "forward_sharpe": -4.288810003427788,
+  "forward_days": 13,
+  "forward_return": -0.01947854920306913,
+  "forward_sharpe": -1.9759591360858813,
   "slug": "sector-momentum-rotation-126d-skip-21-top-3-sectors-etfs-035a6d",
   "spec": {
     "costs_bps": 10,

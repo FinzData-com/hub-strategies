@@ -2,9 +2,9 @@
   "description": "Long-horizon trends aggregate slow-moving risk premia and herding by institutional allocators, so the golden cross should time exposure better than static holding; falsified if the 50/200 long leg underperforms the universe after costs over the full sample.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 52,
-  "forward_return": -0.12425713179564613,
-  "forward_sharpe": -0.9205658243158115,
+  "forward_days": 54,
+  "forward_return": -0.1279376882932841,
+  "forward_sharpe": -0.9395386981973387,
   "slug": "ma-cross-50-200-top-50-top-1000-long-only-fa94e5",
   "spec": {
     "costs_bps": 20,

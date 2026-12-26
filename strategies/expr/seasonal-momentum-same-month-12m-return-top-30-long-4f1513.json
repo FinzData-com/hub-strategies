@@ -2,8 +2,8 @@
   "description": "Institutional window-dressing and tax-loss selling create persistent seasonal patterns; falsified if same-month momentum adds no alpha over standard momentum in forward test.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
-  "forward_return": 0.0,
+  "forward_days": 2,
+  "forward_return": -0.03092553194497727,
   "forward_sharpe": 0.0,
   "slug": "seasonal-momentum-same-month-12m-return-top-30-long-4f1513",
   "spec": {

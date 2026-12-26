@@ -2,9 +2,9 @@
   "description": "'Quality Minus Junk': profitable, safely financed companies earn more than their price implies. Proxy: rank of return on equity minus rank of debt to equity. Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 49,
-  "forward_return": -0.06294047671314218,
-  "forward_sharpe": -0.09412914877983092,
+  "forward_days": 51,
+  "forward_return": -0.07231710351085152,
+  "forward_sharpe": -0.1595256435243615,
   "slug": "quality-high-roe-low-leverage-top-50-of-the-top-500-after-as-9f2796",
   "spec": {
     "costs_bps": 10,

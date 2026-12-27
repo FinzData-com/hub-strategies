@@ -2,9 +2,9 @@
   "description": "High dividend yield paired with low return volatility reflects mature, stable firms that investors underprice due to lottery preference; falsified if the combined rank does not produce positive risk-adjusted returns versus the high-volatility low-dividend cohort.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": 0.0028407854925149856,
-  "forward_sharpe": 0.20028345913585946,
+  "forward_days": 45,
+  "forward_return": 0.018836395277552542,
+  "forward_sharpe": 0.5062107946198939,
   "slug": "dividend-low-volatility-top-500-monthly-d64d07",
   "spec": {
     "costs_bps": 10,

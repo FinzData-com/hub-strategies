@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV (cheap on cash flow basis) with strong 12-month momentum captures value-momentum in cash-generative firms; falsified if EBITDA/EV fails to identify undervalued firms or if momentum in value traps leads to underperformance.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.03893396031154517,
-  "forward_sharpe": -0.23921949571602663,
+  "forward_days": 40,
+  "forward_return": -0.025361214287680678,
+  "forward_sharpe": -0.06094471631513035,
   "slug": "ebitda-ev-momentum-12m-top-500-long-only-856d12",
   "spec": {
     "costs_bps": 10,

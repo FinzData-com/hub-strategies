@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with value characteristics should deliver better risk-adjusted returns due to behavioral underweighting and lower crash risk; falsified if the long-short portfolio shows negative forward Sharpe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 28,
-  "forward_return": -0.04169984510127844,
-  "forward_sharpe": -2.0435606505459023,
+  "forward_days": 30,
+  "forward_return": -0.039259496955507234,
+  "forward_sharpe": -1.8387830594997314,
   "slug": "low-volatility-quality-via-inverse-realized-vol-and-book-to-e45dfc",
   "spec": {
     "costs_bps": 20,

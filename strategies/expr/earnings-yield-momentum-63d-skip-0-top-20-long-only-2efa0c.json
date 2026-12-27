@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with short-term momentum capture both value re-rating and positive earnings surprise drift; falsified if forward Sharpe does not exceed 0.5 or if the strategy underperforms equal-weight top500 by >2% annualized after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": -0.008796086115027135,
-  "forward_sharpe": -0.9910505223041545,
+  "forward_days": 14,
+  "forward_return": 0.002186327686315881,
+  "forward_sharpe": 0.3221430648576557,
   "slug": "earnings-yield-momentum-63d-skip-0-top-20-long-only-2efa0c",
   "spec": {
     "costs_bps": 20,

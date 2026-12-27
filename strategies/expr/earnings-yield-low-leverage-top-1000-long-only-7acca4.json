@@ -2,9 +2,9 @@
   "description": "High earnings yield combined with low financial leverage identifies cheap, solvent firms whose risk-adjusted returns exceed the market; falsified if the strategy underperforms a passive universe benchmark.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": -0.059308338240315006,
-  "forward_sharpe": -1.4606697973535394,
+  "forward_days": 55,
+  "forward_return": -0.0481926637736092,
+  "forward_sharpe": -1.13193756349667,
   "slug": "earnings-yield-low-leverage-top-1000-long-only-7acca4",
   "spec": {
     "costs_bps": 10,

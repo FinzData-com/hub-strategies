@@ -2,9 +2,9 @@
   "description": "Stocks with worst 5-day returns revert upward over the next week due to liquidity provision and overreaction; falsified if 5-day reversal alpha disappears after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": 0.2961436375001132,
-  "forward_sharpe": 3.427942749367618,
+  "forward_days": 53,
+  "forward_return": 0.29108979256185963,
+  "forward_sharpe": 3.3086114853838713,
   "slug": "short-term-reversal-5d-top-1000-long-short-0cc498",
   "spec": {
     "costs_bps": 15,

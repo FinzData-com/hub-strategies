@@ -2,9 +2,9 @@
   "description": "Golden cross (50-day > 200-day SMA) on large caps captures long-term trend following; if forward Sharpe is zero or negative, the trend signal has no predictive power.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 44,
-  "forward_return": -0.034798878018032275,
-  "forward_sharpe": -1.8632069391941426,
+  "forward_days": 46,
+  "forward_return": -0.029056687347238208,
+  "forward_sharpe": -1.4972044011785288,
   "slug": "ma-cross-50-200-top-500-long-only-dcb5f1",
   "spec": {
     "costs_bps": 5,

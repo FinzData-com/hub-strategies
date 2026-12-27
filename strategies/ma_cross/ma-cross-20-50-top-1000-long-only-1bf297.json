@@ -2,9 +2,9 @@
   "description": "Faster 20/50 cross captures intermediate trend changes with lower lag; falsified if forward Sharpe not positive after 15 bps costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 53,
-  "forward_return": -0.038793730797526904,
-  "forward_sharpe": -2.1594130490760066,
+  "forward_days": 55,
+  "forward_return": -0.030133801735773846,
+  "forward_sharpe": -1.6008793247945599,
   "slug": "ma-cross-20-50-top-1000-long-only-1bf297",
   "spec": {
     "costs_bps": 15,

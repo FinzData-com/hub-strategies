@@ -2,9 +2,9 @@
   "description": "Short-term RSI extremes (14-day) revert in large caps; if long-short quintile spread shows no forward alpha, mean reversion is absent.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": 0.0018477298880530402,
-  "forward_sharpe": 0.20350137125086573,
+  "forward_days": 46,
+  "forward_return": 0.0031384836760013357,
+  "forward_sharpe": 0.21967620456025566,
   "slug": "rsi-mean-reversion-14d-top-100-top-500-long-short-9861e1",
   "spec": {
     "costs_bps": 15,

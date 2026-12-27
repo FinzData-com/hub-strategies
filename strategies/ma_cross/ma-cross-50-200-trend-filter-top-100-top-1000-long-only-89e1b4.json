@@ -2,9 +2,9 @@
   "description": "A 50/200-day moving average cross on the universe index filters momentum signals to avoid bear markets; falsified if the filter does not reduce maximum drawdown without significantly lowering returns vs. unfiltered momentum.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 54,
-  "forward_return": -0.10171485434917915,
-  "forward_sharpe": -1.358711284966031,
+  "forward_days": 56,
+  "forward_return": -0.09263496949198968,
+  "forward_sharpe": -1.1896780471875898,
   "slug": "ma-cross-50-200-trend-filter-top-100-top-1000-long-only-89e1b4",
   "spec": {
     "costs_bps": 5,

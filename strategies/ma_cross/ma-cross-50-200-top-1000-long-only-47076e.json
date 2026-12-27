@@ -2,9 +2,9 @@
   "description": "Long term moving average cross captures trend persistence from institutional flows and behavioral anchoring, falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 34,
-  "forward_return": -0.127421,
-  "forward_sharpe": -1.1179531781220788,
+  "forward_days": 36,
+  "forward_return": -0.118556,
+  "forward_sharpe": -0.980381072858237,
   "slug": "ma-cross-50-200-top-1000-long-only-47076e",
   "spec": {
     "costs_bps": 5,

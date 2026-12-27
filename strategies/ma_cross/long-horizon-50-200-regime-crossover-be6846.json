@@ -2,9 +2,9 @@
   "description": "The 50/200-day regime should separate persistent winners from persistent losers because return continuation survives slow information diffusion; falsified if the long-short spread is not positive after costs or is explained solely by market beta.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 54,
-  "forward_return": 0.007025366292919388,
-  "forward_sharpe": 0.5572465137511334,
+  "forward_days": 56,
+  "forward_return": 0.00828584632655871,
+  "forward_sharpe": 0.6391737340822082,
   "slug": "long-horizon-50-200-regime-crossover-be6846",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "9-month momentum skipping 1-month avoids earnings announcement drift contamination; falsified if forward Sharpe < 0.3 vs 12m/6m variants.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 43,
-  "forward_return": -0.15370705445227995,
-  "forward_sharpe": -0.44269983571052907,
+  "forward_days": 45,
+  "forward_return": -0.14485687690379456,
+  "forward_sharpe": -0.374698827034904,
   "slug": "momentum-189d-skip-21-top-500-long-only-c45842",
   "spec": {
     "costs_bps": 10,

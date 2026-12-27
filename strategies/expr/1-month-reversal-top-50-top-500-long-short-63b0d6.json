@@ -2,9 +2,9 @@
   "description": "One-month reversal (Jegadeesh 1990): stocks that fell most last month tend to recover next month as overreaction fades. Falsified if the effect is absent after costs or concentrated in the smallest names.",
   "dsr": 0.0015,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.037920686888019084,
-  "forward_sharpe": -0.33292086615121796,
+  "forward_days": 53,
+  "forward_return": -0.034026990268584134,
+  "forward_sharpe": -0.2724466265513558,
   "slug": "1-month-reversal-top-50-top-500-long-short-63b0d6",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with strong 12-month momentum exploit the low-vol anomaly combined with trend persistence; falsified if low-vol stocks no longer outperform high-vol on risk-adjusted basis or if momentum signals in low-vol regime are noise-driven.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": -0.031574555914191005,
-  "forward_sharpe": -0.5211585396839697,
+  "forward_days": 40,
+  "forward_return": -0.018842332820331653,
+  "forward_sharpe": -0.23769311159863696,
   "slug": "low-vol-momentum-12m-top-500-long-only-1230e2",
   "spec": {
     "costs_bps": 10,

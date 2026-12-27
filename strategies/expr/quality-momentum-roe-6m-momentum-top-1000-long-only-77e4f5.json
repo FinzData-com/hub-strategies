@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum reflect profitable growth persistence; if forward Sharpe is not positive after 20 bps costs, the quality-momentum interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": -0.010748122292517093,
-  "forward_sharpe": -1.1997377052451847,
+  "forward_days": 14,
+  "forward_return": -0.004271589740393322,
+  "forward_sharpe": -0.3855787915586046,
   "slug": "quality-momentum-roe-6m-momentum-top-1000-long-only-77e4f5",
   "spec": {
     "costs_bps": 20,

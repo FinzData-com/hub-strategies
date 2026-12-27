@@ -2,9 +2,9 @@
   "description": "Multiplicative interaction captures stocks with both price trend and fundamental support; falsified if the product signal adds no value over additive combination.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": 0.05317326497439345,
-  "forward_sharpe": 1.813542233454542,
+  "forward_days": 21,
+  "forward_return": 0.07041652297284995,
+  "forward_sharpe": 2.1997344692167444,
   "slug": "earnings-momentum-12m-price-momentum-earnings-yield-top-1000-637690",
   "spec": {
     "costs_bps": 20,

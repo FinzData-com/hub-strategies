@@ -2,9 +2,9 @@
   "description": "Low sales multiples may reflect neglected revenue-producing assets, and low leverage reduces bankruptcy risk; falsified if the forward long-short spread is non-positive or leverage provides no incremental benefit.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.022829440980138505,
-  "forward_sharpe": -2.0584046301947185,
+  "forward_days": 56,
+  "forward_return": -0.029474044763959206,
+  "forward_sharpe": -2.5609262785268805,
   "slug": "factor-sales-yield-leverage-quarterly-top-3000-l-s-26d1f3",
   "spec": {
     "costs_bps": 20,

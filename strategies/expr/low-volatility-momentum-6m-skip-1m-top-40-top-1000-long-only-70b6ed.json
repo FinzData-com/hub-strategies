@@ -2,9 +2,9 @@
   "description": "Stocks with low 63-day volatility and strong 6-month momentum skipping 1 month deliver better risk-adjusted returns by avoiding high-volatility momentum crashes; falsified if volatility filter does not reduce drawdowns or improve Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.024452122931664766,
-  "forward_sharpe": -1.349709545570501,
+  "forward_days": 53,
+  "forward_return": -0.01260671560230675,
+  "forward_sharpe": -0.6373379221863482,
   "slug": "low-volatility-momentum-6m-skip-1m-top-40-top-1000-long-only-70b6ed",
   "spec": {
     "costs_bps": 10,

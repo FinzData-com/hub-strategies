@@ -2,9 +2,9 @@
   "description": "Stocks with accelerating earnings momentum (recent earnings surprise + price momentum) exhibit stronger post-earnings announcement drift and price momentum persistence; combining 63d price momentum with high earnings yield (proxy for earnings quality) should capture this; falsified if forward Sharpe is not higher than pure 63d momentum in top1000.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": -0.00603455926165386,
-  "forward_sharpe": -0.31867300179673147,
+  "forward_days": 23,
+  "forward_return": 0.007733363759682588,
+  "forward_sharpe": 0.5748419125249475,
   "slug": "earnings-momentum-63d-skip-0-top-1000-long-only-1d523c",
   "spec": {
     "costs_bps": 20,

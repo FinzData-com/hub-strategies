@@ -2,9 +2,9 @@
   "description": "Low leverage reduces financial distress and downside risk, which should be rewarded in risk-adjusted terms; falsified if low leverage stocks do not outperform high leverage stocks after controlling for value exposure.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.02233649678205618,
-  "forward_sharpe": -5.671060637674906,
+  "forward_days": 26,
+  "forward_return": -0.02357160501546196,
+  "forward_sharpe": -5.740825169658201,
   "slug": "us-low-leverage-quality-book-to-market-minus-leverage-ad26f9",
   "spec": {
     "costs_bps": 20,

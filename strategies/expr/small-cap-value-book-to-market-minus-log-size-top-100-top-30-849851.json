@@ -2,9 +2,9 @@
   "description": "Small, cheap stocks are neglected by institutions and carry compensation for illiquidity and distress risk that is only slowly arbitraged; falsified if small-value names underperform large-growth names net of costs over the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.026577620421455728,
-  "forward_sharpe": -0.4338470984814501,
+  "forward_days": 56,
+  "forward_return": -0.015279964078717123,
+  "forward_sharpe": -0.1938533292772976,
   "slug": "small-cap-value-book-to-market-minus-log-size-top-100-top-30-849851",
   "spec": {
     "costs_bps": 20,

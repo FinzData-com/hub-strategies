@@ -2,9 +2,9 @@
   "description": "Higher earnings yield should command higher expected returns due to value and distress risk compensation, and the effect would be falsified if forward Sharpe is not statistically distinguishable from zero after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 33,
-  "forward_return": -0.05326581075682146,
-  "forward_sharpe": -1.1742037207262517,
+  "forward_days": 35,
+  "forward_return": -0.03942001784590676,
+  "forward_sharpe": -0.7921177229937789,
   "slug": "earnings-yield-rank-long-only-top-500-86c611",
   "spec": {
     "costs_bps": 10,

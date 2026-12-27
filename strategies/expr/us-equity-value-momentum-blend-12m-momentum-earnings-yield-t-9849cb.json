@@ -2,9 +2,9 @@
   "description": "Combining value (earnings yield) with 12-month momentum exploits distinct risk premia; if the combined rank signal fails to outperform either standalone factor after costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": 0.04588213313292089,
-  "forward_sharpe": 6.166074536727892,
+  "forward_days": 10,
+  "forward_return": 0.05849678073521414,
+  "forward_sharpe": 6.986948828499335,
   "slug": "us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-9849cb",
   "spec": {
     "costs_bps": 20,

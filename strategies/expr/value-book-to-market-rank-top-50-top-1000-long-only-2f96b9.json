@@ -2,9 +2,9 @@
   "description": "Investors extrapolate recent fundamentals and demand compensation for holding out-of-favour, distress-prone firms, so high book-to-market stocks should be persistently underpriced; falsified if top book-to-market ranks show no return spread versus bottom ranks after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.06453707647512397,
-  "forward_sharpe": -2.160195178758862,
+  "forward_days": 56,
+  "forward_return": -0.049664392040370764,
+  "forward_sharpe": -1.5710762748846507,
   "slug": "value-book-to-market-rank-top-50-top-1000-long-only-2f96b9",
   "spec": {
     "costs_bps": 10,

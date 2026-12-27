@@ -2,9 +2,9 @@
   "description": "A 50-day vs 200-day moving average crossover captures medium-term trend persistence driven by institutional herding; falsified if forward Sharpe is not positive after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 47,
-  "forward_return": -0.05825068837447578,
-  "forward_sharpe": -1.1237790433468897,
+  "forward_days": 49,
+  "forward_return": -0.05002321262766951,
+  "forward_sharpe": -0.91709538810897,
   "slug": "ma-cross-50-200-top-3000-long-only-908123",
   "spec": {
     "costs_bps": 5,

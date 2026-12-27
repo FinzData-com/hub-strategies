@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum benefit from persistent profitability and investor underreaction; falsified if forward Sharpe < 0.2 after 2018 when quality factor weakened.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.005985755573905793,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.018142031379025703,
+  "forward_sharpe": 36.886633554867466,
   "slug": "quality-momentum-6m-momentum-roe-top-30-long-977baf",
   "spec": {
     "costs_bps": 20,

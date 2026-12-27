@@ -2,9 +2,9 @@
   "description": "EBITDA/EV is a cleaner valuation metric than book-to-market; combining it with 12-month momentum selects cheap, improving businesses; falsified if forward returns do not exceed those using book-to-market in the same framework.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.08928276925014467,
-  "forward_sharpe": -1.461477869049206,
+  "forward_days": 56,
+  "forward_return": -0.08259593212410521,
+  "forward_sharpe": -1.309086408649474,
   "slug": "ebitda-ev-value-12m-momentum-top-40-top-1000-long-only-930827",
   "spec": {
     "costs_bps": 10,

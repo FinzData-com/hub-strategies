@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum represent undervalued improvers; if the dual sort adds no value over momentum, the value-momentum interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": -0.07869115708097274,
-  "forward_sharpe": -0.7102718706573109,
+  "forward_days": 48,
+  "forward_return": -0.06991721620596136,
+  "forward_sharpe": -0.5877575459921696,
   "slug": "earnings-yield-momentum-top-1000-long-only-0ec714",
   "spec": {
     "costs_bps": 10,

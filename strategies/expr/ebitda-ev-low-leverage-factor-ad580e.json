@@ -2,9 +2,9 @@
   "description": "Cheap enterprise value firms with low leverage should outperform because they have more financial slack to invest; falsified if long high ebitda_ev low leverage minus short opposite shows zero or negative forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": -0.010054900193700922,
-  "forward_sharpe": -2.664372467550505,
+  "forward_days": 22,
+  "forward_return": -0.013220110199154034,
+  "forward_sharpe": -3.3121943724774288,
   "slug": "ebitda-ev-low-leverage-factor-ad580e",
   "spec": {
     "costs_bps": 20,

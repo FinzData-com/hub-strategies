@@ -2,9 +2,9 @@
   "description": "High-ROE, low-leverage firms sustain momentum longer due to durable competitive advantages; falsified if forward Sharpe \u2264 0.2 after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.053796240452461674,
-  "forward_sharpe": 6.412212926608394,
+  "forward_days": 9,
+  "forward_return": 0.06314766156480522,
+  "forward_sharpe": 6.528595809377459,
   "slug": "quality-minus-junk-momentum-252d-lookback-skip-21-top-1000-5c8486",
   "spec": {
     "costs_bps": 15,

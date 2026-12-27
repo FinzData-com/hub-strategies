@@ -2,9 +2,9 @@
   "description": "Each week, holds every one of the ten large coins whose 4-week return is positive, equally weighted, and cash for the rest. Falsified if the filter fails to step aside in crypto bear markets. Backtested on FinzData crypto daily closes (7-day weeks, weekends included), costs as stated, re-run free on full history.",
   "dsr": 0.5371,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.02382300000000004,
-  "forward_sharpe": -1.3709761754150633,
+  "forward_days": 44,
+  "forward_return": -0.024491999999999958,
+  "forward_sharpe": -1.309035770067379,
   "slug": "crypto-time-series-momentum-4-week-10-large-coins-4aa4d7",
   "spec": {
     "costs_bps": 10,

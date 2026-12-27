@@ -2,9 +2,9 @@
   "description": "Classic value premium: investors extrapolate glamour growth and neglect cheaply valued firms, so high earnings-yield stocks earn compensation for holding unloved names; falsified if the top earnings-yield quintile shows no forward spread over the bottom quintile after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.008823849812992446,
-  "forward_sharpe": 0.018558781646546153,
+  "forward_days": 45,
+  "forward_return": 0.0011109551760992709,
+  "forward_sharpe": 0.1842167158047354,
   "slug": "earnings-yield-value-top-20-top-500-long-only-5cca16",
   "spec": {
     "costs_bps": 10,

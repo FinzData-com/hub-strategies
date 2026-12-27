@@ -2,9 +2,9 @@
   "description": "Price trends persist because information diffuses slowly among heterogeneous investors with limited attention; falsified if the 50/200 moving-average spread shows no cross-sectional predictive power after transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 43,
-  "forward_return": -0.09177236272324285,
-  "forward_sharpe": -0.6041298423850473,
+  "forward_days": 45,
+  "forward_return": -0.08016193917031789,
+  "forward_sharpe": -0.4723291993076578,
   "slug": "ma-cross-50-200-top-50-top-500-long-only-weekly-40e6e1",
   "spec": {
     "costs_bps": 10,

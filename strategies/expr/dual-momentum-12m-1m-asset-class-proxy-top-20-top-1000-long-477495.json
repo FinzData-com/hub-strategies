@@ -2,9 +2,9 @@
   "description": "Comparing 12-month momentum against 1-month momentum (as a crash filter) rotates into equities only when both agree, reducing momentum crash risk; falsified if forward max drawdown is not materially lower than standard 12M momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.08851634608609882,
-  "forward_sharpe": -0.8880632635371918,
+  "forward_days": 56,
+  "forward_return": -0.07381499682942305,
+  "forward_sharpe": -0.681999920306307,
   "slug": "dual-momentum-12m-1m-asset-class-proxy-top-20-top-1000-long-477495",
   "spec": {
     "costs_bps": 10,

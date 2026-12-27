@@ -2,9 +2,9 @@
   "description": "Slow moving-average crossovers mitigate microstructure noise and identify persistent regime shifts; the strategy is falsified if the 100/300-day crossover fails to exceed buy-and-hold after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 43,
-  "forward_return": -0.20907820633159835,
-  "forward_sharpe": -0.8407506516467466,
+  "forward_days": 45,
+  "forward_return": -0.20056958784879264,
+  "forward_sharpe": -0.7609555240797373,
   "slug": "slow-trend-crossover-100-300-top-500-long-only-f95443",
   "spec": {
     "costs_bps": 5,

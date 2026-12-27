@@ -2,9 +2,9 @@
   "description": "Combining sales yield with intermediate price momentum identifies cheap stocks already inflecting upward, a signal that should persist due to analyst underreaction; falsified if the blend fails to beat pure momentum after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.04453628407740262,
-  "forward_sharpe": -0.5690051470421718,
+  "forward_days": 45,
+  "forward_return": -0.032388315386008504,
+  "forward_sharpe": -0.3529647421121869,
   "slug": "sales-yield-momentum-blend-top-500-monthly-0e5d8e",
   "spec": {
     "costs_bps": 10,

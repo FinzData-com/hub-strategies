@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with positive 6-month momentum are undervalued winners; if long top quintile / short bottom quintile by earnings_yield * momentum yields zero or negative forward Sharpe after costs, the mispricing correction hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.00938632148684293,
-  "forward_sharpe": -0.19593892489173909,
+  "forward_days": 45,
+  "forward_return": -0.010297614835080071,
+  "forward_sharpe": -0.21922665105996367,
   "slug": "earnings-yield-momentum-long-short-top-500-ec7cca",
   "spec": {
     "costs_bps": 20,

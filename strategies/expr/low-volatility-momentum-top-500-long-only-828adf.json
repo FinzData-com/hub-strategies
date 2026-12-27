@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with positive momentum capture the low-vol anomaly while avoiding momentum crashes; falsified if forward Sharpe < 0.3 or volatility > 15% annualized.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.03779942643401424,
-  "forward_sharpe": -0.6217036953786037,
+  "forward_days": 44,
+  "forward_return": -0.025149043858361808,
+  "forward_sharpe": -0.35020814168898007,
   "slug": "low-volatility-momentum-top-500-long-only-828adf",
   "spec": {
     "costs_bps": 10,

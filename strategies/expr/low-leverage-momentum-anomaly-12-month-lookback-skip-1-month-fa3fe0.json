@@ -2,9 +2,9 @@
   "description": "Low-leverage firms face less financial distress risk, allowing momentum profits to compound without crash risk; if drawdowns and forward Sharpe are indistinguishable from high-leverage momentum, the leverage filter is irrelevant.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.10547473543787866,
-  "forward_sharpe": 6.858276260115011,
+  "forward_days": 11,
+  "forward_return": 0.1109753075353408,
+  "forward_sharpe": 6.369258691003192,
   "slug": "low-leverage-momentum-anomaly-12-month-lookback-skip-1-month-fa3fe0",
   "spec": {
     "costs_bps": 15,

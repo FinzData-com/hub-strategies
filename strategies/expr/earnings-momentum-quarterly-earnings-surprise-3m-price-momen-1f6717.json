@@ -2,9 +2,9 @@
   "description": "Post-earnings announcement drift combined with price momentum captures underreaction; if forward returns do not exceed price momentum alone after costs, the earnings signal adds no incremental alpha.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 12,
-  "forward_return": -0.026579228659271426,
-  "forward_sharpe": -2.6143364967335088,
+  "forward_days": 14,
+  "forward_return": -0.010117477871831149,
+  "forward_sharpe": -0.8076284893690064,
   "slug": "earnings-momentum-quarterly-earnings-surprise-3m-price-momen-1f6717",
   "spec": {
     "costs_bps": 20,

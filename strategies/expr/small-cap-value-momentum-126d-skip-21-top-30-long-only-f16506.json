@@ -2,9 +2,9 @@
   "description": "Small-cap value stocks exhibit stronger momentum persistence due to limited analyst coverage and higher arbitrage risk; falsified if forward Sharpe is not significantly higher than large-cap value momentum after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.06845024720185044,
-  "forward_sharpe": 16.11039535165315,
+  "forward_days": 8,
+  "forward_return": 0.08910229004286285,
+  "forward_sharpe": 17.442820156622034,
   "slug": "small-cap-value-momentum-126d-skip-21-top-30-long-only-f16506",
   "spec": {
     "costs_bps": 30,

@@ -2,9 +2,9 @@
   "description": "Low leverage (low debt/equity) stocks with strong momentum are more resilient; hypothesis fails if forward Sortino ratio < 0.5 or max leverage quintile outperforms.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": -0.09910583745886226,
-  "forward_sharpe": -2.0742451879992427,
+  "forward_days": 55,
+  "forward_return": -0.08735113755463852,
+  "forward_sharpe": -1.7568751170044137,
   "slug": "leverage-adjusted-momentum-top-1000-long-only-e9bc71",
   "spec": {
     "costs_bps": 12,

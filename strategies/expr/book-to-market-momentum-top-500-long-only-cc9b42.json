@@ -2,9 +2,9 @@
   "description": "Value stocks (high book-to-market) with positive momentum benefit from both mean reversion in valuation and continuation of price trends. Falsified if the interaction effect is negative or zero in Fama-MacBeth regressions controlling for size and momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.06267777709407274,
-  "forward_sharpe": -1.4467887024125414,
+  "forward_days": 45,
+  "forward_return": -0.048704720806842516,
+  "forward_sharpe": -1.054616188395541,
   "slug": "book-to-market-momentum-top-500-long-only-cc9b42",
   "spec": {
     "costs_bps": 10,

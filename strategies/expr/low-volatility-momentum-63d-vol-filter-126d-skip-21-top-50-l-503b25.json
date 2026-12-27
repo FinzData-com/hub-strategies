@@ -2,9 +2,9 @@
   "description": "Momentum in low-volatility stocks suffers less from crash risk and reversal; falsified if vol-filtered momentum shows no improvement in forward Sortino ratio versus unfiltered momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.03147715029038456,
-  "forward_sharpe": 34.124888919613554,
+  "forward_days": 8,
+  "forward_return": 0.04716579507528973,
+  "forward_sharpe": 41.52891400887578,
   "slug": "low-volatility-momentum-63d-vol-filter-126d-skip-21-top-50-l-503b25",
   "spec": {
     "costs_bps": 10,

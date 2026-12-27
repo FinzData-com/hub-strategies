@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks after volatility contraction should revert as yield is partially mispriced and risk is controlled; falsified if forward Sharpe is negative.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 27,
-  "forward_return": -0.004771972830805438,
-  "forward_sharpe": 0.020190963681994755,
+  "forward_days": 29,
+  "forward_return": 0.011336499668045619,
+  "forward_sharpe": 0.46577136702495003,
   "slug": "dividend-yield-mean-reversion-with-volatility-filter-7c61a4",
   "spec": {
     "costs_bps": 20,

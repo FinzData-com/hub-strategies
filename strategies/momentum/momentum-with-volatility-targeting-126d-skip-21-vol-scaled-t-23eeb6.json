@@ -2,7 +2,7 @@
   "description": "Scaling position sizes inversely to 63-day volatility reduces crash risk in momentum; if vol-targeting lowers Sharpe ratio vs. equal-weight after costs, the risk management destroys return efficiency.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "momentum-with-volatility-targeting-126d-skip-21-vol-scaled-t-23eeb6",

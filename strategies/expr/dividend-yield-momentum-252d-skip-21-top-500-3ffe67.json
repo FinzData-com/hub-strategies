@@ -2,9 +2,9 @@
   "description": "High-dividend stocks with momentum attract yield-seeking capital creating persistent flows; falsified if forward Sharpe \u2264 0.05 after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.04072706349331212,
-  "forward_sharpe": 6.8720937060046365,
+  "forward_days": 9,
+  "forward_return": 0.05146961316032583,
+  "forward_sharpe": 7.624054980361221,
   "slug": "dividend-yield-momentum-252d-skip-21-top-500-3ffe67",
   "spec": {
     "costs_bps": 10,

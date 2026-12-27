@@ -2,9 +2,9 @@
   "description": "High ROE firms with intermediate momentum (63d skip 21d) outperform due to persistent profitability trends; if forward Sharpe is not positive, the quality-momentum interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.12788672784136756,
-  "forward_sharpe": -2.4443429207126828,
+  "forward_days": 57,
+  "forward_return": -0.1158487381379516,
+  "forward_sharpe": -2.132880015806333,
   "slug": "quality-momentum-63d-skip-21-top-30-top-1000-long-only-07f10e",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield, high book to market and high sales yield should earn a value premium due to mispricing of distress and mean reversion in multiples, falsified if the composite value rank does not produce positive forward excess returns after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.046067820074647714,
-  "forward_sharpe": -1.6101847979514088,
+  "forward_days": 56,
+  "forward_return": -0.0302159985212046,
+  "forward_sharpe": -0.9817429565791734,
   "slug": "expr-value-composite-earnings-yield-a4cf75",
   "spec": {
     "costs_bps": 10,

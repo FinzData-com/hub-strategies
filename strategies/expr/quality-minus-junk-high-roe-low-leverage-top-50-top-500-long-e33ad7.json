@@ -2,9 +2,9 @@
   "description": "Profitable, low-leverage firms generate persistent cash flows that investors underweight because of demand for distressed lottery stocks; falsified if the quality long leg underperforms the junk short leg net of costs over the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": 0.010179913181784128,
-  "forward_sharpe": 0.8127994022626758,
+  "forward_days": 45,
+  "forward_return": 0.007420377701897074,
+  "forward_sharpe": 0.5873210907145544,
   "slug": "quality-minus-junk-high-roe-low-leverage-top-50-top-500-long-e33ad7",
   "spec": {
     "costs_bps": 10,

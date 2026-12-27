@@ -2,9 +2,9 @@
   "description": "A diversified factor composite exploiting independent risk premia (value, quality, momentum) should deliver more consistent returns; falsified if forward Sharpe does not exceed 0.6 after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": -0.0027873189633803586,
-  "forward_sharpe": -0.22949996857563637,
+  "forward_days": 12,
+  "forward_return": 0.00446780418957804,
+  "forward_sharpe": 0.5788457200383432,
   "slug": "multi-factor-composite-value-quality-momentum-top-30-long-on-17b2fe",
   "spec": {
     "costs_bps": 15,

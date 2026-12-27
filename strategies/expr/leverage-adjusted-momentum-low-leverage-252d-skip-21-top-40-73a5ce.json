@@ -2,9 +2,9 @@
   "description": "Low-leverage firms with strong momentum have lower distress risk and more sustainable earnings growth; falsified if forward Sharpe is not significantly above zero after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": 0.029702281784800943,
-  "forward_sharpe": 1.9784006793968179,
+  "forward_days": 12,
+  "forward_return": 0.03732422852519934,
+  "forward_sharpe": 2.2086697102812547,
   "slug": "leverage-adjusted-momentum-low-leverage-252d-skip-21-top-40-73a5ce",
   "spec": {
     "costs_bps": 15,

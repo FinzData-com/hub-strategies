@@ -2,9 +2,9 @@
   "description": "A 50-day SMA crossing above a 200-day SMA signals a structural regime shift to bullishness; falsified if the MA cross signal has a negative forward Sharpe.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 43,
-  "forward_return": -0.12078804761549766,
-  "forward_sharpe": -0.641942377746685,
+  "forward_days": 45,
+  "forward_return": -0.10951207449975275,
+  "forward_sharpe": -0.5293603556049981,
   "slug": "ma-cross-trend-follower-top-500-99ed4d",
   "spec": {
     "costs_bps": 5,

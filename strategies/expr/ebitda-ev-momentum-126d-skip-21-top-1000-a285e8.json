@@ -2,9 +2,9 @@
   "description": "Cash-flow-based valuation with intermediate momentum identifies financially healthy firms with persistent trends; falsified if forward Sharpe \u2264 0.1 after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.023161071616359052,
-  "forward_sharpe": 4.089081934230274,
+  "forward_days": 9,
+  "forward_return": 0.030504174379186733,
+  "forward_sharpe": 4.712843598434901,
   "slug": "ebitda-ev-momentum-126d-skip-21-top-1000-a285e8",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "Oversold RSI (<30) combined with positive 6-month momentum identifies temporary pullbacks in uptrends; if buying top 40 by momentum where rsi(14) < 30 fails to beat momentum-only after 15bps costs, the mean-reversion entry timing adds no value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.13597995473243263,
-  "forward_sharpe": -1.4590367350124387,
+  "forward_days": 56,
+  "forward_return": -0.11945246800539511,
+  "forward_sharpe": -1.2109351891777627,
   "slug": "rsi-mean-reversion-momentum-top-1000-6c9610",
   "spec": {
     "costs_bps": 15,

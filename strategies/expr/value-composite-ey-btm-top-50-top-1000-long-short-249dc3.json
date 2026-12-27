@@ -2,9 +2,9 @@
   "description": "Investors overextrapolate poor recent fundamentals and demand compensation for distress risk, so cheap stocks on earnings and book yield should carry a persistent spread; falsified if the long-short spread is indistinguishable from zero after costs or flips sign in the second half of the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": 0.004296481770101446,
-  "forward_sharpe": 0.20210646552717484,
+  "forward_days": 55,
+  "forward_return": 0.006332302818160995,
+  "forward_sharpe": 0.24642602856915918,
   "slug": "value-composite-ey-btm-top-50-top-1000-long-short-249dc3",
   "spec": {
     "costs_bps": 20,

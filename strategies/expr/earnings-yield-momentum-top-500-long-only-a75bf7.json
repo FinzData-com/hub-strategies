@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with 9m momentum skipping 1m represent undervalued improvers; if forward Sharpe <= 0.2, earnings yield adds no incremental signal to momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.08189523395764953,
-  "forward_sharpe": -1.128286151656479,
+  "forward_days": 45,
+  "forward_return": -0.07013801731350966,
+  "forward_sharpe": -0.9082158829713372,
   "slug": "earnings-yield-momentum-top-500-long-only-a75bf7",
   "spec": {
     "costs_bps": 10,

@@ -2,7 +2,7 @@
   "description": "EBITDA/EV captures operating cash flow yield; combined with momentum it targets profitable improvers; if the composite rank fails to outperform momentum after costs, the valuation metric adds no alpha.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "ebitda-ev-momentum-composite-12-1-month-top-30-long-only-e47fa9",

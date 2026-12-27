@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum outperform due to persistent profitability and investor underreaction; falsified if forward Sharpe <= 0 after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": -0.0896572809483529,
-  "forward_sharpe": -2.074782944991904,
+  "forward_days": 55,
+  "forward_return": -0.07984046948778711,
+  "forward_sharpe": -1.7813725952567503,
   "slug": "quality-momentum-top-1000-long-only-823db4",
   "spec": {
     "costs_bps": 10,

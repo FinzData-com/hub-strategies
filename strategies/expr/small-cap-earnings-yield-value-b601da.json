@@ -2,9 +2,9 @@
   "description": "Small firms with high earnings yields should combine a neglected-firm discount with cheap cash generation; falsified if small cheap firms do not outperform large cheap firms after costs or if the size component adds no incremental value.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.03701465402711046,
-  "forward_sharpe": -1.1369118290330067,
+  "forward_days": 56,
+  "forward_return": -0.03323876974098239,
+  "forward_sharpe": -0.9903134533366496,
   "slug": "small-cap-earnings-yield-value-b601da",
   "spec": {
     "costs_bps": 15,

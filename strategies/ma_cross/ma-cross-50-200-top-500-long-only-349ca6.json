@@ -2,9 +2,9 @@
   "description": "Golden cross (50-day > 200-day SMA) signals sustained institutional accumulation; falsified if forward Sharpe <= buy-and-hold after 10 bps costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 42,
-  "forward_return": -0.045972355369771956,
-  "forward_sharpe": -2.13534054237747,
+  "forward_days": 44,
+  "forward_return": -0.040435549907517965,
+  "forward_sharpe": -1.8111387865656134,
   "slug": "ma-cross-50-200-top-500-long-only-349ca6",
   "spec": {
     "costs_bps": 10,

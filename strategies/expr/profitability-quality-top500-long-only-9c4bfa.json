@@ -2,9 +2,9 @@
   "description": "High ROE combined with low leverage identifies firms with durable competitive advantages and lower bankruptcy risk; falsified if the quality-sorted portfolio does not outperform the universe median.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.07098804063438746,
-  "forward_sharpe": -0.9697583566363488,
+  "forward_days": 44,
+  "forward_return": -0.057262225847088066,
+  "forward_sharpe": -0.7180555345651881,
   "slug": "profitability-quality-top500-long-only-9c4bfa",
   "spec": {
     "costs_bps": 10,

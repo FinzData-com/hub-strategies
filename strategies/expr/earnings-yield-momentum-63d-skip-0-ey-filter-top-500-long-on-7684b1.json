@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with short-term momentum capture delayed fundamental recognition; falsified if forward Sharpe is not higher than the unfiltered 63d skip 0 momentum strategy (currently -0.540).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 13,
-  "forward_return": -0.038702086513197065,
-  "forward_sharpe": -4.305149950345903,
+  "forward_days": 15,
+  "forward_return": -0.021883014971403214,
+  "forward_sharpe": -2.045810426556045,
   "slug": "earnings-yield-momentum-63d-skip-0-ey-filter-top-500-long-on-7684b1",
   "spec": {
     "costs_bps": 20,

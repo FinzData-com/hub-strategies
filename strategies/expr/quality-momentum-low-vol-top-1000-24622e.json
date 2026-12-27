@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong 12-month momentum and low volatility represent 'quality growth' anomalies; if selecting top 30 by ROE * momentum / vol underperforms market-cap weighted benchmark net of costs, the quality-momentum interaction is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": 0.012442140307447946,
-  "forward_sharpe": 0.9390104540143016,
+  "forward_days": 56,
+  "forward_return": 0.026406261064528813,
+  "forward_sharpe": 1.8219451572551724,
   "slug": "quality-momentum-low-vol-top-1000-24622e",
   "spec": {
     "costs_bps": 15,

@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV (cheap) stocks with positive momentum vs low EBITDA/EV with negative momentum; falsified if long-short forward Sharpe < 0.3 after 15 bps per leg.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": 0.07917833059097568,
-  "forward_sharpe": 2.1318000549248457,
+  "forward_days": 44,
+  "forward_return": 0.07169306758410987,
+  "forward_sharpe": 1.8926879707362674,
   "slug": "ebitda-ev-momentum-top-500-long-short-052353",
   "spec": {
     "costs_bps": 15,

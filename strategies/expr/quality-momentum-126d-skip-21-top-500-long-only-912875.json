@@ -2,9 +2,9 @@
   "description": "High-quality firms with strong profitability and low leverage exhibit more persistent momentum because their earnings streams are more predictable and less prone to reversal, so combining quality screens with intermediate-term momentum should yield higher risk-adjusted returns than momentum alone; falsified if the quality-momentum portfolio's forward Sharpe is not statistically higher than the plain momentum benchmark after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 16,
-  "forward_return": 0.036295870101766825,
-  "forward_sharpe": 3.4394947729405247,
+  "forward_days": 18,
+  "forward_return": 0.0496488028031743,
+  "forward_sharpe": 4.348813385240059,
   "slug": "quality-momentum-126d-skip-21-top-500-long-only-912875",
   "spec": {
     "costs_bps": 20,

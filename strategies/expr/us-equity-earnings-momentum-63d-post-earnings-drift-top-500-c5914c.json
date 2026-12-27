@@ -2,9 +2,9 @@
   "description": "Post-earnings announcement drift persists due to investor underreaction; if 63-day momentum conditioned on positive earnings surprise (top quintile sales_yield change) fails to exceed unconditional momentum, the drift hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.0552799160737365,
-  "forward_sharpe": 9.917519029153198,
+  "forward_days": 9,
+  "forward_return": 0.06675681127156197,
+  "forward_sharpe": 10.4296231122142,
   "slug": "us-equity-earnings-momentum-63d-post-earnings-drift-top-500-c5914c",
   "spec": {
     "costs_bps": 25,

@@ -2,9 +2,9 @@
   "description": "Sales yield is less manipulated than earnings; combining with 12m momentum captures cheap improvers. If forward performance matches earnings-yield combo, sales yield adds no incremental signal.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.021064984268297282,
-  "forward_sharpe": 2.536788216436365,
+  "forward_days": 11,
+  "forward_return": 0.02862395011531138,
+  "forward_sharpe": 3.0763948750793846,
   "slug": "sales-yield-momentum-combo-12-month-lookback-top-3000-3e885f",
   "spec": {
     "costs_bps": 25,

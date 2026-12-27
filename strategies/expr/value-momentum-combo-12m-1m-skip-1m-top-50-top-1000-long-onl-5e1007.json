@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) with 12-month momentum skipping the most recent month captures both mean-reversion in valuation and delayed overreaction to fundamentals; falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": -0.09527219427590505,
-  "forward_sharpe": -2.0008700444165317,
+  "forward_days": 55,
+  "forward_return": -0.08672269538360633,
+  "forward_sharpe": -1.7612141788705953,
   "slug": "value-momentum-combo-12m-1m-skip-1m-top-50-top-1000-long-onl-5e1007",
   "spec": {
     "costs_bps": 10,

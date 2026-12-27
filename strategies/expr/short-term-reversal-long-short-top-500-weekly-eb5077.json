@@ -2,9 +2,9 @@
   "description": "Liquidity provision earns premium: buying recent losers and selling recent winners over 1-week horizon captures mean reversion; if 1-week reversal long/short yields negative net returns after 10bps costs, the premium is absent.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": 0.34819321558808514,
-  "forward_sharpe": 6.9475384956189155,
+  "forward_days": 45,
+  "forward_return": 0.34055799639610473,
+  "forward_sharpe": 6.592275542532626,
   "slug": "short-term-reversal-long-short-top-500-weekly-eb5077",
   "spec": {
     "costs_bps": 10,

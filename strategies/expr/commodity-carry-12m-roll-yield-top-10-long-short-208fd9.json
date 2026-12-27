@@ -2,9 +2,9 @@
   "description": "Positive roll yield in backwardated futures curves compensates for bearing inventory risk; falsified if carry strategy fails to outperform spot momentum after 2014 oil shock.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 3,
-  "forward_return": 0.027052710448888462,
-  "forward_sharpe": 46.414906003577705,
+  "forward_days": 4,
+  "forward_return": 0.032384874198703395,
+  "forward_sharpe": 29.432565220618272,
   "slug": "commodity-carry-12m-roll-yield-top-10-long-short-208fd9",
   "spec": {
     "costs_bps": 15,

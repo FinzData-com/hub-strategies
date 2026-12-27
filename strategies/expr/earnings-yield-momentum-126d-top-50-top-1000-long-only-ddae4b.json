@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong 126-day momentum represent undervalued trends; if the strategy fails to beat momentum alone after costs, the value signal adds no information.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.0864538283524523,
-  "forward_sharpe": -1.350272310817541,
+  "forward_days": 57,
+  "forward_return": -0.07842834747555172,
+  "forward_sharpe": -1.1808898696641885,
   "slug": "earnings-yield-momentum-126d-top-50-top-1000-long-only-ddae4b",
   "spec": {
     "costs_bps": 10,

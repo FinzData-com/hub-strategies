@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV (cheap on enterprise value basis) with 12-month momentum (skipping 1 month) captures value and trend in capital-structure-neutral terms; falsified if the combo does not beat standalone momentum or EBITDA/EV strategies.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.08928276925014467,
-  "forward_sharpe": -1.461477869049206,
+  "forward_days": 56,
+  "forward_return": -0.08259593212410521,
+  "forward_sharpe": -1.309086408649474,
   "slug": "ebitda-ev-momentum-12m-skip-1m-top-40-top-1000-long-only-03223b",
   "spec": {
     "costs_bps": 10,

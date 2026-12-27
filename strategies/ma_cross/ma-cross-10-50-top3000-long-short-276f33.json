@@ -2,9 +2,9 @@
   "description": "Fast-slow moving average crossovers exploit gradual information diffusion and investor underreaction to emerging trends; falsified if the signal produces negative alpha after realistic transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 53,
-  "forward_return": 0.06852924607733657,
-  "forward_sharpe": 1.209212251590118,
+  "forward_days": 55,
+  "forward_return": 0.04703965367895435,
+  "forward_sharpe": 0.861897047594561,
   "slug": "ma-cross-10-50-top3000-long-short-276f33",
   "spec": {
     "costs_bps": 12,

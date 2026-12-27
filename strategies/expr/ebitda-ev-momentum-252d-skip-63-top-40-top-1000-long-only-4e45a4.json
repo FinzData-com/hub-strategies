@@ -2,9 +2,9 @@
   "description": "EBITDA/EV (operating cash yield) combined with 1-year momentum skipping 1 quarter captures cash-generative firms with sustained improvement; EV denominator accounts for leverage differences. Falsified if strategy underperforms simple earnings yield momentum or shows negative alpha vs Fama-French 5-factor model.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.09235785948255815,
-  "forward_sharpe": -1.6262015893267288,
+  "forward_days": 53,
+  "forward_return": -0.08223681306230068,
+  "forward_sharpe": -1.390424220345386,
   "slug": "ebitda-ev-momentum-252d-skip-63-top-40-top-1000-long-only-4e45a4",
   "spec": {
     "costs_bps": 10,

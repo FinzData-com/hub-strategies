@@ -2,9 +2,9 @@
   "description": "Dividend yield and price momentum reflect income stability and growth expectations; the strategy is falsified if dividend yield dilutes standalone momentum alpha when combined.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.05223558762198843,
-  "forward_sharpe": -0.8187368530839627,
+  "forward_days": 45,
+  "forward_return": -0.03905308626258608,
+  "forward_sharpe": -0.5514881816329866,
   "slug": "dividend-momentum-blend-top-500-long-only-7e80c8",
   "spec": {
     "costs_bps": 10,

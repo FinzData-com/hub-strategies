@@ -2,9 +2,9 @@
   "description": "Short\u2011term 20/50 moving\u2011average crossovers capture transient trends and should generate excess returns; if not, hypothesis falsified.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 43,
-  "forward_return": -0.11873883128417495,
-  "forward_sharpe": -0.6428234068747207,
+  "forward_days": 45,
+  "forward_return": -0.11358329855649363,
+  "forward_sharpe": -0.5824463382359483,
   "slug": "20-50-ma-cross-momentum-b6bb11",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "Sales yield combined with intermediate momentum identifies financially healthy firms with improving fundamentals; falsified if forward Sharpe is not positive after 15 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 10,
-  "forward_return": -0.004136457439231522,
-  "forward_sharpe": -0.340144932601921,
+  "forward_days": 12,
+  "forward_return": 0.004797965962748618,
+  "forward_sharpe": 0.5804495904791969,
   "slug": "sales-yield-momentum-126d-skip-21-top-50-long-only-fbfed8",
   "spec": {
     "costs_bps": 15,

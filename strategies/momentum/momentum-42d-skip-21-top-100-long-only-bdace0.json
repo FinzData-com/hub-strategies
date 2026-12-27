@@ -2,9 +2,9 @@
   "description": "Shorter lookback momentum with skip avoids short term reversal while capturing intermediate trends, falsified if forward Sharpe is zero.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 54,
-  "forward_return": -0.24287397926594123,
-  "forward_sharpe": -2.7050135717085095,
+  "forward_days": 56,
+  "forward_return": -0.2378129176525391,
+  "forward_sharpe": -2.582612877215371,
   "slug": "momentum-42d-skip-21-top-100-long-only-bdace0",
   "spec": {
     "costs_bps": 10,

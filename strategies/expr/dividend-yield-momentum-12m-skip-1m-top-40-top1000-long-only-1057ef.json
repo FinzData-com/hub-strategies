@@ -2,9 +2,9 @@
   "description": "High dividend yield with momentum captures 'quality income' stocks where payouts signal confidence; total return should exceed high-yield only during drawdowns, falsified if max drawdown exceeds high-yield benchmark.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.11188673039102859,
-  "forward_sharpe": -2.633497650381089,
+  "forward_days": 56,
+  "forward_return": -0.10441918605742306,
+  "forward_sharpe": -2.3850900207963384,
   "slug": "dividend-yield-momentum-12m-skip-1m-top-40-top1000-long-only-1057ef",
   "spec": {
     "costs_bps": 10,

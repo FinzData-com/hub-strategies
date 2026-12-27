@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with positive momentum exhibit 'low-risk anomaly' persistence; combining vol filter with momentum reduces drawdowns while capturing upside. Falsified if forward Sharpe < 0.3 or volatility > 15% annualized.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.02701847007863245,
-  "forward_sharpe": -0.44374591275665237,
+  "forward_days": 45,
+  "forward_return": -0.013954682239341043,
+  "forward_sharpe": -0.156390412131543,
   "slug": "low-volatility-momentum-top-500-long-only-ac06f2",
   "spec": {
     "costs_bps": 10,

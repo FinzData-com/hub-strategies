@@ -2,9 +2,9 @@
   "description": "AQR's trend research blends 1-, 3- and 12-month signals for faster reaction to turning points. Holds every futures ETF whose blended 1/3/12-month return is positive. Falsified if it lags the 12-month-only version on Sharpe ratio and drawdown.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.1164926204822323,
-  "forward_sharpe": -3.340133337189392,
+  "forward_days": 51,
+  "forward_return": -0.12520099755465608,
+  "forward_sharpe": -3.563401811725697,
   "slug": "managed-futures-trend-1-3-and-12-month-blend-23-futures-etfs-1a2e56",
   "spec": {
     "costs_bps": 10,

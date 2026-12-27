@@ -2,9 +2,9 @@
   "description": "Long term moving average crossovers capture trend persistence in equity prices with lower turnover than short term signals, falsified if forward Sharpe does not exceed zero.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 54,
-  "forward_return": -0.10956318813914379,
-  "forward_sharpe": -1.3884978935419423,
+  "forward_days": 56,
+  "forward_return": -0.10010972944487384,
+  "forward_sharpe": -1.2192590237667589,
   "slug": "ma-cross-fast-50-slow-200-long-only-2e1220",
   "spec": {
     "costs_bps": 5,

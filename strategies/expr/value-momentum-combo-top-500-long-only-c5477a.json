@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and momentum (12m minus 1m return) captures complementary risk premia; if forward Sharpe is not positive, the combination adds no incremental alpha over standalone factors.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 42,
-  "forward_return": -0.06357132387603848,
-  "forward_sharpe": -1.072050928953206,
+  "forward_days": 44,
+  "forward_return": -0.05215344269568567,
+  "forward_sharpe": -0.8221637877872934,
   "slug": "value-momentum-combo-top-500-long-only-c5477a",
   "spec": {
     "costs_bps": 10,

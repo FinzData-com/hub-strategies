@@ -2,9 +2,9 @@
   "description": "Stocks with rising sales yield and positive short term returns reflect improving business efficiency and trend persistence; falsified if forward Sharpe does not exceed zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 48,
-  "forward_return": -0.03347606620044841,
-  "forward_sharpe": -1.816287512385166,
+  "forward_days": 50,
+  "forward_return": -0.01618532427426811,
+  "forward_sharpe": -0.7840633176814459,
   "slug": "sales-yield-trend-following-e81a86",
   "spec": {
     "costs_bps": 10,

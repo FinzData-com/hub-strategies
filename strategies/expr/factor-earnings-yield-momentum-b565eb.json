@@ -2,9 +2,9 @@
   "description": "Companies with high earnings yield and strong recent momentum should exhibit higher risk\u2011adjusted returns because earnings yield signals undervaluation while momentum captures trend persistence; the hypothesis is falsified if the combined ranking fails to outperform the benchmark over the back\u2011test period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.0884464347777455,
-  "forward_sharpe": -0.6980495530596811,
+  "forward_days": 45,
+  "forward_return": -0.06575257369537513,
+  "forward_sharpe": -0.4257738282698349,
   "slug": "factor-earnings-yield-momentum-b565eb",
   "spec": {
     "costs_bps": 10,

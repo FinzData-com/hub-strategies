@@ -2,9 +2,9 @@
   "description": "Earnings yield combined with low leverage should capture value with quality tilt because distressed firms are overpriced relative to fundamentals, and the effect should disappear if forward Sharpe is non-positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 58,
-  "forward_return": -0.04907826721134556,
-  "forward_sharpe": -0.9802492266428843,
+  "forward_days": 60,
+  "forward_return": -0.03749907604973057,
+  "forward_sharpe": -0.7030013051095712,
   "slug": "expr-value-quality-composite-rank-daea2b",
   "spec": {
     "costs_bps": 10,

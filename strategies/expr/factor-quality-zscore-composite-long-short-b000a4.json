@@ -2,9 +2,9 @@
   "description": "Combined quality metrics capture distress risk premium; falsified if zscored quality composite long short has zero forward Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 20,
-  "forward_return": 0.0009335382596094011,
-  "forward_sharpe": 0.23416615845332847,
+  "forward_days": 22,
+  "forward_return": 0.0007929090987068843,
+  "forward_sharpe": 0.1902678110358949,
   "slug": "factor-quality-zscore-composite-long-short-b000a4",
   "spec": {
     "costs_bps": 20,

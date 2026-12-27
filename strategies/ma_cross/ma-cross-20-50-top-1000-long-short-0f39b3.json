@@ -2,9 +2,9 @@
   "description": "Shorter-term MA cross (20/50) captures intermediate trends in broader universe with long/short implementation profiting from both uptrends and downtrends; falsified if long-short forward Sharpe is not significantly positive.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 52,
-  "forward_return": -0.02228483219665356,
-  "forward_sharpe": -1.944995599428444,
+  "forward_days": 54,
+  "forward_return": -0.02333810292448779,
+  "forward_sharpe": -2.00056078596953,
   "slug": "ma-cross-20-50-top-1000-long-short-0f39b3",
   "spec": {
     "costs_bps": 10,

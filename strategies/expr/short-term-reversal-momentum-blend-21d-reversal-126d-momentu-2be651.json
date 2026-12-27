@@ -2,9 +2,9 @@
   "description": "Short-term reversal provides liquidity provision premium that diversifies momentum crash risk; falsified if long-short blend does not improve forward Sharpe by >0.2 versus long-only momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.03988449513363035,
-  "forward_sharpe": 8.211878175801205,
+  "forward_days": 8,
+  "forward_return": 0.046304779117717354,
+  "forward_sharpe": 7.745838452377144,
   "slug": "short-term-reversal-momentum-blend-21d-reversal-126d-momentu-2be651",
   "spec": {
     "costs_bps": 25,

@@ -2,9 +2,9 @@
   "description": "Extreme 5-day returns reverse due to liquidity provision and overreaction correction, particularly in large-cap stocks; falsified if the strategy's Sharpe ratio is not positive after 15 bps transaction costs, or if returns do not decay monotonically with holding period from 1 to 20 days.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": 0.25625307430699173,
-  "forward_sharpe": 4.112096329037443,
+  "forward_days": 56,
+  "forward_return": 0.2535471552412636,
+  "forward_sharpe": 3.990878862986451,
   "slug": "short-term-reversal-5d-top-100-top-1000-long-short-1c2abe",
   "spec": {
     "costs_bps": 15,

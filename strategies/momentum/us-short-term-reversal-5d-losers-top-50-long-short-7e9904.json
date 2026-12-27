@@ -2,9 +2,9 @@
   "description": "Short-term reversal arises from liquidity provision and microstructure noise; if a 5-day loser/winner long-short portfolio yields a non-positive forward Sharpe after 20 bps costs, the reversal premium is arbitraged away.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 14,
-  "forward_return": -0.12518245772197545,
-  "forward_sharpe": -12.956291944146502,
+  "forward_days": 16,
+  "forward_return": -0.11521603703347283,
+  "forward_sharpe": -9.970532052253818,
   "slug": "us-short-term-reversal-5d-losers-top-50-long-short-7e9904",
   "spec": {
     "costs_bps": 20,

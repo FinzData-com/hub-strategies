@@ -2,9 +2,9 @@
   "description": "Oversold large caps (RSI<30) rebound due to institutional rebalancing; if buying weekly RSI<30 stocks fails to beat buy-and-hold after costs, the mean reversion signal is noise.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.05600886586331033,
-  "forward_sharpe": -0.6129924702108993,
+  "forward_days": 45,
+  "forward_return": -0.04056423284731736,
+  "forward_sharpe": -0.37129468150395756,
   "slug": "rsi-mean-reversion-long-only-top-500-weekly-fc3f93",
   "spec": {
     "costs_bps": 10,

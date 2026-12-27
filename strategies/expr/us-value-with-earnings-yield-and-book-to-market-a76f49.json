@@ -2,9 +2,9 @@
   "description": "Value premium persists because investors overextrapolate growth and require compensation for distress risk; falsified if a combined earnings yield and book-to-market long-short portfolio fails to beat the benchmark after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": -0.059896494559543156,
-  "forward_sharpe": -6.652314527868684,
+  "forward_days": 26,
+  "forward_return": -0.05793187149953494,
+  "forward_sharpe": -6.076116921320881,
   "slug": "us-value-with-earnings-yield-and-book-to-market-a76f49",
   "spec": {
     "costs_bps": 20,

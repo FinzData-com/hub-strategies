@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with strong short-term momentum exhibit the low-vol anomaly combined with momentum, yielding better risk-adjusted returns; falsified if forward volatility is not lower or Sharpe not higher than high-vol momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 41,
-  "forward_return": -0.014027178897038306,
-  "forward_sharpe": -0.7564972157071496,
+  "forward_days": 43,
+  "forward_return": -0.0021401252186177278,
+  "forward_sharpe": -0.0641493768709158,
   "slug": "low-vol-momentum-63d-skip-0-top-40-top-500-long-only-5c7581",
   "spec": {
     "costs_bps": 10,

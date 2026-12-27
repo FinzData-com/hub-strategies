@@ -2,9 +2,9 @@
   "description": "Enterprise-value multiples strip out capital-structure noise and give a cleaner cheapness signal that is less crowded than book-to-market, so mispricing decays more slowly; falsified if high EBITDA/EV stocks do not separate from the universe after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.029290442931064198,
-  "forward_sharpe": -0.8356156604393785,
+  "forward_days": 56,
+  "forward_return": -0.015565065339609552,
+  "forward_sharpe": -0.39137190399040994,
   "slug": "ev-value-ebitda-ev-top-50-top-1000-long-only-a01eff",
   "spec": {
     "costs_bps": 20,

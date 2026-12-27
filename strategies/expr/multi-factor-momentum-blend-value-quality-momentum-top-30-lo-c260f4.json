@@ -2,7 +2,7 @@
   "description": "Equal-weight combination of book-to-market, ROE, and 12-1 momentum captures three distinct premia; if the blend underperforms the best single factor after costs, factor diversification fails.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 0,
+  "forward_days": 1,
   "forward_return": 0.0,
   "forward_sharpe": 0.0,
   "slug": "multi-factor-momentum-blend-value-quality-momentum-top-30-lo-c260f4",

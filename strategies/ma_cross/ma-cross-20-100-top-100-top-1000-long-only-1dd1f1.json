@@ -2,9 +2,9 @@
   "description": "Institutional herding and gradual information diffusion create intermediate-horizon trends that a faster 20/100 crossover harvests earlier than slow signals; falsified if the crossover portfolio's path is indistinguishable from random entry on the same names.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 54,
-  "forward_return": -0.12896780290480325,
-  "forward_sharpe": -1.7882530069819274,
+  "forward_days": 56,
+  "forward_return": -0.12350052552330593,
+  "forward_sharpe": -1.6661096780691442,
   "slug": "ma-cross-20-100-top-100-top-1000-long-only-1dd1f1",
   "spec": {
     "costs_bps": 20,

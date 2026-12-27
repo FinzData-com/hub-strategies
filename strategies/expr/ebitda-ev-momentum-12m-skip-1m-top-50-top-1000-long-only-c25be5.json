@@ -2,9 +2,9 @@
   "description": "High EBITDA/EV stocks with strong 12-month momentum skipping 1 month exploit cash-flow value and momentum; falsified if forward Sharpe <= 0 or underperforms other value-momentum blends.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.07787092922329764,
-  "forward_sharpe": -1.2105056644938696,
+  "forward_days": 56,
+  "forward_return": -0.06857217397412163,
+  "forward_sharpe": -1.020460701484278,
   "slug": "ebitda-ev-momentum-12m-skip-1m-top-50-top-1000-long-only-c25be5",
   "spec": {
     "costs_bps": 10,

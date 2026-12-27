@@ -2,9 +2,9 @@
   "description": "Industry-level momentum captures sector rotation and slow information diffusion across peers; falsified if forward Sharpe <= 0.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.11348189717555823,
-  "forward_sharpe": 11.581149756631696,
+  "forward_days": 9,
+  "forward_return": 0.13880623644546097,
+  "forward_sharpe": 12.239944077870199,
   "slug": "industry-momentum-6m-industry-return-top-3-industries-long-4d1092",
   "spec": {
     "costs_bps": 20,

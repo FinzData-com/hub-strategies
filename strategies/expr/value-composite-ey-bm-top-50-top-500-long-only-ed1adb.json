@@ -2,9 +2,9 @@
   "description": "Cheap stocks on earnings yield and book-to-market earn a premium because investors overextrapolate recent fundamentals and demand compensation for distress risk; falsified if the cheap half shows no return spread versus the expensive half after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.034200101584460185,
-  "forward_sharpe": -0.5409008461520279,
+  "forward_days": 45,
+  "forward_return": -0.01680302020699076,
+  "forward_sharpe": -0.18163713397441267,
   "slug": "value-composite-ey-bm-top-50-top-500-long-only-ed1adb",
   "spec": {
     "costs_bps": 10,

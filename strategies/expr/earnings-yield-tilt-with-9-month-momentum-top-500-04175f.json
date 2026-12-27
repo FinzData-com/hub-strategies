@@ -2,9 +2,9 @@
   "description": "High earnings yield identifies cheap stocks with catalysts; adding intermediate momentum captures the re-rating phase. If the combo underperforms pure value or pure momentum, the interaction effect is spurious.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.029184065629503708,
-  "forward_sharpe": 3.086524918925189,
+  "forward_days": 11,
+  "forward_return": 0.03870268405947064,
+  "forward_sharpe": 3.6557301641332383,
   "slug": "earnings-yield-tilt-with-9-month-momentum-top-500-04175f",
   "spec": {
     "costs_bps": 15,

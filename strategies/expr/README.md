@@ -8,11 +8,11 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Fork: Claude Opus QVML, 126-day (6-1) momentum, 20 bps costs, last 12 months](https://data.finzdata.com/s/fork-claude-opus-qvml-126-day-6-1-momentum-20-bps-costs-last-06d56f) | expr | top500 | 0.88 | 34 | -1.13 |
 | [AI Trading Championship winner: Nemotron-3 Ultra quality-value-momentum](https://data.finzdata.com/s/ai-trading-championship-winner-nemotron-3-ultra-quality-valu-ac4c37) | expr | top500 | 0.66 | 52 | -0.31 |
 | [Futures trend · 12-month time-series momentum · 26 markets (after Moskowitz, Ooi & Pedersen 2012)](https://data.finzdata.com/s/futures-trend-12-month-time-series-momentum-26-markets-after-d80d07) | expr | custom | 0.60 | 32 | -2.73 |
-| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 44 | 0.00 |
+| [Bitcoin vs Ether dual momentum · 4-week · cash when both fall](https://data.finzdata.com/s/bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7) | expr | custom | 0.60 | 45 | 0.00 |
 | [AI Trading Championship 2nd: Claude Fable quality-momentum blend](https://data.finzdata.com/s/ai-trading-championship-2nd-claude-fable-quality-momentum-bl-4c837e) | expr | top500 | 0.59 | 52 | -0.43 |
 | [AI Trading Championship 2nd (11 models): Meta Muse Glimmer quality-value blend](https://data.finzdata.com/s/ai-trading-championship-2nd-11-models-meta-muse-glimmer-qual-f84ed1) | expr | top500 | 0.56 | 52 | -0.49 |
 | [AI Trading Championship 3rd: GPT-OSS-20B short-term momentum + value](https://data.finzdata.com/s/ai-trading-championship-3rd-gpt-oss-20b-short-term-momentum-321dcf) | expr | top500 | 0.54 | 52 | 0.88 |
-| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 44 | -1.31 |
+| [Crypto time-series momentum · 4-week · 10 large coins](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-10-large-coins-4aa4d7) | expr | custom | 0.54 | 45 | -1.37 |
 | [Round 2: HLE-Core-v2 Vol-Scaled Quality Momentum & Low-Beta](https://data.finzdata.com/s/round-2-hle-core-v2-vol-scaled-quality-momentum-low-beta-dafd61) | expr | top500 | 0.50 | 21 | -0.29 |
 | [Trend quality · top 50 · Top 1000 · long only](https://data.finzdata.com/s/trend-quality-top-50-top-1000-long-only-a59e09) | expr | top1000 | 0.45 | 64 | 0.03 |
 | [CV QA finzdata nova-finzdata-20261216T005012Z-zcinw0fp](https://data.finzdata.com/s/cv-qa-finzdata-nova-finzdata-20261216t005012z-zcinw0fp-550eab) | expr | custom | 0.45 | 6 | 0.00 |
@@ -82,7 +82,7 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [52-week high proximity · top 50 · Top 1000 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-1000-long-only-757c7a) | expr | top1000 | 0.00 | 56 | -1.54 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-24b3d3) | expr | top500 | 0.00 | 45 | -0.82 |
 | [52-week high proximity · top 50 · Top 500 · long only](https://data.finzdata.com/s/52-week-high-proximity-top-50-top-500-long-only-6e5c41) | expr | top500 | 0.00 | 45 | -0.56 |
-| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 31 | 0.00 |
+| [Bitcoin Mean Reversion · RSI(14) < 30 / > 70 · daily · long_short](https://data.finzdata.com/s/bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9) | expr | custom | 0.00 | 32 | 0.00 |
 | [Book to Market and Sales Yield Combined Value](https://data.finzdata.com/s/book-to-market-and-sales-yield-combined-value-89731a) | expr | top3000 | 0.00 | 39 | -1.56 |
 | [Book-to-Market + Earnings Yield Factor](https://data.finzdata.com/s/book-to-market-earnings-yield-factor-16bb9d) | expr | top500 | 0.00 | 44 | -0.09 |
 | [Book-to-market momentum · 126d skip 21 · top 1000](https://data.finzdata.com/s/book-to-market-momentum-126d-skip-21-top-1000-2c0fc4) | expr | top1000 | 0.00 | 9 | 5.38 |
@@ -103,9 +103,9 @@ Signals written as formulas over prices and fundamentals: low volatility, 52-wee
 | [Composite factor · value + quality + momentum · top 50 · long only](https://data.finzdata.com/s/composite-factor-value-quality-momentum-top-50-long-only-2d5d56) | expr | top1000 | 0.00 | 14 | 0.60 |
 | [Composite Factor Zscore Quality Value](https://data.finzdata.com/s/composite-factor-zscore-quality-value-1f686d) | expr | top1000 | 0.00 | 50 | 2.17 |
 | [Composite value quality size · top1000 · long short](https://data.finzdata.com/s/composite-value-quality-size-top1000-long-short-ca2b75) | expr | top1000 | 0.00 | 55 | 1.04 |
-| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 73 | -4.94 |
-| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 73 | -3.06 |
-| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 73 | -2.60 |
+| [Crypto cross-sectional momentum · 4-week · top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)](https://data.finzdata.com/s/crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2) | expr | custom | 0.00 | 74 | -4.87 |
+| [Crypto low volatility · 3 lowest-volatility of 15 coins](https://data.finzdata.com/s/crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da) | expr | custom | 0.00 | 74 | -3.11 |
+| [Crypto time-series momentum · 4-week · 15 coins, cash otherwise](https://data.finzdata.com/s/crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2) | expr | custom | 0.00 | 74 | -2.62 |
 | [Currency momentum · euro, yen, dollar index (after Menkhoff, Sarno, Schmeling & Schrimpf 2012)](https://data.finzdata.com/s/currency-momentum-euro-yen-dollar-index-after-menkhoff-sarno-571084) | expr | custom | 0.00 | 51 | 1.72 |
 | [Dist from High Momentum Top 1000 Long Only](https://data.finzdata.com/s/dist-from-high-momentum-top-1000-long-only-327a0d) | expr | top1000 | 0.00 | 56 | -0.96 |
 | [Dist High Reversal With Volume Filter](https://data.finzdata.com/s/dist-high-reversal-with-volume-filter-60dc10) | expr | top500 | 0.00 | 40 | -1.05 |

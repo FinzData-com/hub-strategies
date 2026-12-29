@@ -92,8 +92,8 @@
   {
     "dsr": 0.8173,
     "family": "ma_cross",
-    "forward_days": 44,
-    "forward_sharpe": 2.4208397543577864,
+    "forward_days": 45,
+    "forward_sharpe": 2.393172105652397,
     "slug": "bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71",
     "title": "Bitcoin trend \u00b7 20/100 moving average (after Liu & Tsyvinski 2021)",
     "universe": "custom",
@@ -182,8 +182,8 @@
   {
     "dsr": 0.7622,
     "family": "ma_cross",
-    "forward_days": 44,
-    "forward_sharpe": -5.29805987318931,
+    "forward_days": 45,
+    "forward_sharpe": -5.23214958534822,
     "slug": "bitcoin-trend-50-200-moving-average-2f29cd",
     "title": "Bitcoin trend \u00b7 50/200 moving average",
     "universe": "custom",
@@ -402,7 +402,7 @@
   {
     "dsr": 0.6192,
     "family": "ma_cross",
-    "forward_days": 44,
+    "forward_days": 45,
     "forward_sharpe": 0.0,
     "slug": "ether-trend-20-100-moving-average-c7c9b2",
     "title": "Ether trend \u00b7 20/100 moving average",
@@ -442,7 +442,7 @@
   {
     "dsr": 0.5966,
     "family": "expr",
-    "forward_days": 44,
+    "forward_days": 45,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-vs-ether-dual-momentum-4-week-cash-when-both-fall-32cfb7",
     "title": "Bitcoin vs Ether dual momentum \u00b7 4-week \u00b7 cash when both fall",
@@ -522,8 +522,8 @@
   {
     "dsr": 0.5371,
     "family": "expr",
-    "forward_days": 44,
-    "forward_sharpe": -1.309035770067379,
+    "forward_days": 45,
+    "forward_sharpe": -1.3726072008174777,
     "slug": "crypto-time-series-momentum-4-week-10-large-coins-4aa4d7",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 10 large coins",
     "universe": "custom",
@@ -582,8 +582,8 @@
   {
     "dsr": 0.4627,
     "family": "momentum",
-    "forward_days": 44,
-    "forward_sharpe": -3.776217524111376,
+    "forward_days": 45,
+    "forward_sharpe": -3.863839237793779,
     "slug": "crypto-large-cap-momentum-3-week-top-3-of-10-after-liu-tsyvi-a96f1a",
     "title": "Crypto large-cap momentum \u00b7 3-week \u00b7 top 3 of 10 (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1602,8 +1602,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 73,
-    "forward_sharpe": -4.370271362111155,
+    "forward_days": 74,
+    "forward_sharpe": -4.338370224515419,
     "slug": "bitcoin-50-200-moving-average-trend-2a424b",
     "title": "Bitcoin 50/200 moving-average trend",
     "universe": "custom",
@@ -1612,7 +1612,7 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 31,
+    "forward_days": 32,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-mean-reversion-rsi-14-30-70-daily-long-short-d527b9",
     "title": "Bitcoin Mean Reversion \u00b7 RSI(14) < 30 / > 70 \u00b7 daily \u00b7 long_short",
@@ -1622,7 +1622,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 18,
+    "forward_days": 19,
     "forward_sharpe": 0.0,
     "slug": "bitcoin-trend-50-200-ema-cross-long-only-c0b7c8",
     "title": "Bitcoin Trend \u00b7 50/200 EMA Cross \u00b7 Long Only",
@@ -1862,8 +1862,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 73,
-    "forward_sharpe": -4.937411206341933,
+    "forward_days": 74,
+    "forward_sharpe": -4.866480520687501,
     "slug": "crypto-cross-sectional-momentum-4-week-top-3-of-15-coins-aft-7e3ee2",
     "title": "Crypto cross-sectional momentum \u00b7 4-week \u00b7 top 3 of 15 coins (after Liu, Tsyvinski & Wu 2022)",
     "universe": "custom",
@@ -1872,8 +1872,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 73,
-    "forward_sharpe": -3.0563329978460407,
+    "forward_days": 74,
+    "forward_sharpe": -3.1142999955740196,
     "slug": "crypto-low-volatility-3-lowest-volatility-of-15-coins-2f84da",
     "title": "Crypto low volatility \u00b7 3 lowest-volatility of 15 coins",
     "universe": "custom",
@@ -1882,8 +1882,8 @@
   {
     "dsr": 0.0,
     "family": "expr",
-    "forward_days": 73,
-    "forward_sharpe": -2.6011181671180115,
+    "forward_days": 74,
+    "forward_sharpe": -2.6151090913455057,
     "slug": "crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2",
     "title": "Crypto time-series momentum \u00b7 4-week \u00b7 15 coins, cash otherwise",
     "universe": "custom",
@@ -2352,7 +2352,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 26,
+    "forward_days": 27,
     "forward_sharpe": 0.0,
     "slug": "dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d",
     "title": "Dual MA Trend \u00b7 20/100 EMA \u00b7 Bitcoin \u00b7 long only",
@@ -3372,8 +3372,8 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 73,
-    "forward_sharpe": -3.9156236456498887,
+    "forward_days": 74,
+    "forward_sharpe": -3.887444485827069,
     "slug": "ethereum-50-200-moving-average-trend-86a176",
     "title": "Ethereum 50/200 moving-average trend",
     "universe": "custom",
@@ -3382,7 +3382,7 @@
   {
     "dsr": 0.0,
     "family": "ma_cross",
-    "forward_days": 17,
+    "forward_days": 18,
     "forward_sharpe": 0.0,
     "slug": "ethereum-trend-50-200-ema-crossover-daily-e123dc",
     "title": "Ethereum trend \u00b7 50/200 EMA crossover \u00b7 daily",
@@ -4082,8 +4082,8 @@
   {
     "dsr": 0.0,
     "family": "momentum",
-    "forward_days": 13,
-    "forward_sharpe": -3.2444955786236886,
+    "forward_days": 14,
+    "forward_sharpe": -2.283080193327511,
     "slug": "international-equity-momentum-126d-skip-21-40-etfs-long-only-74114f",
     "title": "International Equity Momentum \u00b7 126d skip 21 \u00b7 40 ETFs \u00b7 Long Only",
     "universe": "custom",

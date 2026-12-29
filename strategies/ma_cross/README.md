@@ -5,14 +5,14 @@ Hold an asset while its fast moving average is above its slow one.
 | Strategy | Family | Universe | DSR | Forward days | Forward Sharpe |
 |---|---|---|---|---|---|
 | [/NQ 50/200 moving-average trend](https://data.finzdata.com/s/nq-50-200-moving-average-trend-913a48) | ma_cross | custom | 0.91 | 33 | -0.89 |
-| [Bitcoin trend · 20/100 moving average (after Liu & Tsyvinski 2021)](https://data.finzdata.com/s/bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71) | ma_cross | custom | 0.82 | 44 | 2.42 |
+| [Bitcoin trend · 20/100 moving average (after Liu & Tsyvinski 2021)](https://data.finzdata.com/s/bitcoin-trend-20-100-moving-average-after-liu-tsyvinski-2021-84ec71) | ma_cross | custom | 0.82 | 45 | 2.39 |
 | [/ES 50/200 moving-average trend](https://data.finzdata.com/s/es-50-200-moving-average-trend-f5bad3) | ma_cross | custom | 0.81 | 33 | -1.53 |
 | [/NQ 50/200 moving-average trend](https://data.finzdata.com/s/nq-50-200-moving-average-trend-92aa46) | ma_cross | custom | 0.81 | 31 | -1.38 |
 | [Futures trend · 50/200-day moving average · 26 markets](https://data.finzdata.com/s/futures-trend-50-200-day-moving-average-26-markets-1a2cfb) | ma_cross | custom | 0.79 | 34 | 0.00 |
-| [Bitcoin trend · 50/200 moving average](https://data.finzdata.com/s/bitcoin-trend-50-200-moving-average-2f29cd) | ma_cross | custom | 0.76 | 44 | -5.30 |
+| [Bitcoin trend · 50/200 moving average](https://data.finzdata.com/s/bitcoin-trend-50-200-moving-average-2f29cd) | ma_cross | custom | 0.76 | 45 | -5.23 |
 | [/ES 50/200 moving-average trend](https://data.finzdata.com/s/es-50-200-moving-average-trend-b6a8c3) | ma_cross | custom | 0.65 | 31 | -1.90 |
 | [/GC 50/200 moving-average trend](https://data.finzdata.com/s/gc-50-200-moving-average-trend-364d2a) | ma_cross | custom | 0.63 | 33 | 0.00 |
-| [Ether trend · 20/100 moving average](https://data.finzdata.com/s/ether-trend-20-100-moving-average-c7c9b2) | ma_cross | custom | 0.62 | 44 | 0.00 |
+| [Ether trend · 20/100 moving average](https://data.finzdata.com/s/ether-trend-20-100-moving-average-c7c9b2) | ma_cross | custom | 0.62 | 45 | 0.00 |
 | [/GC 50/200 moving-average trend](https://data.finzdata.com/s/gc-50-200-moving-average-trend-78a666) | ma_cross | custom | 0.44 | 31 | 0.00 |
 | [FDAX 50/200 moving-average trend](https://data.finzdata.com/s/fdax-50-200-moving-average-trend-b40c18) | ma_cross | custom | 0.37 | 33 | 0.06 |
 | [Futures trend · 50/200-day moving average · 26 markets](https://data.finzdata.com/s/futures-trend-50-200-day-moving-average-26-markets-f7a88b) | ma_cross | custom | 0.23 | 32 | 0.00 |
@@ -27,18 +27,18 @@ Hold an asset while its fast moving average is above its slow one.
 | [EURUSD trend · 20/100 moving average (spot)](https://data.finzdata.com/s/eurusd-trend-20-100-moving-average-spot-244c6b) | ma_cross | custom | 0.00 | 32 | 0.00 |
 | [20/50 MA Cross Momentum](https://data.finzdata.com/s/20-50-ma-cross-momentum-b6bb11) | ma_cross | top500 | 0.00 | 45 | -0.58 |
 | [50/200 MA Cross Trend](https://data.finzdata.com/s/50-200-ma-cross-trend-dcbabb) | ma_cross | top500 | 0.00 | 45 | -0.01 |
-| [Bitcoin 50/200 moving-average trend](https://data.finzdata.com/s/bitcoin-50-200-moving-average-trend-2a424b) | ma_cross | custom | 0.00 | 73 | -4.37 |
-| [Bitcoin Trend · 50/200 EMA Cross · Long Only](https://data.finzdata.com/s/bitcoin-trend-50-200-ema-cross-long-only-c0b7c8) | ma_cross | custom | 0.00 | 18 | 0.00 |
+| [Bitcoin 50/200 moving-average trend](https://data.finzdata.com/s/bitcoin-50-200-moving-average-trend-2a424b) | ma_cross | custom | 0.00 | 74 | -4.34 |
+| [Bitcoin Trend · 50/200 EMA Cross · Long Only](https://data.finzdata.com/s/bitcoin-trend-50-200-ema-cross-long-only-c0b7c8) | ma_cross | custom | 0.00 | 19 | 0.00 |
 | [Commodity futures trend · 50/200 MA · 15 markets · long_short](https://data.finzdata.com/s/commodity-futures-trend-50-200-ma-15-markets-long-short-cc899f) | ma_cross | custom | 0.00 | 8 | 0.97 |
 | [Dual MA Crossover · 20/100 EMA · S&P 500 futures long](https://data.finzdata.com/s/dual-ma-crossover-20-100-ema-s-p-500-futures-long-99a40e) | ma_cross | custom | 0.00 | 9 | 0.00 |
-| [Dual MA Trend · 20/100 EMA · Bitcoin · long only](https://data.finzdata.com/s/dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d) | ma_cross | custom | 0.00 | 26 | 0.00 |
+| [Dual MA Trend · 20/100 EMA · Bitcoin · long only](https://data.finzdata.com/s/dual-ma-trend-20-100-ema-bitcoin-long-only-5d553d) | ma_cross | custom | 0.00 | 27 | 0.00 |
 | [Earnings Yield Trend · 50/200 MA on earnings yield · Top 500 · Long Only](https://data.finzdata.com/s/earnings-yield-trend-50-200-ma-on-earnings-yield-top-500-lon-6049e0) | ma_cross | top500 | 0.00 | 31 | 1.17 |
 | [EEM 20/100 moving-average trend](https://data.finzdata.com/s/eem-20-100-moving-average-trend-5000af) | ma_cross | custom | 0.00 | 51 | -2.32 |
 | [EEM 50/200 moving-average trend](https://data.finzdata.com/s/eem-50-200-moving-average-trend-94bd5e) | ma_cross | custom | 0.00 | 51 | -3.53 |
 | [EFA 20/100 moving-average trend](https://data.finzdata.com/s/efa-20-100-moving-average-trend-b1d363) | ma_cross | custom | 0.00 | 51 | 0.00 |
 | [EFA 50/200 moving-average trend](https://data.finzdata.com/s/efa-50-200-moving-average-trend-c52fff) | ma_cross | custom | 0.00 | 51 | -0.61 |
-| [Ethereum 50/200 moving-average trend](https://data.finzdata.com/s/ethereum-50-200-moving-average-trend-86a176) | ma_cross | custom | 0.00 | 73 | -3.92 |
-| [Ethereum trend · 50/200 EMA crossover · daily](https://data.finzdata.com/s/ethereum-trend-50-200-ema-crossover-daily-e123dc) | ma_cross | custom | 0.00 | 17 | 0.00 |
+| [Ethereum 50/200 moving-average trend](https://data.finzdata.com/s/ethereum-50-200-moving-average-trend-86a176) | ma_cross | custom | 0.00 | 74 | -3.89 |
+| [Ethereum trend · 50/200 EMA crossover · daily](https://data.finzdata.com/s/ethereum-trend-50-200-ema-crossover-daily-e123dc) | ma_cross | custom | 0.00 | 18 | 0.00 |
 | [Fast trend 20-100 · top 1000 · daily](https://data.finzdata.com/s/fast-trend-20-100-top-1000-daily-ea561f) | ma_cross | top1000 | 0.00 | 56 | -1.90 |
 | [Fundamental‑Adjusted MA Cross](https://data.finzdata.com/s/fundamental-adjusted-ma-cross-3b6379) | ma_cross | top500 | 0.00 | 44 | -1.88 |
 | [GLD 20/100 moving-average trend](https://data.finzdata.com/s/gld-20-100-moving-average-trend-cf1e8e) | ma_cross | custom | 0.00 | 51 | 0.00 |

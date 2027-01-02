@@ -1,0 +1,24 @@
+{
+  "description": "Low leverage firms have less distress risk and more operational flexibility, allowing momentum profits to compound without interruption from financial distress. Falsified if forward Sharpe < 0.1 or max drawdown exceeds pure momentum by > 5%.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-leverage-momentum-12m-skip-1m-top-500-long-only-6bbcc5",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(leverage) < 0.3, rank(ret(252) - ret(21)), -1)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 40,
+    "universe": "top500"
+  },
+  "title": "Low Leverage Momentum \u00b7 12m Skip 1m \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

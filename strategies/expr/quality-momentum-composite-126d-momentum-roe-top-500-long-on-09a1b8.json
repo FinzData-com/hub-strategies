@@ -2,9 +2,9 @@
   "description": "High-quality firms with strong profitability (ROE) sustain momentum longer because earnings persistence reduces mean-reversion pressure; falsified if forward Sharpe \u2264 0 or underperforms pure momentum by >0.2 Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 31,
-  "forward_return": 0.012565298994073437,
-  "forward_sharpe": 0.49839664367442377,
+  "forward_days": 34,
+  "forward_return": 0.014037620311433852,
+  "forward_sharpe": 0.5145762483679398,
   "slug": "quality-momentum-composite-126d-momentum-roe-top-500-long-on-09a1b8",
   "spec": {
     "costs_bps": 20,

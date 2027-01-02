@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with positive momentum exploit the low-vol anomaly and trend following; if vol-adjusted momentum underperforms raw momentum, the risk-adjusted trend hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.016617788873703132,
-  "forward_sharpe": -0.7041612332665197,
+  "forward_days": 47,
+  "forward_return": -0.021264069916222317,
+  "forward_sharpe": -0.8862719669264679,
   "slug": "low-volatility-momentum-top-500-long-only-6ebe8b",
   "spec": {
     "costs_bps": 10,

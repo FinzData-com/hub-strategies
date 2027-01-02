@@ -2,9 +2,9 @@
   "description": "Holds every major coin whose own 28-day return is positive and sits in cash otherwise, testing whether crypto trends persist like futures trends do. Falsified if it does not cut drawdowns versus an equal-weight basket.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 75,
-  "forward_return": -0.12319176757955796,
-  "forward_sharpe": -2.770065239917498,
+  "forward_days": 79,
+  "forward_return": -0.12127996098706195,
+  "forward_sharpe": -1.6127913211853817,
   "slug": "crypto-time-series-momentum-4-week-15-coins-cash-otherwise-5bd4b2",
   "spec": {
     "costs_bps": 10,

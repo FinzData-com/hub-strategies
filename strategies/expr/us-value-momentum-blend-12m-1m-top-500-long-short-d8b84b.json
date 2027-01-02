@@ -1,0 +1,24 @@
+{
+  "description": "Combining value and momentum factors exploits their negative correlation; value captures mean-reversion in fundamentals while momentum captures behavioral underreaction. Falsified if forward Sharpe < 0.2 or max drawdown > 35% over 5+ years.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "us-value-momentum-blend-12m-1m-top-500-long-short-d8b84b",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "zscore(rank(book_to_market) + rank(earnings_yield)) + zscore(rank(ret(252) - ret(21)))",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 50,
+    "universe": "top500"
+  },
+  "title": "US Value-Momentum Blend \u00b7 12m/1m \u00b7 Top 500 \u00b7 Long-Short",
+  "universe": "top500"
+}

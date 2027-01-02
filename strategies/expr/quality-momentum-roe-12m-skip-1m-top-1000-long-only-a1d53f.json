@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12-month momentum (skipping recent month) represent profitable firms with persistent trends; the effect should vanish if ROE loses predictive power for future returns or if momentum crashes disproportionately affect high-quality stocks.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.05989884859116579,
-  "forward_sharpe": -1.1353575817525594,
+  "forward_days": 54,
+  "forward_return": -0.06043812538925741,
+  "forward_sharpe": -1.1091947838167993,
   "slug": "quality-momentum-roe-12m-skip-1m-top-1000-long-only-a1d53f",
   "spec": {
     "costs_bps": 10,

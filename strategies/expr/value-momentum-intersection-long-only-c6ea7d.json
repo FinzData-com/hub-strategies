@@ -2,9 +2,9 @@
   "description": "Stocks that are both cheap on book-to-market and have recent positive momentum earn a premium from value reversion and trend continuation, so intersection should be more robust than either alone; falsified if forward Sharpe <= 0.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 40,
-  "forward_return": -0.052116596420306194,
-  "forward_sharpe": -0.8362984783453857,
+  "forward_days": 43,
+  "forward_return": -0.059271232779083305,
+  "forward_sharpe": -0.9397379884238326,
   "slug": "value-momentum-intersection-long-only-c6ea7d",
   "spec": {
     "costs_bps": 10,

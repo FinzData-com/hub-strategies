@@ -2,9 +2,9 @@
   "description": "Value and momentum signals are negatively correlated, so combining them should diversify signal noise and dampen the crashes each suffers alone; falsified if the combined rank does not beat a pure 12-1 momentum rank of identical breadth after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.09061574495075686,
-  "forward_sharpe": -1.639116591548683,
+  "forward_days": 58,
+  "forward_return": -0.0991958218755844,
+  "forward_sharpe": -1.7509406980636768,
   "slug": "value-momentum-combo-btm-12-1-ret-top-50-top-1000-long-only-cc6036",
   "spec": {
     "costs_bps": 20,

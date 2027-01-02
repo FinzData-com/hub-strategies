@@ -2,9 +2,9 @@
   "description": "Short-term reversal driven by liquidity provision and overreaction; falsified if the strategy shows no positive forward Sharpe after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 21,
-  "forward_return": 0.04907929155595081,
-  "forward_sharpe": 2.381506466689879,
+  "forward_days": 24,
+  "forward_return": 0.03236075641807701,
+  "forward_sharpe": 1.492557689647286,
   "slug": "short-term-reversal-5-day-return-top-1000-long-short-74e40d",
   "spec": {
     "costs_bps": 10,

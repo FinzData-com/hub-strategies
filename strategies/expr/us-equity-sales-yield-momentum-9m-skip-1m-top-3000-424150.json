@@ -2,9 +2,9 @@
   "description": "Sales yield (revenue/EV) is less manipulated than earnings; momentum in high sales-yield firms captures improving top-line trends in reasonably valued companies. Using top 3000 captures smaller firms where revenue momentum is most informative. Falsified if forward Sharpe < 0.5 or turnover > 400% annually due to small-cap liquidity.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.0532002887636831,
-  "forward_sharpe": 10.570225511025109,
+  "forward_days": 10,
+  "forward_return": 0.04842053421281367,
+  "forward_sharpe": 6.729092938534034,
   "slug": "us-equity-sales-yield-momentum-9m-skip-1m-top-3000-424150",
   "spec": {
     "costs_bps": 30,

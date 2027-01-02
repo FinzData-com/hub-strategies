@@ -2,9 +2,9 @@
   "description": "Equity risk premium concentrates in Nov-Apr (Halloween effect); if momentum restricted to these months fails to beat annual momentum, the seasonal concentration hypothesis is falsified.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 44,
-  "forward_return": -0.15872118255105927,
-  "forward_sharpe": -0.863048734157634,
+  "forward_days": 47,
+  "forward_return": -0.1516796831701026,
+  "forward_sharpe": -0.7761301022100768,
   "slug": "seasonal-momentum-november-april-top-500-long-only-4851ba",
   "spec": {
     "costs_bps": 10,

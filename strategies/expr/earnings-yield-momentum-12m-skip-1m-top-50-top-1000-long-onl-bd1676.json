@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong 12-month momentum skipping 1 month capture both value and momentum premia; falsified if earnings yield adds no incremental alpha over price momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": -0.08864669730575492,
-  "forward_sharpe": -0.8383010171149505,
+  "forward_days": 49,
+  "forward_return": -0.09495926505427243,
+  "forward_sharpe": -0.8869613273310697,
   "slug": "earnings-yield-momentum-12m-skip-1m-top-50-top-1000-long-onl-bd1676",
   "spec": {
     "costs_bps": 10,

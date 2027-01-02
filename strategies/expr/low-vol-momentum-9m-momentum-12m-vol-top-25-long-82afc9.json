@@ -2,9 +2,9 @@
   "description": "Risk-adjusted momentum (momentum divided by trailing volatility) isolates compensation for systematic risk vs. behavioral effects; falsified if risk-adjusted version underperforms raw momentum in forward period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.00913980099316869,
-  "forward_sharpe": 6.133318126077185,
+  "forward_days": 7,
+  "forward_return": 0.026610727863567885,
+  "forward_sharpe": 9.747625500417522,
   "slug": "low-vol-momentum-9m-momentum-12m-vol-top-25-long-82afc9",
   "spec": {
     "costs_bps": 20,

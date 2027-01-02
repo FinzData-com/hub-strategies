@@ -2,9 +2,9 @@
   "description": "Scaling momentum by trailing volatility equalizes risk contribution across regimes; if risk-adjusted forward returns don't improve, volatility scaling merely reduces exposure without improving signal.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 11,
-  "forward_return": 0.03287817769947132,
-  "forward_sharpe": 3.1257747711252684,
+  "forward_days": 14,
+  "forward_return": 0.03965070678694094,
+  "forward_sharpe": 3.2540178954774586,
   "slug": "volatility-adjusted-momentum-12-month-rolling-vol-top-1000-5b9743",
   "spec": {
     "costs_bps": 20,

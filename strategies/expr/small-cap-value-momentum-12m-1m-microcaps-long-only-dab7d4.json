@@ -1,0 +1,24 @@
+{
+  "description": "Microcap value stocks with momentum are most neglected by institutional investors, creating stronger mispricing. Falsified if forward Sharpe < 0.1 after 30 bps costs or capacity < $10M at 20% turnover.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "small-cap-value-momentum-12m-1m-microcaps-long-only-dab7d4",
+  "spec": {
+    "costs_bps": 30,
+    "end": "2024-12-31",
+    "rebalance": "Q",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(log_mcap) > 0.7, rank(book_to_market) + rank(ret(252) - ret(21)), -1)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 100,
+    "universe": "top3000"
+  },
+  "title": "Small-Cap Value Momentum \u00b7 12m/1m \u00b7 Microcaps \u00b7 Long Only",
+  "universe": "top3000"
+}

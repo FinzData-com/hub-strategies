@@ -2,9 +2,9 @@
   "description": "Liquid large caps exhibit short-term mean reversion due to microstructure noise; if 5-day reversal fails to generate positive spread after 10bps costs, the liquidity-driven reversal hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": 0.3065036488268613,
-  "forward_sharpe": 6.189297944757056,
+  "forward_days": 47,
+  "forward_return": 0.2886492269880543,
+  "forward_sharpe": 5.573261078843805,
   "slug": "short-term-reversal-liquid-top-500-long-short-432272",
   "spec": {
     "costs_bps": 10,

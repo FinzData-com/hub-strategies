@@ -2,9 +2,9 @@
   "description": "One-month losers rebound and winners revert due to liquidity provision and overreaction; falsified if long/short forward Sharpe <= 0 after 20 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.07626578230116665,
-  "forward_sharpe": -0.5257327188483167,
+  "forward_days": 47,
+  "forward_return": -0.07500700676066951,
+  "forward_sharpe": -0.4946488973954336,
   "slug": "short-term-reversal-top-500-long-short-ff1bd9",
   "spec": {
     "costs_bps": 20,

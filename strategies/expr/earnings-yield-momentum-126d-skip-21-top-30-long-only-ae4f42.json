@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum represent undervalued improvers; falsified if the strategy's forward alpha versus value-only and momentum-only benchmarks is statistically indistinguishable from zero.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": 0.0667326758642397,
-  "forward_sharpe": 33.5438438979495,
+  "forward_days": 11,
+  "forward_return": 0.05892960184650908,
+  "forward_sharpe": 11.242352785608173,
   "slug": "earnings-yield-momentum-126d-skip-21-top-30-long-only-ae4f42",
   "spec": {
     "costs_bps": 15,

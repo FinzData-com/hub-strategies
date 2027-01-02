@@ -2,9 +2,9 @@
   "description": "Five-day reversal captures liquidity provision profits where short-term price pressure reverses; falsified if the strategy cannot generate positive returns after 15 bps round-trip costs given high turnover.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 62,
-  "forward_return": 0.10607541312720814,
-  "forward_sharpe": 1.2127883439259401,
+  "forward_days": 65,
+  "forward_return": 0.0940066153417558,
+  "forward_sharpe": 1.0743316287218578,
   "slug": "short-term-reversal-5d-top-100-top-1000-long-short-b93419",
   "spec": {
     "costs_bps": 15,

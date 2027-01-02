@@ -2,9 +2,9 @@
   "description": "S&P sector ETFs show momentum from business cycle persistence and institutional sector rotation flows that persist over quarterly horizons; falsified if forward Sharpe \u2264 0.2 after 10 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 14,
-  "forward_return": -0.016237745406572968,
-  "forward_sharpe": -2.1714800018639675,
+  "forward_days": 18,
+  "forward_return": -0.029051505798115773,
+  "forward_sharpe": -3.3703404098288483,
   "slug": "sector-rotation-63d-momentum-11-spdr-sectors-long-only-89f251",
   "spec": {
     "costs_bps": 10,

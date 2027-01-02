@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with low volatility tend to be underpriced quality, and volatility filtering reduces drawdowns. Falsified if forward Sharpe <= 0 after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.03684403125309077,
-  "forward_sharpe": -1.0983545828987853,
+  "forward_days": 58,
+  "forward_return": -0.04514390268024937,
+  "forward_sharpe": -1.3199625993966173,
   "slug": "expr-quality-earnings-yield-vol-filter-2ff34c",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Stocks with strong 126-day momentum (skipping 21 days) and high earnings yield represent profitable trends with fundamental backing; falsified if the earnings yield tilt fails to add forward alpha over the raw momentum signal.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 43,
-  "forward_return": -0.09206814671550134,
-  "forward_sharpe": -1.1165690332760514,
+  "forward_days": 46,
+  "forward_return": -0.09386812674834932,
+  "forward_sharpe": -1.1031190417283743,
   "slug": "earnings-yield-momentum-126d-skip-21-top-30-top500-long-only-a129d9",
   "spec": {
     "costs_bps": 10,

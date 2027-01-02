@@ -2,9 +2,9 @@
   "description": "Short-term RSI extremes in large caps reflect liquidity provision opportunities where institutional rebalancing creates predictable reversals; falsified if strategy profits disappear when restricting to stocks with >$10M daily dollar volume where liquidity provision is competitive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": 0.005344006255594502,
-  "forward_sharpe": 0.24433163803198418,
+  "forward_days": 48,
+  "forward_return": -0.00795633430391074,
+  "forward_sharpe": -0.07015952314001883,
   "slug": "rsi-mean-reversion-20d-top500-long-short-a2203c",
   "spec": {
     "costs_bps": 20,

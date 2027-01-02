@@ -2,9 +2,9 @@
   "description": "Stocks with high sales yield and high ROE should outperform due to profitable growth, and the hypothesis is falsified if the composite rank shows negative forward excess return.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": 0.011811293672967293,
-  "forward_sharpe": 0.4653333067584201,
+  "forward_days": 37,
+  "forward_return": 0.0017875113767011896,
+  "forward_sharpe": 0.17083660865373473,
   "slug": "growth-quality-composite-factor-954d5f",
   "spec": {
     "costs_bps": 10,

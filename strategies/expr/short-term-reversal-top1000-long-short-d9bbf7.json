@@ -2,9 +2,9 @@
   "description": "One-week losers rebound relative to winners because market makers earn inventory compensation for absorbing order flow imbalances; falsified if the reversal spread is negative net of transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": 0.30898896370073947,
-  "forward_sharpe": 3.3300166994052214,
+  "forward_days": 58,
+  "forward_return": 0.2927183169669014,
+  "forward_sharpe": 3.08599093459966,
   "slug": "short-term-reversal-top1000-long-short-d9bbf7",
   "spec": {
     "costs_bps": 15,

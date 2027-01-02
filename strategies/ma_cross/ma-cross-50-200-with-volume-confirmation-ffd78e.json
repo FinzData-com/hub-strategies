@@ -2,9 +2,9 @@
   "description": "A golden cross of 50 day vs 200 day moving average confirmed by rising volume should mark sustainable trend initiation, falsified if the signal generates no excess returns after transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 36,
-  "forward_return": -0.12024400000000002,
-  "forward_sharpe": -0.9887461572429943,
+  "forward_days": 39,
+  "forward_return": -0.11510100000000001,
+  "forward_sharpe": -0.8916914079128254,
   "slug": "ma-cross-50-200-with-volume-confirmation-ffd78e",
   "spec": {
     "costs_bps": 12,

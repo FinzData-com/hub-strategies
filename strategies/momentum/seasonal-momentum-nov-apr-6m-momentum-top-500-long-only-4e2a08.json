@@ -2,9 +2,9 @@
   "description": "The Halloween effect suggests stronger equity returns in Nov-Apr; a momentum signal active only in those months should outperform annual momentum; falsified if forward Sharpe is not higher.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 22,
-  "forward_return": 0.08917320602070622,
-  "forward_sharpe": 3.639165926759078,
+  "forward_days": 25,
+  "forward_return": 0.1113322999983799,
+  "forward_sharpe": 4.136416028211151,
   "slug": "seasonal-momentum-nov-apr-6m-momentum-top-500-long-only-4e2a08",
   "spec": {
     "costs_bps": 20,

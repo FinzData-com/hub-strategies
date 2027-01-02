@@ -2,9 +2,9 @@
   "description": "High dividend yield with momentum signals sustainable payouts and price trends; if the combined rank underperforms momentum alone after costs, dividend yield adds no incremental information.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": 0.0011855047190736379,
+  "forward_sharpe": 0.9812906472134585,
   "slug": "dividend-yield-momentum-12-1-month-top-30-long-only-4cdf74",
   "spec": {
     "costs_bps": 15,

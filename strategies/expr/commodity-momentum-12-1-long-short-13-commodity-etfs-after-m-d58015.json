@@ -2,9 +2,9 @@
   "description": "Long the 3 strongest and short the 3 weakest commodity ETFs by 12-1 month return, the long/short form tested in the paper. Falsified if the spread is not positive after 10 bps costs.",
   "dsr": 0.0262,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.026226596147394088,
-  "forward_sharpe": -0.36559262431476913,
+  "forward_days": 55,
+  "forward_return": -0.0011640179552214747,
+  "forward_sharpe": 0.11137029232105629,
   "slug": "commodity-momentum-12-1-long-short-13-commodity-etfs-after-m-d58015",
   "spec": {
     "costs_bps": 10,

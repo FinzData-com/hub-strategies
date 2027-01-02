@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield and strong 6-month momentum capture undervalued firms experiencing positive sentiment shifts; falsified if forward performance is indistinguishable from low earnings yield momentum portfolios.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.08383050986568918,
-  "forward_sharpe": -1.6518734718402146,
+  "forward_days": 59,
+  "forward_return": -0.08695622436357175,
+  "forward_sharpe": -1.663101717627484,
   "slug": "earnings-yield-momentum-6m-skip-1m-top-40-top-1000-long-only-eb710d",
   "spec": {
     "costs_bps": 10,

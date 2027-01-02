@@ -2,9 +2,9 @@
   "description": "Stocks with high profitability (ROE) and strong intermediate momentum outperform because quality screens reduce exposure to distressed firms that drive momentum crashes, falsified if forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.010462951507044904,
-  "forward_sharpe": 0.0,
+  "forward_days": 5,
+  "forward_return": 0.011849243871526083,
+  "forward_sharpe": 6.2118360139654545,
   "slug": "quality-momentum-126d-skip-21-top-500-long-only-7642a2",
   "spec": {
     "costs_bps": 20,

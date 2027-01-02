@@ -2,9 +2,9 @@
   "description": "Medium term mean reversion after short term trend exhaustion generates alpha in both long and short legs, falsified if long short forward Sharpe is not positive.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 45,
-  "forward_return": -0.056454719839280076,
-  "forward_sharpe": -0.8754664877700887,
+  "forward_days": 48,
+  "forward_return": -0.029385661467336677,
+  "forward_sharpe": -0.3528251633545296,
   "slug": "ma-cross-fast-20-slow-100-long-short-80d54c",
   "spec": {
     "costs_bps": 10,

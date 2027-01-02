@@ -1,0 +1,24 @@
+{
+  "description": "Low-volatility stocks with positive momentum outperform due to lottery-demand avoidance; falsified if forward Sharpe \u2264 0.3 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "low-volatility-momentum-126d-skip-21-vol-adjusted-top-50-lon-a0f02c",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(126) - ret(21)) - rank(vol(252))",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 50,
+    "universe": "top1000"
+  },
+  "title": "Low-volatility momentum \u00b7 126d skip 21 \u00b7 vol-adjusted \u00b7 top 50 \u00b7 long only",
+  "universe": "top1000"
+}

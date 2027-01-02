@@ -2,9 +2,9 @@
   "description": "Momentum in factor-model residuals captures pure stock-specific trends unexplained by market, size, value; falsified if residual momentum forward Sharpe is not higher than raw momentum after controlling for factor exposures.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 8,
-  "forward_return": 0.122072340722168,
-  "forward_sharpe": 5.755405762863117,
+  "forward_days": 11,
+  "forward_return": 0.06773768438430494,
+  "forward_sharpe": 2.7205365929204515,
   "slug": "residual-momentum-ff3-adjusted-126d-skip-21-top-50-long-only-e8a12f",
   "spec": {
     "costs_bps": 15,

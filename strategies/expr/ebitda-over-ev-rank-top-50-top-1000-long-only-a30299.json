@@ -2,9 +2,9 @@
   "description": "Enterprise multiples strip capital-structure noise and isolate operating cheapness that slow-moving institutional mandates underreact to; falsified if top ebitda_ev ranks do not separate from bottom ranks after costs over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.018575685019435517,
-  "forward_sharpe": -0.4888652736655664,
+  "forward_days": 59,
+  "forward_return": -0.030619129790956268,
+  "forward_sharpe": -0.8284386470991839,
   "slug": "ebitda-over-ev-rank-top-50-top-1000-long-only-a30299",
   "spec": {
     "costs_bps": 10,

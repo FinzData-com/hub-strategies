@@ -2,9 +2,9 @@
   "description": "High sales yield (low price-to-sales) stocks with 9-month momentum (skipping 1 month) identify cheap, trending firms less susceptible to accounting manipulation; falsified if forward Sharpe does not exceed momentum or sales yield alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.030102200050530326,
-  "forward_sharpe": -0.33377414762225244,
+  "forward_days": 48,
+  "forward_return": -0.032448392194551645,
+  "forward_sharpe": -0.3608076631053031,
   "slug": "sales-yield-momentum-9m-skip-1m-top-50-top-500-long-only-622cba",
   "spec": {
     "costs_bps": 10,

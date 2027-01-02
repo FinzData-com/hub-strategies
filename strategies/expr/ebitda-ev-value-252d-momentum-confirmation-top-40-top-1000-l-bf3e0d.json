@@ -2,9 +2,9 @@
   "description": "EBITDA/EV identifies cash-flow-based value with less accounting distortion; requiring positive 12-month momentum confirms the value trap is not deteriorating; falsified if the strategy underperforms a simple EBITDA/EV value strategy in a bear market (drawdown > 20%).",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.034665759720415745,
-  "forward_sharpe": -0.8325403655142517,
+  "forward_days": 59,
+  "forward_return": -0.03602518172170843,
+  "forward_sharpe": -0.83838841171918,
   "slug": "ebitda-ev-value-252d-momentum-confirmation-top-40-top-1000-l-bf3e0d",
   "spec": {
     "costs_bps": 10,

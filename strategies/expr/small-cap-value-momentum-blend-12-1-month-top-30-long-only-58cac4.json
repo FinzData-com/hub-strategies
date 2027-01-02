@@ -2,9 +2,9 @@
   "description": "Combining value (book-to-market) and momentum signals exploits distinct risk premia; if the blended rank portfolio fails to outperform either standalone signal after costs, the diversification benefit is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": -0.002670418869951341,
+  "forward_sharpe": -1.4300817861387594,
   "slug": "small-cap-value-momentum-blend-12-1-month-top-30-long-only-58cac4",
   "spec": {
     "costs_bps": 20,

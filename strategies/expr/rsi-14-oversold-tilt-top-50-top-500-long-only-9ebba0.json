@@ -2,9 +2,9 @@
   "description": "Oversold readings often reflect forced selling and panic rather than deteriorating fundamentals, so mean reversion should reward liquidity provision; falsified if low-RSI stocks fail to separate from high-RSI stocks after costs over the window.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.12429383151734985,
-  "forward_sharpe": -0.7827490618672664,
+  "forward_days": 48,
+  "forward_return": -0.1357888129417706,
+  "forward_sharpe": -0.8640750398004595,
   "slug": "rsi-14-oversold-tilt-top-50-top-500-long-only-9ebba0",
   "spec": {
     "costs_bps": 20,

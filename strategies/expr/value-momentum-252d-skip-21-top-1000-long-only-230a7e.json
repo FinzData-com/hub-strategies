@@ -2,9 +2,9 @@
   "description": "Cheap stocks with positive intermediate momentum benefit from dual re-rating catalysts as fundamental improvement coincides with price discovery, generating excess returns; falsified if forward Sharpe \u2264 0.2 after 25 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 14,
-  "forward_return": -0.007697169291282946,
-  "forward_sharpe": -0.42628037551523174,
+  "forward_days": 17,
+  "forward_return": -0.003519455948243988,
+  "forward_sharpe": -0.10043784485423361,
   "slug": "value-momentum-252d-skip-21-top-1000-long-only-230a7e",
   "spec": {
     "costs_bps": 25,

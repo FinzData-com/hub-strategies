@@ -2,9 +2,9 @@
   "description": "Post-earnings announcement drift reflects slow information diffusion; falsified if standardized unexpected earnings (SUE) shows zero forward alpha after 2015.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.0029722153351514624,
-  "forward_sharpe": 2.0706176770438502,
+  "forward_days": 7,
+  "forward_return": -0.011454975886366126,
+  "forward_sharpe": -3.9656086672090374,
   "slug": "earnings-momentum-4-qtr-earnings-surprise-top-25-long-2d2fc7",
   "spec": {
     "costs_bps": 25,

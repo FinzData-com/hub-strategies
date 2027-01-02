@@ -2,9 +2,9 @@
   "description": "One-month price moves are dominated by non-informational liquidity shocks that revert as liquidity providers are compensated for warehousing risk; falsified if the reversal long/short spread is non-positive after costs across the sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.0324758639339765,
-  "forward_sharpe": -0.4028881126793434,
+  "forward_days": 59,
+  "forward_return": -0.04111964501082699,
+  "forward_sharpe": -0.5346105113816048,
   "slug": "short-term-reversal-21d-top-50-top-1000-long-short-6915e3",
   "spec": {
     "costs_bps": 20,

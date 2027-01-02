@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong intermediate momentum represent profitable firms experiencing persistent positive fundamental surprises; the combination should outperform momentum alone by avoiding low-quality momentum crashes. Falsified if forward Sharpe is below 0.5 or drawdown exceeds 30% during momentum crash periods.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.03791219885990005,
-  "forward_sharpe": 18.27466350225173,
+  "forward_days": 10,
+  "forward_return": 0.040833380794341956,
+  "forward_sharpe": 11.990027494013246,
   "slug": "us-equity-quality-momentum-roe-6m-momentum-top-1000-7e524c",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "14-day RSI extremes identify overextended prices that revert due to short-term liquidity imbalances; falsified if the strategy cannot overcome bid-ask spreads and commissions at daily rebalancing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 62,
-  "forward_return": -0.09455449180484066,
-  "forward_sharpe": -2.3936996980388368,
+  "forward_days": 65,
+  "forward_return": -0.10797422648692967,
+  "forward_sharpe": -2.680953725843086,
   "slug": "rsi-mean-reversion-14d-top-50-top-1000-long-short-c757dd",
   "spec": {
     "costs_bps": 15,

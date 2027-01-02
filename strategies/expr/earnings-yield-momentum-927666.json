@@ -2,9 +2,9 @@
   "description": "Combining high earnings yield with strong momentum should outperform because earnings yield signals undervaluation and momentum signals trend; if the strategy underperforms, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.057751127132564806,
-  "forward_sharpe": -0.38975785624443804,
+  "forward_days": 47,
+  "forward_return": -0.06565778108414433,
+  "forward_sharpe": -0.4646470928885447,
   "slug": "earnings-yield-momentum-927666",
   "spec": {
     "costs_bps": 5,

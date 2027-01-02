@@ -2,9 +2,9 @@
   "description": "Removing sector returns from 12-month momentum isolates stock-specific information; falsified if sector-neutral momentum shows no forward alpha after 2015 when sector rotation dominated.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": -0.013217067227292434,
-  "forward_sharpe": -3.8285920705488126,
+  "forward_days": 7,
+  "forward_return": -0.06148310956089653,
+  "forward_sharpe": -10.304232050054194,
   "slug": "residual-momentum-12m-return-minus-sector-top-40-long-325458",
   "spec": {
     "costs_bps": 20,

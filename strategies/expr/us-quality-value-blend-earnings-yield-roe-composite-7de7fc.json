@@ -2,9 +2,9 @@
   "description": "High earnings yield and high ROE stocks should earn higher risk-adjusted returns due to quality and value effects, and the composite should underperform a random factor if the joint signal has no incremental explanatory power.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": -0.015032293254862994,
-  "forward_sharpe": -0.45123038556540207,
+  "forward_days": 33,
+  "forward_return": -0.02434982215525694,
+  "forward_sharpe": -0.7616454047493854,
   "slug": "us-quality-value-blend-earnings-yield-roe-composite-7de7fc",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "High ROE low leverage stocks should outperform high leverage low ROE due to distress avoidance and quality premium; falsified if forward Sharpe <=0.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 29,
-  "forward_return": -0.0016560606607400885,
-  "forward_sharpe": -0.23305596015272462,
+  "forward_days": 32,
+  "forward_return": -9.723842862696674e-05,
+  "forward_sharpe": 0.013205876892405086,
   "slug": "quality-minus-junk-roe-minus-leverage-long-short-bfcf0d",
   "spec": {
     "costs_bps": 20,

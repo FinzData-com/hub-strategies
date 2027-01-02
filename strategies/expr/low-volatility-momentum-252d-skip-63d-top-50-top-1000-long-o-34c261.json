@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with strong annual momentum skipping two quarters capture the low-vol anomaly while avoiding high-beta momentum crashes; falsified if the strategy's maximum drawdown exceeds that of the equal-weight universe index during the same period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.010462332214932313,
-  "forward_sharpe": -0.4195484431913292,
+  "forward_days": 59,
+  "forward_return": -0.019333783883462963,
+  "forward_sharpe": -0.7832384195315011,
   "slug": "low-volatility-momentum-252d-skip-63d-top-50-top-1000-long-o-34c261",
   "spec": {
     "costs_bps": 10,

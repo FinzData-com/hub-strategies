@@ -2,9 +2,9 @@
   "description": "Dividend yield signals income and stability, and when paired with momentum it should enhance performance; falsified if dividend\u2011yield\u2011momentum portfolios underperform.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.03404640326404762,
-  "forward_sharpe": -0.2989844901266813,
+  "forward_days": 48,
+  "forward_return": -0.035018119251358004,
+  "forward_sharpe": -0.30195940397108256,
   "slug": "factor-dividend-yield-and-momentum-953589",
   "spec": {
     "costs_bps": 10,

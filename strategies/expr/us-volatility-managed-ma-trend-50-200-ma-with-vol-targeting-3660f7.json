@@ -2,9 +2,9 @@
   "description": "Scaling MA trend position inversely to realized volatility reduces drawdowns during choppy regimes; if forward Sharpe is not higher than fixed-weight MA, vol targeting adds no risk-adjusted benefit.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 6,
-  "forward_return": 0.02932695780594119,
-  "forward_sharpe": 15.99639038571142,
+  "forward_days": 10,
+  "forward_return": 0.005937427262001194,
+  "forward_sharpe": 1.421732249131231,
   "slug": "us-volatility-managed-ma-trend-50-200-ma-with-vol-targeting-3660f7",
   "spec": {
     "costs_bps": 5,

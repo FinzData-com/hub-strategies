@@ -2,9 +2,9 @@
   "description": "Low leverage combined with stable dividend yield should provide a defensive premium as capital structure risk is priced and dividends signal cash flow quality, falsified by consistent underperformance versus market in forward tracking.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": -0.03721757420471916,
-  "forward_sharpe": -0.741845107446714,
+  "forward_days": 35,
+  "forward_return": -0.0501516034577385,
+  "forward_sharpe": -1.0133332338435908,
   "slug": "low-leverage-high-dividend-yield-factor-391f14",
   "spec": {
     "costs_bps": 10,

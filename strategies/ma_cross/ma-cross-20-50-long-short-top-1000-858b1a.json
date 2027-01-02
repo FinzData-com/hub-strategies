@@ -2,9 +2,9 @@
   "description": "Short term moving average cross exploits short term continuation and mean reversion cycles, so 20/50 cross with long short should be profitable net of costs; falsified if forward Sharpe <= 0.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
-  "forward_return": -0.059477,
-  "forward_sharpe": -2.421648463476961,
+  "forward_days": 54,
+  "forward_return": -0.04181900000000005,
+  "forward_sharpe": -1.5726898470751285,
   "slug": "ma-cross-20-50-long-short-top-1000-858b1a",
   "spec": {
     "costs_bps": 10,

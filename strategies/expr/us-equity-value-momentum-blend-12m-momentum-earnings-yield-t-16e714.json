@@ -2,9 +2,9 @@
   "description": "Combining value (earnings yield) with 12-month momentum exploits complementary risk premia; value captures mean-reversion in discount rates while momentum captures underreaction to fundamentals. Falsified if forward Sharpe is negative or not significantly higher than either standalone factor after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.0617655450957022,
-  "forward_sharpe": 13.491066702900243,
+  "forward_days": 10,
+  "forward_return": 0.05745923482446802,
+  "forward_sharpe": 8.820644762149707,
   "slug": "us-equity-value-momentum-blend-12m-momentum-earnings-yield-t-16e714",
   "spec": {
     "costs_bps": 20,

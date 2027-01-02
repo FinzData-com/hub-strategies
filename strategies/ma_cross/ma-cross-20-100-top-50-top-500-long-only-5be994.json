@@ -2,9 +2,9 @@
   "description": "Capital reallocates toward winning businesses only slowly and risk premia vary with regime, so intermediate trend signals capture persistent drift; falsified if the 20/100 cross long leg fails to beat buy-and-hold on the same universe after costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 45,
-  "forward_return": -0.1359099979971421,
-  "forward_sharpe": -1.720960263862375,
+  "forward_days": 48,
+  "forward_return": -0.13190531981905784,
+  "forward_sharpe": -1.6043516264301787,
   "slug": "ma-cross-20-100-top-50-top-500-long-only-5be994",
   "spec": {
     "costs_bps": 20,

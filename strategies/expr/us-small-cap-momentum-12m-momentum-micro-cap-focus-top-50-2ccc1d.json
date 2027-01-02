@@ -2,9 +2,9 @@
   "description": "Momentum is stronger in smaller, less-analyzed stocks due to slower information diffusion; if the strategy fails to beat large-cap momentum after costs, the size-dependent anomaly is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 18,
-  "forward_return": 0.05479899803010757,
-  "forward_sharpe": 2.931500400820957,
+  "forward_days": 21,
+  "forward_return": 0.04603419343855619,
+  "forward_sharpe": 2.274644529029029,
   "slug": "us-small-cap-momentum-12m-momentum-micro-cap-focus-top-50-2ccc1d",
   "spec": {
     "costs_bps": 30,

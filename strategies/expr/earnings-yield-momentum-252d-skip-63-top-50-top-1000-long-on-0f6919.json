@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with long-term momentum capture value and trend following while skipping intermediate reversal; falsified if forward returns do not exceed earnings yield or momentum alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.05623639632819155,
-  "forward_sharpe": -1.1715496094969484,
+  "forward_days": 57,
+  "forward_return": -0.06059154285353774,
+  "forward_sharpe": -1.2256168813685024,
   "slug": "earnings-yield-momentum-252d-skip-63-top-50-top-1000-long-on-0f6919",
   "spec": {
     "costs_bps": 10,

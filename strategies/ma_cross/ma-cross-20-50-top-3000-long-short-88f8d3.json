@@ -2,9 +2,9 @@
   "description": "Short term moving average cross exploits mean reversion and momentum at high frequency, falsified if forward tracking shows systematic underperformance versus buy and hold.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 43,
-  "forward_return": 0.020372999999999974,
-  "forward_sharpe": 0.5359686049448255,
+  "forward_days": 46,
+  "forward_return": 0.04119699999999993,
+  "forward_sharpe": 0.8922016681003336,
   "slug": "ma-cross-20-50-top-3000-long-short-88f8d3",
   "spec": {
     "costs_bps": 5,

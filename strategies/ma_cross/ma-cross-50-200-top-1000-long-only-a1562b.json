@@ -2,9 +2,9 @@
   "description": "Golden/death cross (50/200 SMA) reflects institutional trend mandates; if forward Sharpe <= 0.15, the signal is too slow for current market dynamics.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 56,
-  "forward_return": -0.029132459349532458,
-  "forward_sharpe": -1.191797809815236,
+  "forward_days": 59,
+  "forward_return": -0.031231743989482585,
+  "forward_sharpe": -1.2488027243503155,
   "slug": "ma-cross-50-200-top-1000-long-only-a1562b",
   "spec": {
     "costs_bps": 5,

@@ -2,9 +2,9 @@
   "description": "Momentum residuals after controlling for size and book-to-market capture pure trend effect; falsified if long-short forward Sharpe is not significantly positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": 0.010285190331317917,
-  "forward_sharpe": 0.7996950163543778,
+  "forward_days": 22,
+  "forward_return": 0.01412077206288953,
+  "forward_sharpe": 0.975051749377201,
   "slug": "us-residual-momentum-12m-momentum-orthogonal-to-size-value-t-22c3c3",
   "spec": {
     "costs_bps": 25,

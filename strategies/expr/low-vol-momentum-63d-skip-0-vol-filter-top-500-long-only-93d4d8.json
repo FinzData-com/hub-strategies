@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with momentum exhibit lottery-demand avoidance; falsified if vol-filtered momentum fails to improve Sharpe vs unfiltered momentum after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": -0.05110066091970722,
-  "forward_sharpe": -3.05486721692406,
+  "forward_days": 22,
+  "forward_return": -0.054378132877606844,
+  "forward_sharpe": -3.0113318799790783,
   "slug": "low-vol-momentum-63d-skip-0-vol-filter-top-500-long-only-93d4d8",
   "spec": {
     "costs_bps": 25,

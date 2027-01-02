@@ -2,9 +2,9 @@
   "description": "Anchoring bias makes investors treat the 52-week high as a resistance level, so stocks near their high keep drifting upward as the anchor dissolves; falsified if nearness to the high carries no information once momentum is controlled for.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.024281219138702514,
-  "forward_sharpe": -0.8245795954346056,
+  "forward_days": 48,
+  "forward_return": -0.02631431644349913,
+  "forward_sharpe": -0.8648677656384238,
   "slug": "52-week-high-proximity-top-50-top-500-long-only-24b3d3",
   "spec": {
     "costs_bps": 20,

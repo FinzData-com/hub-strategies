@@ -2,9 +2,9 @@
   "description": "Volatility targeting on MA trend reduces drawdowns; if vol-adjusted 50/200 does not improve forward Sharpe vs fixed position sizing, the risk management adds no value.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 14,
+  "forward_days": 17,
   "forward_return": -0.005015267752992769,
-  "forward_sharpe": -0.34060502722711655,
+  "forward_sharpe": -0.30939203219220746,
   "slug": "volatility-adjusted-ma-cross-50-200-with-vol-targeting-es-lo-0d3a89",
   "spec": {
     "costs_bps": 2,

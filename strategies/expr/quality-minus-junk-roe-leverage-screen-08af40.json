@@ -2,9 +2,9 @@
   "description": "High ROE combined with low leverage proxies for quality and should outperform due to lower distress risk and more stable cash flows; falsified if long-short portfolio shows zero or negative forward Sharpe after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.006123533507893852,
-  "forward_sharpe": -0.7663208239215414,
+  "forward_days": 53,
+  "forward_return": -0.0037016072875648565,
+  "forward_sharpe": -0.42851086229337715,
   "slug": "quality-minus-junk-roe-leverage-screen-08af40",
   "spec": {
     "costs_bps": 15,

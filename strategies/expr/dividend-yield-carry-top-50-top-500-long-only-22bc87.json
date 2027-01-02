@@ -2,9 +2,9 @@
   "description": "High-dividend-yield stocks embed a value and payout-discipline premium created by tax-sensitive and yield-seeking flows; falsified if the top-yield portfolio underperforms the bottom-yield portfolio net of costs over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.017928258116138407,
-  "forward_sharpe": -0.5402512523052722,
+  "forward_days": 48,
+  "forward_return": -0.030410334185731913,
+  "forward_sharpe": -0.9354892159543169,
   "slug": "dividend-yield-carry-top-50-top-500-long-only-22bc87",
   "spec": {
     "costs_bps": 10,

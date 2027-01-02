@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with strong 6m momentum capture 'low-risk anomaly' and trend persistence; falsified if forward Sharpe < 0.25 indicating volatility-momentum interaction is spurious.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.004121200768041899,
-  "forward_sharpe": 0.04748056588063358,
+  "forward_days": 48,
+  "forward_return": -0.005864939004036507,
+  "forward_sharpe": 0.011203038575446335,
   "slug": "low-vol-momentum-top-500-long-only-6b44f9",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "EBITDA/EV identifies cheap cash generators; combined with 9-month momentum skipping 1-month, it targets value-momentum convergence; if the composite rank fails to beat random selection after 20bps costs, the joint anomaly is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.052693323683014825,
-  "forward_sharpe": -0.34753145249297274,
+  "forward_days": 48,
+  "forward_return": -0.05610937734567856,
+  "forward_sharpe": -0.3745082307017633,
   "slug": "ebitda-ev-momentum-composite-top-500-b4ad54",
   "spec": {
     "costs_bps": 20,

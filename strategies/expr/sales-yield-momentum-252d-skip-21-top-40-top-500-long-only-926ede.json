@@ -2,9 +2,9 @@
   "description": "High sales yield combined with 1-year momentum (skip 1m) identifies profitable growth trends; if forward returns match random selection, the fundamental-momentum link is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 46,
-  "forward_return": -0.004424057349706634,
-  "forward_sharpe": 0.09317382159360381,
+  "forward_days": 49,
+  "forward_return": -0.001423340178302701,
+  "forward_sharpe": 0.1382949173096799,
   "slug": "sales-yield-momentum-252d-skip-21-top-40-top-500-long-only-926ede",
   "spec": {
     "costs_bps": 10,

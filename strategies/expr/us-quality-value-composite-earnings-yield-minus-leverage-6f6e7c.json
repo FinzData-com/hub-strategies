@@ -2,9 +2,9 @@
   "description": "Firms with high earnings yield and low leverage should outperform because distress risk and financial constraints are priced, while quality firms earn a compensation for lower distress; falsified if the long-short portfolio does not generate positive risk-adjusted returns after transaction costs over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 26,
-  "forward_return": -0.03739101473754325,
-  "forward_sharpe": -4.989381197655974,
+  "forward_days": 29,
+  "forward_return": -0.03816615321176953,
+  "forward_sharpe": -4.806010691749025,
   "slug": "us-quality-value-composite-earnings-yield-minus-leverage-6f6e7c",
   "spec": {
     "costs_bps": 20,

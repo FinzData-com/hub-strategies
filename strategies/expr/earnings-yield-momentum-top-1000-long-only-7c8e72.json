@@ -2,9 +2,9 @@
   "description": "Stocks with high earnings yield and strong intermediate momentum represent undervalued companies experiencing improving fundamentals. Falsified if the strategy fails to outperform a simple earnings yield sort or momentum sort in out-of-sample testing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.0831868769796501,
-  "forward_sharpe": -1.5215500635284147,
+  "forward_days": 59,
+  "forward_return": -0.09027453471687708,
+  "forward_sharpe": -1.6176638145009705,
   "slug": "earnings-yield-momentum-top-1000-long-only-7c8e72",
   "spec": {
     "costs_bps": 10,

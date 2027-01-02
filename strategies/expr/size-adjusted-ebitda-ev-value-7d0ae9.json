@@ -2,9 +2,9 @@
   "description": "High EBITDA over enterprise value adjusted for size captures mispriced growth assets and should earn premium; falsified if forward Sharpe is not significantly positive.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 50,
-  "forward_return": -0.041871390229976546,
-  "forward_sharpe": -0.8836344336894609,
+  "forward_days": 53,
+  "forward_return": -0.06100050104676047,
+  "forward_sharpe": -1.2873355274822733,
   "slug": "size-adjusted-ebitda-ev-value-7d0ae9",
   "spec": {
     "costs_bps": 12,

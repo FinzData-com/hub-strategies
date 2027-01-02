@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum capture value and momentum premia simultaneously; if the combined rank fails to beat momentum alone after costs, earnings yield adds no marginal signal.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": -0.004820878537857509,
+  "forward_sharpe": -4.407402435827671,
   "slug": "earnings-yield-momentum-12-1-month-top-30-long-only-f2b935",
   "spec": {
     "costs_bps": 15,

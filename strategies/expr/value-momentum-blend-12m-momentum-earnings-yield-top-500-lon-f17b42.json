@@ -2,9 +2,9 @@
   "description": "Combining 12-month price momentum with high earnings yield captures both trend persistence and fundamental undervaluation; if forward Sharpe remains negative the blend adds no incremental alpha over pure momentum.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 23,
-  "forward_return": 0.1289284616150812,
-  "forward_sharpe": 4.561605047172607,
+  "forward_days": 26,
+  "forward_return": 0.11931220253690822,
+  "forward_sharpe": 3.9298923757143376,
   "slug": "value-momentum-blend-12m-momentum-earnings-yield-top-500-lon-f17b42",
   "spec": {
     "costs_bps": 20,

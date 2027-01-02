@@ -2,9 +2,9 @@
   "description": "High ROE and low leverage indicate efficient, low\u2011risk firms that should outperform; falsified if high\u2011ROE low\u2011leverage stocks underperform.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": -0.021834142349681063,
-  "forward_sharpe": -0.016950042861640525,
+  "forward_days": 48,
+  "forward_return": -0.041682666482874,
+  "forward_sharpe": -0.24510840221286775,
   "slug": "factor-roe-vs-leverage-3747a9",
   "spec": {
     "costs_bps": 10,

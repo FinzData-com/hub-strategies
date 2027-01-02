@@ -2,9 +2,9 @@
   "description": "A 50 day moving average crossing above a 200 day moving average signals a regime shift from bear to bull as trend following exploits slow information diffusion, falsified if the cross generates no positive forward Sharpe after transaction costs.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 45,
-  "forward_return": -0.11886158242432932,
-  "forward_sharpe": -1.1401093166243759,
+  "forward_days": 48,
+  "forward_return": -0.11519431862547658,
+  "forward_sharpe": -1.0586507423728762,
   "slug": "ma-cross-50-200-top-500-long-only-71cfef",
   "spec": {
     "costs_bps": 10,

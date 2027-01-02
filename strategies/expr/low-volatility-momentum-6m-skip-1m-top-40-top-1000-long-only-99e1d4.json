@@ -2,9 +2,9 @@
   "description": "Low volatility stocks with intermediate momentum exhibit the low-vol anomaly combined with trend persistence; falsified if the strategy underperforms the market on a risk-adjusted basis in forward testing.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 55,
-  "forward_return": -0.019763670316829574,
-  "forward_sharpe": -0.9472745808886185,
+  "forward_days": 58,
+  "forward_return": -0.020964793737945464,
+  "forward_sharpe": -0.9689987771507901,
   "slug": "low-volatility-momentum-6m-skip-1m-top-40-top-1000-long-only-99e1d4",
   "spec": {
     "costs_bps": 10,

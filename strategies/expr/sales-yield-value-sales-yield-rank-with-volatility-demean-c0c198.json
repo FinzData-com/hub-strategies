@@ -2,9 +2,9 @@
   "description": "High sales yield captures cheap revenue generating assets and should outperform, falsified if demeaned signal shows no out-of-sample Sharpe improvement.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 34,
-  "forward_return": -0.008234443530072744,
-  "forward_sharpe": -0.14768568747274896,
+  "forward_days": 37,
+  "forward_return": -0.01729794001246121,
+  "forward_sharpe": -0.4154774951011717,
   "slug": "sales-yield-value-sales-yield-rank-with-volatility-demean-c0c198",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Cash-flow generative companies (high EBITDA/EV) with positive momentum outperform growth-only momentum; falsified if EBITDA/EV rank reduces the Sharpe.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.07963942363739529,
-  "forward_sharpe": -1.7745886683982999,
+  "forward_days": 59,
+  "forward_return": -0.08567428829010881,
+  "forward_sharpe": -1.8649942084952884,
   "slug": "ebitda-ev-momentum-top-1000-50e29e",
   "spec": {
     "costs_bps": 5,

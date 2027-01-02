@@ -2,9 +2,9 @@
   "description": "Dividend paying quality stocks should generate persistent premium due to cash flow stability, and the hypothesis is falsified if the long portfolio shows negative forward Sharpe over the test period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 30,
-  "forward_return": 0.008075419409115714,
-  "forward_sharpe": 0.4108510611701856,
+  "forward_days": 33,
+  "forward_return": -0.0008769238382739797,
+  "forward_sharpe": 0.07574391621108133,
   "slug": "dividend-yield-quality-screen-yield-times-roe-9c67c8",
   "spec": {
     "costs_bps": 15,

@@ -1,0 +1,25 @@
+{
+  "description": "Short-term reversal compensates liquidity providers for inventory risk; falsified if forward Sharpe \u2264 0.3 after 15 bps costs per leg.",
+  "dsr": 0.0,
+  "family": "momentum",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "short-term-reversal-5d-skip-1-liquidity-provision-top-100-lo-f40b0c",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "D",
+    "side": "long_short",
+    "signal": {
+      "lookback": 5,
+      "skip": 1,
+      "type": "momentum"
+    },
+    "start": "2015-01-01",
+    "top_n": 100,
+    "universe": "top500"
+  },
+  "title": "Short-term reversal \u00b7 5d skip 1 \u00b7 liquidity provision \u00b7 top 100 \u00b7 long/short",
+  "universe": "top500"
+}

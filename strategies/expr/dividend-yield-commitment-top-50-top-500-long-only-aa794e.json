@@ -2,9 +2,9 @@
   "description": "Managers commit cash only when earnings are sustainable, so a high dividend yield signals quality and disciplines agency costs; falsified if the yield spread carries no return spread outside ex-dividend capture windows or concentrates in distressed payers.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.011729132121577446,
-  "forward_sharpe": -0.3292983765672825,
+  "forward_days": 47,
+  "forward_return": -0.02448569139103307,
+  "forward_sharpe": -0.7445840134183664,
   "slug": "dividend-yield-commitment-top-50-top-500-long-only-aa794e",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "High earnings yield stocks with strong momentum represent mispriced fundamentals; falsified if combined signal shows no alpha over pure momentum or pure value benchmarks.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": -0.002163715761829277,
-  "forward_sharpe": 0.03724830217906361,
+  "forward_days": 22,
+  "forward_return": -0.011741548301564042,
+  "forward_sharpe": -0.37184066760208495,
   "slug": "value-momentum-252d-skip-21-earnings-yield-filter-top-1000-l-5eac73",
   "spec": {
     "costs_bps": 15,

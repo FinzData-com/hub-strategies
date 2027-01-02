@@ -2,9 +2,9 @@
   "description": "Requiring both positive absolute 12m return and strong relative momentum filters out 'momentum crashes' in bear markets; if the dual filter does not reduce maximum drawdown vs relative momentum alone, the absolute momentum condition adds no risk management.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 16,
-  "forward_return": -0.022123901835280235,
-  "forward_sharpe": -0.4085538507113958,
+  "forward_days": 19,
+  "forward_return": -0.041631807895352924,
+  "forward_sharpe": -0.9214733790818077,
   "slug": "us-dual-momentum-12m-absolute-relative-top-20-f106e3",
   "spec": {
     "costs_bps": 20,

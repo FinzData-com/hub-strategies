@@ -2,9 +2,9 @@
   "description": "Value stocks with momentum benefit from both mean-reversion and trend-following forces; falsified if forward Sharpe \u2264 0.2 after 12 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.03792541500095803,
-  "forward_sharpe": 5.380249803931785,
+  "forward_days": 12,
+  "forward_return": 0.026780505342107963,
+  "forward_sharpe": 3.0984600816280454,
   "slug": "book-to-market-momentum-126d-skip-21-top-1000-2c0fc4",
   "spec": {
     "costs_bps": 12,

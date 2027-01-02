@@ -2,9 +2,9 @@
   "description": "RSI < 30 identifies oversold large caps that rebound from panic selling; if mean reversion fails after 10bps costs, the behavioral overshoot hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 44,
-  "forward_return": -0.0777338590271337,
-  "forward_sharpe": -0.9694182882807907,
+  "forward_days": 47,
+  "forward_return": -0.0906003113028494,
+  "forward_sharpe": -1.1325925123339486,
   "slug": "rsi-mean-reversion-oversold-top-500-long-only-6da821",
   "spec": {
     "costs_bps": 10,

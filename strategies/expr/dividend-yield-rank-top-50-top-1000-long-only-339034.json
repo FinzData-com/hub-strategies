@@ -2,9 +2,9 @@
   "description": "Sustained dividends signal free-cash-flow credibility and serve a tax-driven income clientele whose demand supports payer prices; falsified if high dividend-yield ranks show no spread versus non-payers after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.029512579019011942,
-  "forward_sharpe": -0.9059395059078864,
+  "forward_days": 59,
+  "forward_return": -0.04357495897610675,
+  "forward_sharpe": -1.3096009106003925,
   "slug": "dividend-yield-rank-top-50-top-1000-long-only-339034",
   "spec": {
     "costs_bps": 10,

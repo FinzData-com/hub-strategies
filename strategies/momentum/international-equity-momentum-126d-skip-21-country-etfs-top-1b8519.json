@@ -2,9 +2,9 @@
   "description": "Cross-country momentum exploits global macro trends, valuation dispersion, and capital flows across developed markets; falsified if forward Sharpe is below 0.5 or if the strategy underperforms US-only momentum by >1.5% annualized after 15 bps costs.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 14,
-  "forward_return": -0.013213538842847261,
-  "forward_sharpe": -1.2806963209450908,
+  "forward_days": 18,
+  "forward_return": -0.02589555417860745,
+  "forward_sharpe": -2.2805758796000806,
   "slug": "international-equity-momentum-126d-skip-21-country-etfs-top-1b8519",
   "spec": {
     "costs_bps": 15,

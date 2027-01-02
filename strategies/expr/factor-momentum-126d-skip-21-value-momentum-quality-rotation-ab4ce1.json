@@ -1,0 +1,24 @@
+{
+  "description": "Factor momentum persists due to slow capital reallocation across styles; falsified if forward Sharpe \u2264 0.2 after 10 bps costs.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "factor-momentum-126d-skip-21-value-momentum-quality-rotation-ab4ce1",
+  "spec": {
+    "costs_bps": 10,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "rank(ret(126) - ret(21)) * rank(book_to_market) + rank(roe) * rank(earnings_yield)",
+      "type": "expr"
+    },
+    "start": "2015-01-01",
+    "top_n": 30,
+    "universe": "top1000"
+  },
+  "title": "Factor momentum \u00b7 126d skip 21 \u00b7 value/momentum/quality rotation \u00b7 long only",
+  "universe": "top1000"
+}

@@ -2,9 +2,9 @@
   "description": "'Betting Against Beta' argues leverage-constrained investors bid up high-risk stocks, so low-risk stocks earn higher risk-adjusted returns. Approximation: 252-day volatility instead of beta, no leverage to equalise risk. Falsified if the low-risk portfolio's Sharpe ratio is not above the benchmark's.",
   "dsr": 0.0004,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": 0.15589897442721568,
-  "forward_sharpe": 1.3919054032460108,
+  "forward_days": 56,
+  "forward_return": 0.17880383652252552,
+  "forward_sharpe": 1.495457453204852,
   "slug": "betting-against-beta-proxy-low-1-year-volatility-top-50-top-1bd36c",
   "spec": {
     "costs_bps": 10,

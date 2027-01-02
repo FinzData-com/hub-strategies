@@ -2,9 +2,9 @@
   "description": "Low-volatility stocks with positive momentum outperform due to constrained investor leverage and lottery demand; falsified if forward Sharpe \u2264 0.3 after 8 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 9,
-  "forward_return": 0.010600911525860068,
-  "forward_sharpe": 3.1656502446670545,
+  "forward_days": 12,
+  "forward_return": 0.0025584550023083352,
+  "forward_sharpe": 0.6326159461610695,
   "slug": "low-vol-anomaly-momentum-63d-lookback-top-500-9882e5",
   "spec": {
     "costs_bps": 8,

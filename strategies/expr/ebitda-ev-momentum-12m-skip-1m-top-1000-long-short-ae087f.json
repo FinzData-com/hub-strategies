@@ -1,0 +1,24 @@
+{
+  "description": "EBITDA/EV captures operating cash yield better than earnings yield; combined with momentum it identifies cheap improvers vs expensive deteriorators. Falsified if forward Sharpe < 0.25 or long leg contributes < 60% of alpha.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "ebitda-ev-momentum-12m-skip-1m-top-1000-long-short-ae087f",
+  "spec": {
+    "costs_bps": 20,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long_short",
+    "signal": {
+      "expr": "zscore(rank(ebitda_ev)) + zscore(rank(ret(252) - ret(21)))",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 40,
+    "universe": "top1000"
+  },
+  "title": "EBITDA/EV Momentum \u00b7 12m Skip 1m \u00b7 Top 1000 \u00b7 Long-Short",
+  "universe": "top1000"
+}

@@ -1,0 +1,24 @@
+{
+  "description": "Requiring both positive absolute momentum (vs cash) and strong relative momentum filters out bear-market rallies and reduces crash risk. Falsified if forward Sharpe < 0.2 or max drawdown > 25% during 2020/2022 drawdowns.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "dual-momentum-12m-absolute-12m-relative-top-500-long-only-0fc4c4",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(ret(252) > 0, rank(ret(252) - ret(21)), -1)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 20,
+    "universe": "top500"
+  },
+  "title": "Dual Momentum \u00b7 12m Absolute + 12m Relative \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

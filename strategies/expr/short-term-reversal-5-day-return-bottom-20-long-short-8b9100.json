@@ -2,9 +2,9 @@
   "description": "Liquidity provision and overreaction drive short-term reversal; falsified if strategy fails to generate positive forward Sharpe after 2010 when HFT reduced reversal profits.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 4,
-  "forward_return": 0.028442012745214296,
-  "forward_sharpe": 6.3570003211438335,
+  "forward_days": 7,
+  "forward_return": 0.0007682601558305358,
+  "forward_sharpe": 0.23081417152038042,
   "slug": "short-term-reversal-5-day-return-bottom-20-long-short-8b9100",
   "spec": {
     "costs_bps": 30,

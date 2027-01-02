@@ -2,9 +2,9 @@
   "description": "High profitability, cheap earnings, and low leverage should identify durable firms whose distress risk is underpriced; falsified if the composite does not beat the broad-universe median after costs or if leverage does not predict downside.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.04727663714299046,
-  "forward_sharpe": -1.5144809526387724,
+  "forward_days": 59,
+  "forward_return": -0.06148397463607169,
+  "forward_sharpe": -1.9299622932961562,
   "slug": "quality-value-with-balance-sheet-resilience-65ed01",
   "spec": {
     "costs_bps": 15,

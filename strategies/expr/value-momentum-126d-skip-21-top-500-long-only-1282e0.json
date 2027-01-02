@@ -2,9 +2,9 @@
   "description": "Combining book-to-market value with 126-day momentum exploits the negative correlation between value and momentum factors, falsified if the combined portfolio does not achieve a higher forward Sharpe than either factor alone.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 2,
-  "forward_return": 0.008704696207913587,
-  "forward_sharpe": 0.0,
+  "forward_days": 5,
+  "forward_return": 0.0016654368935740127,
+  "forward_sharpe": 0.9452252385083737,
   "slug": "value-momentum-126d-skip-21-top-500-long-only-1282e0",
   "spec": {
     "costs_bps": 20,

@@ -2,9 +2,9 @@
   "description": "Book to market proxies for value premium where cheap assets earn higher returns due to mean reversion and risk, falsified if long short portfolio shows no persistence in forward tracking period.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 36,
-  "forward_return": -0.05266786010617042,
-  "forward_sharpe": -4.2605045910293065,
+  "forward_days": 39,
+  "forward_return": -0.05766752608510861,
+  "forward_sharpe": -4.43446716355633,
   "slug": "book-to-market-value-factor-top-1000-273cc0",
   "spec": {
     "costs_bps": 10,

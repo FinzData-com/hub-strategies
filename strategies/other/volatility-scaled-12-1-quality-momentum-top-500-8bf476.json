@@ -1,0 +1,22 @@
+{
+  "description": "Hypothesis: risk-adjusted intermediate momentum avoids crash-prone high-volatility winners after realistic trading costs. Falsified if forward out-of-sample deflated Sharpe <= 0 or trails equal-weight top-500 benchmark.",
+  "dsr": 0.4699,
+  "family": "other",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "volatility-scaled-12-1-quality-momentum-top-500-8bf476",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2026-12-29",
+    "expr": "rank(ret(252) - ret(21)) - 0.5 * rank(vol(60))",
+    "rebalance": "M",
+    "side": "long",
+    "signal": "expr",
+    "start": "2026-01-13",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Volatility-Scaled 12-1 Quality Momentum (Top 500)",
+  "universe": "top500"
+}

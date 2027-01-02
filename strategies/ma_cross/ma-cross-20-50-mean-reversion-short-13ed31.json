@@ -2,9 +2,9 @@
   "description": "A death cross of 20 day vs 50 day moving average may capture short term overextension that reverts, falsified if the short side underperforms the long side in a long short implementation.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 35,
-  "forward_return": -0.04268807371715955,
-  "forward_sharpe": -0.42737369820576865,
+  "forward_days": 38,
+  "forward_return": -0.019038910186520264,
+  "forward_sharpe": -0.05059872473268093,
   "slug": "ma-cross-20-50-mean-reversion-short-13ed31",
   "spec": {
     "costs_bps": 20,

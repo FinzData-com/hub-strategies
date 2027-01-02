@@ -2,9 +2,9 @@
   "description": "'Do Industries Explain Momentum?' showed industry momentum drives much of stock momentum. Approximation: rank the 9 SPDR sector ETFs on 252-day return and hold the top 3. Falsified if it fails to beat equal-weight sectors.",
   "dsr": 0.4125,
   "family": "expr",
-  "forward_days": 51,
-  "forward_return": -0.0488480731378389,
-  "forward_sharpe": -0.6329989043068817,
+  "forward_days": 55,
+  "forward_return": -0.05367199127287903,
+  "forward_sharpe": -0.6832076340142358,
   "slug": "sector-momentum-12-month-top-3-of-9-sectors-after-moskowitz-93b4df",
   "spec": {
     "costs_bps": 10,

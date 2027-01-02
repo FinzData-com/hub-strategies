@@ -2,9 +2,9 @@
   "description": "High ROE and low leverage stocks with medium-term momentum should persist due to quality-driven cash flow stability, falsified if the long-short portfolio shows negative forward Sharpe over the full sample.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 38,
-  "forward_return": 0.01982789964852749,
-  "forward_sharpe": 0.8805282879731896,
+  "forward_days": 41,
+  "forward_return": 0.03834787702500719,
+  "forward_sharpe": 1.533022138072233,
   "slug": "expr-quality-momentum-skip-factor-top-500-92b6f5",
   "spec": {
     "costs_bps": 10,

@@ -2,9 +2,9 @@
   "description": "Short-term reversal arises from liquidity provision; if buying 5-day losers in top1000 (ex-top200) and selling winners fails positive Sharpe after 50 bps costs, microstructure-driven reversal is arbitraged away.",
   "dsr": 0.0,
   "family": "momentum",
-  "forward_days": 9,
-  "forward_return": -0.05277361579221629,
-  "forward_sharpe": -9.421783176477,
+  "forward_days": 12,
+  "forward_return": -0.05686120924729998,
+  "forward_sharpe": -8.406691053108753,
   "slug": "us-equity-short-term-reversal-5d-losers-top-1000-liquid-fcc7aa",
   "spec": {
     "costs_bps": 50,

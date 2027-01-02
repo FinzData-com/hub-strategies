@@ -2,9 +2,9 @@
   "description": "Firms with improving earnings yield and low realized volatility should outperform because the market underreacts to fundamental revisions and volatility predicts downside risk, falsified if forward Sharpe is not positive after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 32,
-  "forward_return": -0.07068255628552744,
-  "forward_sharpe": -1.7233975382538793,
+  "forward_days": 35,
+  "forward_return": -0.07953428059907319,
+  "forward_sharpe": -1.8738558828655827,
   "slug": "earnings-yield-momentum-with-volatility-scaling-fd8f08",
   "spec": {
     "costs_bps": 10,

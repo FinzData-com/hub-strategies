@@ -2,9 +2,9 @@
   "description": "High dividend yield stocks that have recently underperformed may revert as income demand reasserts, but only when volatility is low enough to avoid distress, falsified if the long-short spread is indistinguishable from zero after costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 36,
-  "forward_return": 0.035428000000000015,
-  "forward_sharpe": 1.3645658326675216,
+  "forward_days": 39,
+  "forward_return": 0.022234000000000087,
+  "forward_sharpe": 0.8513035046946621,
   "slug": "expr-dividend-yield-reversal-with-volatility-filter-3a0c89",
   "spec": {
     "costs_bps": 10,

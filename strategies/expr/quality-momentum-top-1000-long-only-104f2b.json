@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong 12-month momentum reflect sustainable competitive advantages; falsified if forward Sharpe does not exceed 0.3 after transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 54,
-  "forward_return": -0.10569807361717587,
-  "forward_sharpe": -1.9806929874946972,
+  "forward_days": 57,
+  "forward_return": -0.10621107828551835,
+  "forward_sharpe": -1.9297712103091114,
   "slug": "quality-momentum-top-1000-long-only-104f2b",
   "spec": {
     "costs_bps": 10,

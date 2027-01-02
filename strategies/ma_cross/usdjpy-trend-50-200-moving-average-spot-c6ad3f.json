@@ -2,9 +2,9 @@
   "description": "Holds USDJPY while its 50-day average is above its 200-day average, cash otherwise. The yen is the classic policy-driven trending currency. Falsified if Bank of Japan interventions break the trend too often. Backtested on FinzData FX daily closes (spot: the price change only, no interest differential), costs as stated, re-run free on full history.",
   "dsr": 0.0836,
   "family": "ma_cross",
-  "forward_days": 32,
-  "forward_return": 0.006793999999999967,
-  "forward_sharpe": 3.856863821031854,
+  "forward_days": 36,
+  "forward_return": 0.012475999999999932,
+  "forward_sharpe": 4.462811810007947,
   "slug": "usdjpy-trend-50-200-moving-average-spot-c6ad3f",
   "spec": {
     "costs_bps": 2,

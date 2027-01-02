@@ -2,9 +2,9 @@
   "description": "High ROE stocks with strong 6-month momentum (skipping 1 month) should outperform due to quality persistence and trend continuation; falsified if long/short forward Sharpe < 0.25 after 18 months.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 45,
-  "forward_return": 0.0247223773186922,
-  "forward_sharpe": 0.7478694699192929,
+  "forward_days": 48,
+  "forward_return": 0.045932788944723635,
+  "forward_sharpe": 1.238417879940618,
   "slug": "quality-momentum-6m-skip-1m-top-30-top-500-long-short-fbdf39",
   "spec": {
     "costs_bps": 15,

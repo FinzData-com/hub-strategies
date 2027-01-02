@@ -2,9 +2,9 @@
   "description": "Dual momentum requires both positive absolute 12-month trend (time-series) and top cross-sectional 6-month rank; this filters out momentum stocks in downtrends and reduces crash risk. Falsified if the time-series filter reduces returns more than it reduces drawdown (Calmar ratio not improved) or forward Sharpe < 0.6.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 7,
-  "forward_return": 0.05650636580322077,
-  "forward_sharpe": 17.124880046718165,
+  "forward_days": 10,
+  "forward_return": 0.07347872667325528,
+  "forward_sharpe": 16.46885639889787,
   "slug": "us-equity-dual-momentum-12m-time-series-6m-cross-sectional-t-69cfa6",
   "spec": {
     "costs_bps": 20,

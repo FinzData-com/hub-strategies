@@ -2,9 +2,9 @@
   "description": "Stocks with rising earnings yields and positive price momentum reflect improving fundamentals not yet fully priced; if the composite signal fails to generate positive alpha relative to a Fama-French 5-factor model over the sample, the hypothesis is falsified.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 24,
-  "forward_return": 0.07247027470048573,
-  "forward_sharpe": 4.365966800667634,
+  "forward_days": 27,
+  "forward_return": 0.06969271447497172,
+  "forward_sharpe": 3.888958217335672,
   "slug": "us-earnings-momentum-3m-price-momentum-earnings-yield-change-255c24",
   "spec": {
     "costs_bps": 10,

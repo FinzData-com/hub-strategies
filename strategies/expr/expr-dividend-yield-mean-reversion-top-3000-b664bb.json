@@ -2,9 +2,9 @@
   "description": "Extreme dividend yield deviations revert as payout policy normalizes, generating short-term contrarian returns, falsified if the strategy underperforms the median forward tracked strategy in the library.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 47,
-  "forward_return": -0.02630699999999997,
-  "forward_sharpe": -0.5884701061308067,
+  "forward_days": 50,
+  "forward_return": -0.04586100000000004,
+  "forward_sharpe": -1.0725249167598896,
   "slug": "expr-dividend-yield-mean-reversion-top-3000-b664bb",
   "spec": {
     "costs_bps": 15,

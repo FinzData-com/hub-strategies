@@ -2,9 +2,9 @@
   "description": "Time-series trend following: holding TLT only while its 20-day average is above its 100-day average should cut drawdowns in bear markets at a small cost in bull markets. Falsified if drawdowns are not smaller than buy-and-hold or the Sharpe ratio is lower.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 51,
+  "forward_days": 55,
   "forward_return": -0.010322000000000053,
-  "forward_sharpe": -4.2872559908424615,
+  "forward_sharpe": -4.117197321842993,
   "slug": "tlt-20-100-moving-average-trend-9a79b0",
   "spec": {
     "costs_bps": 10,

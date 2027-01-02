@@ -1,0 +1,24 @@
+{
+  "description": "The Halloween effect (stronger returns Nov-Apr) combined with momentum captures institutional window-dressing and tax-loss selling reversals. Falsified if forward Sharpe < 0.15 or May-Oct returns > Nov-Apr returns.",
+  "dsr": 0.0,
+  "family": "expr",
+  "forward_days": 0,
+  "forward_return": 0.0,
+  "forward_sharpe": 0.0,
+  "slug": "seasonal-momentum-nov-apr-only-12m-skip-1m-top-500-long-only-7b262b",
+  "spec": {
+    "costs_bps": 15,
+    "end": "2024-12-31",
+    "rebalance": "M",
+    "side": "long",
+    "signal": {
+      "expr": "where(rank(ret(252) - ret(21)) > 0.8, 1, -1)",
+      "type": "expr"
+    },
+    "start": "2012-01-01",
+    "top_n": 30,
+    "universe": "top500"
+  },
+  "title": "Seasonal Momentum \u00b7 Nov-Apr Only \u00b7 12m Skip 1m \u00b7 Top 500 \u00b7 Long Only",
+  "universe": "top500"
+}

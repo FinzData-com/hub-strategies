@@ -2,9 +2,9 @@
   "description": "High ROE firms with strong momentum reflect persistent competitive advantages; if the composite rank underperforms momentum alone after costs, the quality screen adds no incremental information.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 1,
-  "forward_return": 0.0,
-  "forward_sharpe": 0.0,
+  "forward_days": 4,
+  "forward_return": -0.006644143182566453,
+  "forward_sharpe": -10.421033454024649,
   "slug": "quality-momentum-composite-roe-12-1-momentum-top-40-long-onl-605415",
   "spec": {
     "costs_bps": 15,

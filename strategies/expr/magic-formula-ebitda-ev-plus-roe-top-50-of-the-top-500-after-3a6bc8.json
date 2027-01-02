@@ -2,9 +2,9 @@
   "description": "Good companies at cheap prices: the sum of the ranks of earnings yield on enterprise value and return on capital (ROE as proxy). Fundamentals are point-in-time: only figures filed on or before each rebalance are used. Falsified if it does not beat the equal-weight benchmark after 10 bps costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 53,
-  "forward_return": 0.06156376730699886,
-  "forward_sharpe": 1.4543675208178537,
+  "forward_days": 56,
+  "forward_return": 0.04964756207797594,
+  "forward_sharpe": 1.1613850040517906,
   "slug": "magic-formula-ebitda-ev-plus-roe-top-50-of-the-top-500-after-3a6bc8",
   "spec": {
     "costs_bps": 10,

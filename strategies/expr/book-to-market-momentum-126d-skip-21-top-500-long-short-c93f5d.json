@@ -2,9 +2,9 @@
   "description": "Value-momentum combination exploits distinct behavioral biases (anchoring vs underreaction); falsified if long-short B/M-momentum portfolio shows zero alpha vs generic value+momentum factors.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 19,
-  "forward_return": -0.031844615192264114,
-  "forward_sharpe": -1.7526700977318554,
+  "forward_days": 22,
+  "forward_return": -0.024693604343260733,
+  "forward_sharpe": -1.2135051621549817,
   "slug": "book-to-market-momentum-126d-skip-21-top-500-long-short-c93f5d",
   "spec": {
     "costs_bps": 20,

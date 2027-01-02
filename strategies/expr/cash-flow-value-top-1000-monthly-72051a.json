@@ -2,9 +2,9 @@
   "description": "EBITDA-to-enterprise-value identifies firms generating strong cash flows relative to price, which should outperform as cash flow realization is priced slowly; falsified if high-EBITDA/EV quintile does not beat low quintile net of transaction costs.",
   "dsr": 0.0,
   "family": "expr",
-  "forward_days": 56,
-  "forward_return": -0.025525805306401805,
-  "forward_sharpe": -0.5632024232521279,
+  "forward_days": 59,
+  "forward_return": -0.041459329158142655,
+  "forward_sharpe": -0.9440831298328113,
   "slug": "cash-flow-value-top-1000-monthly-72051a",
   "spec": {
     "costs_bps": 10,

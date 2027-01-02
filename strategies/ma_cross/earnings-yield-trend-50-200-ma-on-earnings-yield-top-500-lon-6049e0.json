@@ -2,9 +2,9 @@
   "description": "Earnings yield trends reflect persistent fundamental improvement; a moving-average crossover on earnings yield captures structural re-rating cycles; falsified if forward Sharpe \u2264 0 or turnover > 200% annually.",
   "dsr": 0.0,
   "family": "ma_cross",
-  "forward_days": 31,
-  "forward_return": 0.06174965897150386,
-  "forward_sharpe": 1.1724880589866205,
+  "forward_days": 34,
+  "forward_return": 0.07867574404792976,
+  "forward_sharpe": 1.3483758848115386,
   "slug": "earnings-yield-trend-50-200-ma-on-earnings-yield-top-500-lon-6049e0",
   "spec": {
     "costs_bps": 20,
